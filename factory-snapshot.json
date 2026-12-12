@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T05:52:25-10:00",
-  "note": "No lanes running now, JAY-1825 re-review round 3 on PR 1181 completed, no stalled tickets, no decisions owed, all 9 loops healthy",
+  "generated_at": "2026-12-12T06:07:17-10:00",
+  "note": "New decision owed: JAY-1943 merge PR 1181 for JAY-1825, not yet carded; todo-pull-loop overdue, last completed 05:22 HST with its current run held on a pending approval; no lanes running, no stalled tickets",
   "lanes": [],
   "stalled": [],
   "laneless": {
@@ -8,43 +8,50 @@
     "minutes": 0
   },
   "decisions": {
-    "owed": 0,
-    "uncarded": 0,
-    "items": []
+    "owed": 1,
+    "uncarded": 1,
+    "items": [
+      {
+        "ticket": "JAY-1825",
+        "title": "Decision: merge PR #1181 (JAY-1825), export never publishes silence over kept words",
+        "carded": false,
+        "note": "Receipt JAY-1943 in Detected since 05:52 HST, no card yet in Decisions chat, sweep run in flight"
+      }
+    ]
   },
   "loops": {
-    "healthy": 9,
+    "healthy": 8,
     "total": 9,
     "items": [
       {
         "name": "t3-core-loop",
         "healthy": true,
-        "note": "Last run 05:45 HST, succeeded, next run in flight"
+        "note": "Last run 06:05 HST, succeeded"
       },
       {
         "name": "todo-pull-loop",
-        "healthy": true,
-        "note": "Last run 05:36 HST, succeeded, next run queued"
+        "healthy": false,
+        "note": "Last completed run 05:22 HST, over twice its 15 min cadence, current run held on a pending connector approval"
       },
       {
         "name": "decision-inbox-sweep",
         "healthy": true,
-        "note": "Last run 05:36 HST, succeeded, next run in flight"
+        "note": "Last run 05:51 HST, succeeded, next run in flight"
       },
       {
         "name": "factory-closeout-loop",
         "healthy": true,
-        "note": "Last run 05:51 HST, succeeded"
+        "note": "Last run 05:51 HST, succeeded, next run in flight"
       },
       {
         "name": "stall-watchdog",
         "healthy": true,
-        "note": "Last run 05:48 HST, succeeded"
+        "note": "Last run 05:58 HST, succeeded"
       },
       {
         "name": "factory-cross-audit",
         "healthy": true,
-        "note": "Last run 05:28 HST, succeeded"
+        "note": "Last run 05:57 HST, succeeded"
       },
       {
         "name": "brain-activity-sync",
