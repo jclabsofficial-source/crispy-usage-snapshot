@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-12T04:07:30-10:00",
-  "note": "JAY-1825 re-review round 2 lane running on the MacBook, t3-core-loop recovered and all 9 loops healthy, no stalled tickets, no decisions owed",
+  "generated_at": "2026-12-12T04:22:45-10:00",
+  "note": "JAY-1825 re-review round 2 finished, no lanes running now, JAY-1451 verification still waiting, no stalled tickets, no decisions owed, all 9 loops healthy",
   "lanes": [
-    {
-      "ticket": "JAY-1825",
-      "title": "Re-review round 2, PR 1181 export audio silence",
-      "state": "running",
-      "machine": "MacBook",
-      "note": "Re-review round 2 for PR 1181, export audio silence, Neon, running"
-    },
     {
       "ticket": "JAY-1451",
       "title": "Verification rerun, 429 flakiness under full CI",
       "state": "waiting",
       "machine": "Mac mini",
-      "note": "Verification rerun, 429 flakiness under full CI, Sonnet, waiting"
+      "note": "Verification rerun, 429 flakiness under full CI, Sonnet, waiting on a background suite task"
     }
   ],
   "stalled": [],
@@ -34,27 +27,27 @@
       {
         "name": "t3-core-loop",
         "healthy": true,
-        "note": "Last run 04:02 HST, succeeded, next run in flight"
+        "note": "Last run 04:15 HST, succeeded, next run in flight"
       },
       {
         "name": "todo-pull-loop",
         "healthy": true,
-        "note": "Last run 03:52 HST, succeeded, next run in flight"
+        "note": "Last run 04:11 HST, succeeded, next run in flight"
       },
       {
         "name": "decision-inbox-sweep",
         "healthy": true,
-        "note": "Last run 03:54 HST, succeeded, next run in flight"
+        "note": "Last run 04:08 HST, succeeded, next run in flight"
       },
       {
         "name": "factory-closeout-loop",
         "healthy": true,
-        "note": "Last run 03:53 HST, succeeded, next run in flight"
+        "note": "Last run 04:08 HST, succeeded, next run in flight"
       },
       {
         "name": "stall-watchdog",
         "healthy": true,
-        "note": "Last run 04:00 HST, succeeded"
+        "note": "Last run 04:20 HST, succeeded"
       },
       {
         "name": "factory-cross-audit",
