@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T07:37:24-10:00",
-  "note": "Hourly refresh: morning brief ran at 07:30 HST, no lanes running, no stalled tickets, no decisions owed and uncarded, todo-pull-loop still overdue",
+  "generated_at": "2026-12-12T08:37:19-10:00",
+  "note": "Hourly refresh: no lanes running, no stalled tickets, no decisions owed and uncarded, todo-pull-loop still overdue",
   "lanes": [],
   "stalled": [],
   "laneless": {
@@ -19,7 +19,7 @@
       {
         "name": "t3-core-loop",
         "healthy": true,
-        "note": "Last run 07:35 HST, succeeded"
+        "note": "Last run 08:36 HST, succeeded"
       },
       {
         "name": "todo-pull-loop",
@@ -29,32 +29,32 @@
       {
         "name": "decision-inbox-sweep",
         "healthy": true,
-        "note": "Last completed run 07:21 HST, succeeded, current run in flight"
+        "note": "Last completed run 08:22 HST, succeeded, current run in flight"
       },
       {
         "name": "factory-closeout-loop",
         "healthy": true,
-        "note": "Last completed run 07:21 HST, succeeded, current run in flight"
+        "note": "Last run 08:36 HST, succeeded"
       },
       {
         "name": "stall-watchdog",
         "healthy": true,
-        "note": "Last run 07:28 HST, succeeded"
+        "note": "Last run 08:29 HST, succeeded"
       },
       {
         "name": "factory-cross-audit",
         "healthy": true,
-        "note": "Last run 07:27 HST, succeeded"
+        "note": "Last run 08:28 HST, succeeded"
       },
       {
         "name": "brain-activity-sync",
         "healthy": true,
-        "note": "Last run 07:34 HST, succeeded"
+        "note": "Last run 08:35 HST, succeeded"
       },
       {
         "name": "daily-morning-start",
         "healthy": true,
-        "note": "Last run today 07:30 HST, succeeded"
+        "note": "Last run today 07:27 HST, succeeded"
       },
       {
         "name": "dash-factory-feed",
