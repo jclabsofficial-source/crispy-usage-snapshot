@@ -1,0 +1,133 @@
+{
+  "generated_at": "2026-12-12T00:26:00-10:00",
+  "note": "JAY-1681 relaunched on the MacBook and left the stall list",
+  "lanes": [
+    {
+      "ticket": "JAY-1181",
+      "title": "Crash scrubber file-name leak fix round",
+      "state": "running",
+      "machine": "Mac mini"
+    },
+    {
+      "ticket": "JAY-1825",
+      "title": "Export silence fix, PR #1181 rebasing for review",
+      "state": "waiting",
+      "machine": "Mac mini"
+    },
+    {
+      "ticket": "JAY-1681",
+      "title": "Tap to focus and tap to set exposure build",
+      "state": "waiting",
+      "machine": "MacBook"
+    },
+    {
+      "ticket": "JAY-1874",
+      "title": "Session replay masking, PR #1185 CI rerun",
+      "state": "waiting",
+      "machine": "Mac mini"
+    },
+    {
+      "ticket": "JAY-530",
+      "title": "Fix lane from the failed verification",
+      "state": "waiting",
+      "machine": "Mac mini"
+    },
+    {
+      "ticket": "JAY-1451",
+      "title": "Verification double rerun through the MacBook pool",
+      "state": "waiting",
+      "machine": "Mac mini"
+    },
+    {
+      "ticket": "JAY-1688",
+      "title": "Border fill follow-up, CI through the pool",
+      "state": "waiting",
+      "machine": "Mac mini"
+    },
+    {
+      "ticket": "JAY-626",
+      "title": "Proof auto re-capture, PR #1184 converged",
+      "state": "waiting",
+      "machine": "Mac mini"
+    }
+  ],
+  "stalled": [
+    {
+      "ticket": "JAY-574",
+      "title": "PR #1152 in convergence, fix sweep passed",
+      "minutes": 44
+    },
+    {
+      "ticket": "JAY-1691",
+      "title": "PR #1135 in convergence, re-review owed",
+      "minutes": 44
+    },
+    {
+      "ticket": "JAY-1744",
+      "title": "PR #1137 dirty, rebase and review owed",
+      "minutes": 44
+    },
+    {
+      "ticket": "JAY-1762",
+      "title": "Reflex disposition layer, holding unconfirmed",
+      "minutes": 44
+    },
+    {
+      "ticket": "JAY-1869",
+      "title": "Lifetime spend live, closing disposition owed",
+      "minutes": 44
+    },
+    {
+      "ticket": "JAY-1894",
+      "title": "Evidence complete, closing disposition owed",
+      "minutes": 44
+    }
+  ],
+  "laneless": {
+    "count": 6,
+    "minutes": 44
+  },
+  "decisions": {
+    "owed": 0,
+    "uncarded": 0,
+    "items": []
+  },
+  "loops": {
+    "healthy": 8,
+    "total": 8,
+    "items": [
+      {
+        "name": "t3-core-loop",
+        "healthy": true
+      },
+      {
+        "name": "stall-watchdog",
+        "healthy": true
+      },
+      {
+        "name": "todo-pull-loop",
+        "healthy": true
+      },
+      {
+        "name": "decision-inbox-sweep",
+        "healthy": true
+      },
+      {
+        "name": "factory-closeout-loop",
+        "healthy": true
+      },
+      {
+        "name": "factory-cross-audit",
+        "healthy": true
+      },
+      {
+        "name": "dash-factory-feed",
+        "healthy": true
+      },
+      {
+        "name": "daily-morning-start",
+        "healthy": true
+      }
+    ]
+  }
+}
