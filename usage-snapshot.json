@@ -1,0 +1,106 @@
+{
+  "generated_at": "2026-12-12T02:52:03Z",
+  "ticket": "JAY-1869",
+  "posthog": {
+    "status": "ok",
+    "cuts_started_per_day_14d": [
+      {
+        "day": "2026-11-29",
+        "count": 0
+      },
+      {
+        "day": "2026-11-30",
+        "count": 0
+      },
+      {
+        "day": "2026-12-01",
+        "count": 0
+      },
+      {
+        "day": "2026-12-02",
+        "count": 0
+      },
+      {
+        "day": "2026-12-03",
+        "count": 18
+      },
+      {
+        "day": "2026-12-04",
+        "count": 15
+      },
+      {
+        "day": "2026-12-05",
+        "count": 8
+      },
+      {
+        "day": "2026-12-06",
+        "count": 0
+      },
+      {
+        "day": "2026-12-07",
+        "count": 5
+      },
+      {
+        "day": "2026-12-08",
+        "count": 8
+      },
+      {
+        "day": "2026-12-09",
+        "count": 6
+      },
+      {
+        "day": "2026-12-10",
+        "count": 6
+      },
+      {
+        "day": "2026-12-11",
+        "count": 0
+      },
+      {
+        "day": "2026-12-12",
+        "count": 0
+      }
+    ],
+    "new_tester_funnel_7d": {
+      "first_opens": 12,
+      "first_opens_definition": "people whose first-ever Application Opened/Installed/onboarding_screen_viewed is in the window",
+      "sign_ups": 5,
+      "first_cuts": 3
+    },
+    "sign_in_failed_7d": [
+      {
+        "method": "apple",
+        "step": "sign_in",
+        "count": 41
+      },
+      {
+        "method": "google",
+        "step": "session_start",
+        "count": 2
+      }
+    ],
+    "sign_in_failed_7d_total": 43
+  },
+  "sentry": {
+    "status": "error",
+    "error": "HTTP 401 Unauthorized: Invalid token"
+  },
+  "modal": {
+    "status": "ok",
+    "month": "2026-12",
+    "month_to_date_usd": 59.53,
+    "cap_usd": 200.0,
+    "percent_of_cap": 29.8
+  },
+  "testflight": {
+    "status": "ok",
+    "group": "Creators",
+    "invited": 10,
+    "installed": 4,
+    "by_state": {
+      "INVITED": 6,
+      "INSTALLED": 4
+    },
+    "checked_at": "2026-12-12T02:39:11Z"
+  }
+}
