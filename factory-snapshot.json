@@ -1,14 +1,7 @@
 {
-  "generated_at": "2026-12-12T01:37:41-10:00",
-  "note": "JAY-1681 build finished, JAY-1691 and JAY-1181 lanes running on the mini, JAY-1688 now running, JAY-1825 continuation on the mini",
+  "generated_at": "2026-12-12T01:52:06-10:00",
+  "note": "Only JAY-1181 still running, JAY-1691, JAY-1825 and JAY-1688 moved to waiting on the mini, no stalled tickets, no decisions owed",
   "lanes": [
-    {
-      "ticket": "JAY-1691",
-      "title": "Thumbs-down reasons half sheet build",
-      "state": "running",
-      "machine": "Mac mini",
-      "note": "Thumbs-down reasons half sheet build, Opus, running"
-    },
     {
       "ticket": "JAY-1181",
       "title": "Crash scrubber file-name leaks build",
@@ -17,39 +10,46 @@
       "note": "Crash scrubber build for PR 1187, Opus, running"
     },
     {
+      "ticket": "JAY-1691",
+      "title": "Thumbs-down reasons half sheet build",
+      "state": "waiting",
+      "machine": "Mac mini",
+      "note": "Thumbs-down reasons half sheet build, Opus, waiting on CI"
+    },
+    {
       "ticket": "JAY-1825",
       "title": "Export audio silence, finish review fixes and open the PR",
-      "state": "running",
+      "state": "waiting",
       "machine": "Mac mini",
-      "note": "Continuation for PR 1181, export audio silence, Opus, running"
+      "note": "Continuation for PR 1181, export audio silence, Opus, waiting on CI and sweeps"
     },
     {
       "ticket": "JAY-1688",
       "title": "Fix uploading deck not rendering at upload start",
-      "state": "running",
+      "state": "waiting",
       "machine": "Mac mini",
-      "note": "Fix uploading deck not rendering, Sonnet, running"
+      "note": "Fix uploading deck not rendering, Sonnet, waiting on CI"
     },
     {
       "ticket": "JAY-530",
       "title": "Verification skills fix lane",
       "state": "waiting",
       "machine": "Mac mini",
-      "note": "Verification skills fix lane, Sonnet, waiting"
+      "note": "Verification skills fix lane, Sonnet, waiting on CI slot"
     },
     {
       "ticket": "JAY-1655",
       "title": "Status page build, incident page",
       "state": "waiting",
       "machine": "Mac mini",
-      "note": "Status page build, Sonnet, waiting on background CI run"
+      "note": "Status page build, Sonnet, waiting on CI"
     },
     {
       "ticket": "JAY-1744",
       "title": "Batch editing add to batch reliability build",
       "state": "waiting",
       "machine": "Mac mini",
-      "note": "Batch add reliability build, Opus, waiting on background CI run"
+      "note": "Batch add reliability build, Opus, waiting"
     },
     {
       "ticket": "JAY-1451",
@@ -76,42 +76,42 @@
       {
         "name": "t3-core-loop",
         "healthy": true,
-        "note": "Last run 01:37 HST, succeeded"
+        "note": "Last run 01:50 HST, succeeded"
       },
       {
         "name": "todo-pull-loop",
         "healthy": true,
-        "note": "Last run 01:36 HST, succeeded"
+        "note": "Last run 01:51 HST, succeeded"
       },
       {
         "name": "decision-inbox-sweep",
         "healthy": true,
-        "note": "Last run 01:22 HST, succeeded, next run in flight"
+        "note": "Last run 01:36 HST, succeeded, next run in flight"
       },
       {
         "name": "factory-closeout-loop",
         "healthy": true,
-        "note": "Last run 01:22 HST, succeeded, next run in flight"
+        "note": "Last run 01:36 HST, succeeded, next run in flight"
       },
       {
         "name": "stall-watchdog",
         "healthy": true,
-        "note": "Last run 01:29 HST, succeeded"
+        "note": "Last run 01:48 HST, succeeded"
       },
       {
         "name": "factory-cross-audit",
         "healthy": true,
-        "note": "Last run 01:28 HST, succeeded"
+        "note": "Last run 01:27 HST, succeeded"
       },
       {
         "name": "brain-activity-sync",
         "healthy": true,
-        "note": "Last run 01:36 HST, succeeded"
+        "note": "Last run 01:34 HST, succeeded"
       },
       {
         "name": "daily-morning-start",
         "healthy": true,
-        "note": "Last run Dec 11 07:26 HST, succeeded, next 07:30 HST"
+        "note": "Last run Dec 11 07:30 HST, succeeded, next 07:30 HST"
       },
       {
         "name": "dash-factory-feed",
