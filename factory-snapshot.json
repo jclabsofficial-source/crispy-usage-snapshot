@@ -1,21 +1,7 @@
 {
-  "generated_at": "2026-12-12T03:22:48-10:00",
-  "note": "JAY-1181 build, JAY-1691 plan critique and re-plan, and JAY-1744 build all finished, no lanes running now, stall-watchdog recovered, no stalled tickets, no decisions owed",
+  "generated_at": "2026-12-12T03:52:37-10:00",
+  "note": "JAY-1825 and JAY-1655 lanes finished, only JAY-1451 verification waiting, t3-core-loop last run failed at 03:50 HST, no stalled tickets, no decisions owed",
   "lanes": [
-    {
-      "ticket": "JAY-1825",
-      "title": "Export audio silence, finish review fixes and open the PR",
-      "state": "waiting",
-      "machine": "Mac mini",
-      "note": "Continuation for PR 1181, export audio silence, Opus, waiting"
-    },
-    {
-      "ticket": "JAY-1655",
-      "title": "Status page build, incident page",
-      "state": "waiting",
-      "machine": "Mac mini",
-      "note": "Status page build, Sonnet, waiting"
-    },
     {
       "ticket": "JAY-1451",
       "title": "Verification rerun, 429 flakiness under full CI",
@@ -35,48 +21,48 @@
     "items": []
   },
   "loops": {
-    "healthy": 9,
+    "healthy": 8,
     "total": 9,
     "items": [
       {
         "name": "t3-core-loop",
-        "healthy": true,
-        "note": "Last run 03:21 HST, succeeded"
+        "healthy": false,
+        "note": "Last run 03:50 HST, failed, live re-read incomplete"
       },
       {
         "name": "todo-pull-loop",
         "healthy": true,
-        "note": "Last run 03:22 HST, succeeded"
+        "note": "Last run 03:51 HST, succeeded"
       },
       {
         "name": "decision-inbox-sweep",
         "healthy": true,
-        "note": "Last run 03:08 HST, succeeded, next run in flight"
+        "note": "Last run 03:36 HST, succeeded, next run in flight"
       },
       {
         "name": "factory-closeout-loop",
         "healthy": true,
-        "note": "Last run 03:22 HST, succeeded"
+        "note": "Last run 03:36 HST, succeeded, next run in flight"
       },
       {
         "name": "stall-watchdog",
         "healthy": true,
-        "note": "Last run 03:19 HST, succeeded"
+        "note": "Last run 03:48 HST, succeeded"
       },
       {
         "name": "factory-cross-audit",
         "healthy": true,
-        "note": "Last run 03:00 HST, succeeded"
+        "note": "Last run 03:27 HST, succeeded"
       },
       {
         "name": "brain-activity-sync",
         "healthy": true,
-        "note": "Last run 02:36 HST, succeeded"
+        "note": "Last run 03:34 HST, succeeded"
       },
       {
         "name": "daily-morning-start",
         "healthy": true,
-        "note": "Last run Dec 11 07:26 HST, succeeded, next 07:30 HST"
+        "note": "Last run Dec 11 07:30 HST, succeeded, next 07:30 HST"
       },
       {
         "name": "dash-factory-feed",
