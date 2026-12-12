@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T02:37:46-10:00",
-  "note": "JAY-1691 finished its run and is now waiting, JAY-1181 is the only lane running, no stalled tickets, no decisions owed",
+  "generated_at": "2026-12-12T02:52:52-10:00",
+  "note": "JAY-530 is now running and the JAY-1691 re-review is running on the MacBook, JAY-1181 still running, no stalled tickets, no decisions owed",
   "lanes": [
     {
       "ticket": "JAY-1181",
@@ -10,11 +10,18 @@
       "note": "Crash scrubber build for PR 1187, Opus, running"
     },
     {
-      "ticket": "JAY-1691",
-      "title": "Thumbs-down reasons half sheet build",
-      "state": "waiting",
+      "ticket": "JAY-530",
+      "title": "Verification skills fix lane",
+      "state": "running",
       "machine": "Mac mini",
-      "note": "Thumbs-down reasons half sheet build, Opus, waiting, was running last snapshot"
+      "note": "Verification skills fix lane, Sonnet, running, was waiting last snapshot"
+    },
+    {
+      "ticket": "JAY-1691",
+      "title": "Thumbs-down reasons re-review for PR 1135",
+      "state": "running",
+      "machine": "MacBook",
+      "note": "Re-review of PR 1135, Astra, running, build finished"
     },
     {
       "ticket": "JAY-1825",
@@ -22,20 +29,6 @@
       "state": "waiting",
       "machine": "Mac mini",
       "note": "Continuation for PR 1181, export audio silence, Opus, waiting on CI and sweeps"
-    },
-    {
-      "ticket": "JAY-1688",
-      "title": "Fix uploading deck not rendering at upload start",
-      "state": "waiting",
-      "machine": "Mac mini",
-      "note": "Fix uploading deck not rendering, Sonnet, waiting on CI"
-    },
-    {
-      "ticket": "JAY-530",
-      "title": "Verification skills fix lane",
-      "state": "waiting",
-      "machine": "Mac mini",
-      "note": "Verification skills fix lane, Sonnet, waiting on CI slot"
     },
     {
       "ticket": "JAY-1655",
@@ -50,6 +43,13 @@
       "state": "waiting",
       "machine": "Mac mini",
       "note": "Batch add reliability build, Opus, waiting"
+    },
+    {
+      "ticket": "JAY-1688",
+      "title": "Fix uploading deck not rendering at upload start",
+      "state": "waiting",
+      "machine": "Mac mini",
+      "note": "Fix uploading deck not rendering, Sonnet, waiting on CI"
     },
     {
       "ticket": "JAY-1451",
@@ -76,27 +76,27 @@
       {
         "name": "t3-core-loop",
         "healthy": true,
-        "note": "Last run 02:35 HST, succeeded"
+        "note": "Last run 02:52 HST, succeeded"
       },
       {
         "name": "todo-pull-loop",
         "healthy": true,
-        "note": "Last run 02:36 HST, succeeded"
+        "note": "Last run 02:51 HST, succeeded"
       },
       {
         "name": "decision-inbox-sweep",
         "healthy": true,
-        "note": "Last run 02:23 HST, succeeded, run in flight"
+        "note": "Last run 02:37 HST, succeeded, run in flight"
       },
       {
         "name": "factory-closeout-loop",
         "healthy": true,
-        "note": "Last run 02:23 HST, succeeded, run in flight"
+        "note": "Last run 02:51 HST, succeeded"
       },
       {
         "name": "stall-watchdog",
         "healthy": true,
-        "note": "Last run 02:30 HST, succeeded"
+        "note": "Last run 02:49 HST, succeeded"
       },
       {
         "name": "factory-cross-audit",
