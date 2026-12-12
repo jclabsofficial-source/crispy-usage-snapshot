@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:52:14Z",
+  "generated_at": "2026-12-12T07:07:12Z",
   "ticket": "JAY-1869",
   "posthog": {
     "status": "ok",
@@ -105,7 +105,7 @@
   "modal": {
     "status": "ok",
     "month": "2026-12",
-    "month_to_date_usd": 60.59,
+    "month_to_date_usd": 60.64,
     "cap_usd": 200.0,
     "percent_of_cap": 30.3,
     "daily_cumulative_usd": [
@@ -155,7 +155,7 @@
       },
       {
         "day": "2026-12-12",
-        "cumulative_usd": 60.59
+        "cumulative_usd": 60.64
       }
     ],
     "daily_average_usd": 5.05,
@@ -223,6 +223,6 @@
   },
   "github_actions": {
     "status": "error",
-    "error": "RuntimeError: gh api /users/jclabsofficial-source/settings/billing/usage failed: gh: This API operation needs the \"user\" scope. To request it, run:  gh auth refresh -h github.com -s user"
+    "error": "RuntimeError: gh api /users/jclabsofficial-source/settings/billing/actions failed: gh: This endpoint has been moved. (HTTP 410)"
   }
 }
