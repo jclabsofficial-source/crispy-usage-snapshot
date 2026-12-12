@@ -1,15 +1,7 @@
 {
-  "generated_at": "2026-12-12T05:36:59-10:00",
-  "note": "One lane running now, JAY-1825 re-review round 3 on PR 1181 started on the MacBook, no stalled tickets, no decisions owed, all 9 loops healthy",
-  "lanes": [
-    {
-      "ticket": "JAY-1825",
-      "title": "Re-review round 3: PR 1181 export audio silence fix",
-      "state": "running",
-      "machine": "MacBook",
-      "note": "Neon High reviewing head 34a4e3de on the MacBook"
-    }
-  ],
+  "generated_at": "2026-12-12T05:52:25-10:00",
+  "note": "No lanes running now, JAY-1825 re-review round 3 on PR 1181 completed, no stalled tickets, no decisions owed, all 9 loops healthy",
+  "lanes": [],
   "stalled": [],
   "laneless": {
     "count": 0,
@@ -27,27 +19,27 @@
       {
         "name": "t3-core-loop",
         "healthy": true,
-        "note": "Last run 05:36 HST, succeeded"
+        "note": "Last run 05:45 HST, succeeded, next run in flight"
       },
       {
         "name": "todo-pull-loop",
         "healthy": true,
-        "note": "Last run 05:22 HST, succeeded, next run in flight"
+        "note": "Last run 05:36 HST, succeeded, next run queued"
       },
       {
         "name": "decision-inbox-sweep",
         "healthy": true,
-        "note": "Last run 05:23 HST, succeeded, next run in flight"
+        "note": "Last run 05:36 HST, succeeded, next run in flight"
       },
       {
         "name": "factory-closeout-loop",
         "healthy": true,
-        "note": "Last run 05:22 HST, succeeded, next run in flight"
+        "note": "Last run 05:51 HST, succeeded"
       },
       {
         "name": "stall-watchdog",
         "healthy": true,
-        "note": "Last run 05:30 HST, succeeded"
+        "note": "Last run 05:48 HST, succeeded"
       },
       {
         "name": "factory-cross-audit",
@@ -57,7 +49,7 @@
       {
         "name": "brain-activity-sync",
         "healthy": true,
-        "note": "Last run 05:36 HST, succeeded"
+        "note": "Last run 05:34 HST, succeeded"
       },
       {
         "name": "daily-morning-start",
