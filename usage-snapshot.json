@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T03:19:19Z",
+  "generated_at": "2026-12-12T03:19:44Z",
   "ticket": "JAY-1869",
   "posthog": {
     "status": "ok",
@@ -176,7 +176,7 @@
     "invite_age_tracking_since": "2026-12-11",
     "invite_age_note": "App Store Connect exposes no invite date; counted from first-seen tracking, which reaches 7 days of history on 2026-12-18",
     "on_latest_build": 11,
-    "on_older_build": 22,
-    "build_split_basis": "people active in last 30d by app-reported build (PostHog); ASC has no per-tester build"
+    "on_older_build": 9,
+    "build_split_basis": "people active in last 30d, each counted once on their most recent app-reported build (PostHog); ASC has no per-tester build"
   }
 }
