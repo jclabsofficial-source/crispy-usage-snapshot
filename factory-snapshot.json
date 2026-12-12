@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T02:23:11-10:00",
-  "note": "JAY-1691 moved from waiting to running, now running alongside JAY-1181 on the mini, no stalled tickets, no decisions owed",
+  "generated_at": "2026-12-12T02:37:46-10:00",
+  "note": "JAY-1691 finished its run and is now waiting, JAY-1181 is the only lane running, no stalled tickets, no decisions owed",
   "lanes": [
     {
       "ticket": "JAY-1181",
@@ -12,9 +12,9 @@
     {
       "ticket": "JAY-1691",
       "title": "Thumbs-down reasons half sheet build",
-      "state": "running",
+      "state": "waiting",
       "machine": "Mac mini",
-      "note": "Thumbs-down reasons half sheet build, Opus, running, was waiting last snapshot"
+      "note": "Thumbs-down reasons half sheet build, Opus, waiting, was running last snapshot"
     },
     {
       "ticket": "JAY-1825",
@@ -76,42 +76,42 @@
       {
         "name": "t3-core-loop",
         "healthy": true,
-        "note": "Last run 02:20 HST, succeeded"
+        "note": "Last run 02:35 HST, succeeded"
       },
       {
         "name": "todo-pull-loop",
         "healthy": true,
-        "note": "Last run 02:21 HST, succeeded"
+        "note": "Last run 02:36 HST, succeeded"
       },
       {
         "name": "decision-inbox-sweep",
         "healthy": true,
-        "note": "Last run 02:21 HST, in flight"
+        "note": "Last run 02:23 HST, succeeded, run in flight"
       },
       {
         "name": "factory-closeout-loop",
         "healthy": true,
-        "note": "Last run 02:21 HST, in flight"
+        "note": "Last run 02:23 HST, succeeded, run in flight"
       },
       {
         "name": "stall-watchdog",
         "healthy": true,
-        "note": "Last run 02:18 HST, succeeded"
+        "note": "Last run 02:30 HST, succeeded"
       },
       {
         "name": "factory-cross-audit",
         "healthy": true,
-        "note": "Last run 01:57 HST, succeeded"
+        "note": "Last run 02:28 HST, succeeded"
       },
       {
         "name": "brain-activity-sync",
         "healthy": true,
-        "note": "Last run 01:34 HST, succeeded"
+        "note": "Last run 02:36 HST, succeeded"
       },
       {
         "name": "daily-morning-start",
         "healthy": true,
-        "note": "Last run Dec 11 07:30 HST, succeeded, next 07:30 HST"
+        "note": "Last run Dec 11 07:26 HST, succeeded, next 07:30 HST"
       },
       {
         "name": "dash-factory-feed",
