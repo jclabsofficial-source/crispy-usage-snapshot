@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T03:19:44Z",
+  "generated_at": "2026-12-12T03:22:13Z",
   "ticket": "JAY-1869",
   "posthog": {
     "status": "ok",
@@ -8,6 +8,7 @@
     "cuts_definition": "finished = distinct cut_id with cut_completed; failed = distinct cut_id with cut_failed or cut_request_failed",
     "active_testers_7d": 19,
     "sign_in_total_7d": 15,
+    "cuts_completed_month_to_date": 71,
     "cuts_started_per_day_14d": [
       {
         "day": "2026-11-29",
@@ -104,7 +105,7 @@
   "modal": {
     "status": "ok",
     "month": "2026-12",
-    "month_to_date_usd": 59.72,
+    "month_to_date_usd": 59.74,
     "cap_usd": 200.0,
     "percent_of_cap": 29.9,
     "daily_cumulative_usd": [
@@ -154,7 +155,7 @@
       },
       {
         "day": "2026-12-12",
-        "cumulative_usd": 59.72
+        "cumulative_usd": 59.74
       }
     ],
     "daily_average_usd": 4.98,
