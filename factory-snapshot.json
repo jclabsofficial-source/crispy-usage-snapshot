@@ -1,21 +1,7 @@
 {
-  "generated_at": "2026-12-12T03:08:02-10:00",
-  "note": "JAY-530 and JAY-1688 lanes finished, JAY-1691 plan critique for PR 1193 now running on the MacBook, stall-watchdog last run failed, no stalled tickets, no decisions owed",
+  "generated_at": "2026-12-12T03:22:48-10:00",
+  "note": "JAY-1181 build, JAY-1691 plan critique and re-plan, and JAY-1744 build all finished, no lanes running now, stall-watchdog recovered, no stalled tickets, no decisions owed",
   "lanes": [
-    {
-      "ticket": "JAY-1181",
-      "title": "Crash scrubber file-name leaks build",
-      "state": "running",
-      "machine": "Mac mini",
-      "note": "Crash scrubber build for PR 1187, Opus, running"
-    },
-    {
-      "ticket": "JAY-1691",
-      "title": "Plan critique round 1 for PR 1193, feedback notes plan",
-      "state": "running",
-      "machine": "MacBook",
-      "note": "Plan critique of PR 1193, Neon, running"
-    },
     {
       "ticket": "JAY-1825",
       "title": "Export audio silence, finish review fixes and open the PR",
@@ -29,13 +15,6 @@
       "state": "waiting",
       "machine": "Mac mini",
       "note": "Status page build, Sonnet, waiting"
-    },
-    {
-      "ticket": "JAY-1744",
-      "title": "Batch editing add to batch reliability build",
-      "state": "waiting",
-      "machine": "Mac mini",
-      "note": "Batch add reliability build, Opus, waiting"
     },
     {
       "ticket": "JAY-1451",
@@ -56,33 +35,33 @@
     "items": []
   },
   "loops": {
-    "healthy": 8,
+    "healthy": 9,
     "total": 9,
     "items": [
       {
         "name": "t3-core-loop",
         "healthy": true,
-        "note": "Last run 03:03 HST, succeeded"
+        "note": "Last run 03:21 HST, succeeded"
       },
       {
         "name": "todo-pull-loop",
         "healthy": true,
-        "note": "Last run 02:51 HST, succeeded"
+        "note": "Last run 03:22 HST, succeeded"
       },
       {
         "name": "decision-inbox-sweep",
         "healthy": true,
-        "note": "Last run 02:52 HST, succeeded"
+        "note": "Last run 03:08 HST, succeeded, next run in flight"
       },
       {
         "name": "factory-closeout-loop",
         "healthy": true,
-        "note": "Last run 02:51 HST, succeeded"
+        "note": "Last run 03:22 HST, succeeded"
       },
       {
         "name": "stall-watchdog",
-        "healthy": false,
-        "note": "Last run 03:06 HST, failed"
+        "healthy": true,
+        "note": "Last run 03:19 HST, succeeded"
       },
       {
         "name": "factory-cross-audit",
