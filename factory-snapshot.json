@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T01:52:06-10:00",
-  "note": "Only JAY-1181 still running, JAY-1691, JAY-1825 and JAY-1688 moved to waiting on the mini, no stalled tickets, no decisions owed",
+  "generated_at": "2026-12-12T02:23:11-10:00",
+  "note": "JAY-1691 moved from waiting to running, now running alongside JAY-1181 on the mini, no stalled tickets, no decisions owed",
   "lanes": [
     {
       "ticket": "JAY-1181",
@@ -12,9 +12,9 @@
     {
       "ticket": "JAY-1691",
       "title": "Thumbs-down reasons half sheet build",
-      "state": "waiting",
+      "state": "running",
       "machine": "Mac mini",
-      "note": "Thumbs-down reasons half sheet build, Opus, waiting on CI"
+      "note": "Thumbs-down reasons half sheet build, Opus, running, was waiting last snapshot"
     },
     {
       "ticket": "JAY-1825",
@@ -76,32 +76,32 @@
       {
         "name": "t3-core-loop",
         "healthy": true,
-        "note": "Last run 01:50 HST, succeeded"
+        "note": "Last run 02:20 HST, succeeded"
       },
       {
         "name": "todo-pull-loop",
         "healthy": true,
-        "note": "Last run 01:51 HST, succeeded"
+        "note": "Last run 02:21 HST, succeeded"
       },
       {
         "name": "decision-inbox-sweep",
         "healthy": true,
-        "note": "Last run 01:36 HST, succeeded, next run in flight"
+        "note": "Last run 02:21 HST, in flight"
       },
       {
         "name": "factory-closeout-loop",
         "healthy": true,
-        "note": "Last run 01:36 HST, succeeded, next run in flight"
+        "note": "Last run 02:21 HST, in flight"
       },
       {
         "name": "stall-watchdog",
         "healthy": true,
-        "note": "Last run 01:48 HST, succeeded"
+        "note": "Last run 02:18 HST, succeeded"
       },
       {
         "name": "factory-cross-audit",
         "healthy": true,
-        "note": "Last run 01:27 HST, succeeded"
+        "note": "Last run 01:57 HST, succeeded"
       },
       {
         "name": "brain-activity-sync",
