@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T06:24:00-10:00",
-  "note": "Decision for PR 1181 (JAY-1825) is now carded, so no decisions are owed and uncarded; no lanes running, no stalled tickets, todo-pull-loop still overdue",
+  "generated_at": "2026-12-12T07:37:24-10:00",
+  "note": "Hourly refresh: morning brief ran at 07:30 HST, no lanes running, no stalled tickets, no decisions owed and uncarded, todo-pull-loop still overdue",
   "lanes": [],
   "stalled": [],
   "laneless": {
@@ -19,42 +19,42 @@
       {
         "name": "t3-core-loop",
         "healthy": true,
-        "note": "Last run 06:21 HST, succeeded"
+        "note": "Last run 07:35 HST, succeeded"
       },
       {
         "name": "todo-pull-loop",
         "healthy": false,
-        "note": "Last completed run 05:22 HST, over twice its 15 min cadence, current run held on a pending connector approval"
+        "note": "Last completed run 05:22 HST, over twice its 15 min cadence, 05:36 run still running and later runs queued"
       },
       {
         "name": "decision-inbox-sweep",
         "healthy": true,
-        "note": "Last run 06:22 HST, succeeded"
+        "note": "Last completed run 07:21 HST, succeeded, current run in flight"
       },
       {
         "name": "factory-closeout-loop",
         "healthy": true,
-        "note": "Last run 06:22 HST, succeeded"
+        "note": "Last completed run 07:21 HST, succeeded, current run in flight"
       },
       {
         "name": "stall-watchdog",
         "healthy": true,
-        "note": "Last run 06:19 HST, succeeded"
+        "note": "Last run 07:28 HST, succeeded"
       },
       {
         "name": "factory-cross-audit",
         "healthy": true,
-        "note": "Last run 05:58 HST, succeeded"
+        "note": "Last run 07:27 HST, succeeded"
       },
       {
         "name": "brain-activity-sync",
         "healthy": true,
-        "note": "Last run 05:36 HST, succeeded"
+        "note": "Last run 07:34 HST, succeeded"
       },
       {
         "name": "daily-morning-start",
         "healthy": true,
-        "note": "Last run Dec 11 07:26 HST, succeeded, next 07:30 HST"
+        "note": "Last run today 07:30 HST, succeeded"
       },
       {
         "name": "dash-factory-feed",
