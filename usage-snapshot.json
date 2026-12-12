@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T07:07:12Z",
+  "generated_at": "2026-12-12T07:08:50Z",
   "ticket": "JAY-1869",
   "posthog": {
     "status": "ok",
@@ -105,7 +105,7 @@
   "modal": {
     "status": "ok",
     "month": "2026-12",
-    "month_to_date_usd": 60.64,
+    "month_to_date_usd": 60.65,
     "cap_usd": 200.0,
     "percent_of_cap": 30.3,
     "daily_cumulative_usd": [
@@ -155,7 +155,7 @@
       },
       {
         "day": "2026-12-12",
-        "cumulative_usd": 60.64
+        "cumulative_usd": 60.65
       }
     ],
     "daily_average_usd": 5.05,
@@ -222,7 +222,14 @@
     }
   },
   "github_actions": {
-    "status": "error",
-    "error": "RuntimeError: gh api /users/jclabsofficial-source/settings/billing/actions failed: gh: This endpoint has been moved. (HTTP 410)"
+    "status": "ok",
+    "month": "2026-12",
+    "gross_usd": 79.7,
+    "net_usd": 67.7,
+    "total_minutes_used": 0,
+    "paid_minutes_used": null,
+    "included_minutes": null,
+    "minutes_by_sku": {},
+    "basis": "GitHub billing usage API (unified endpoint), current calendar month; gross is pre-discount list value of Actions minutes, net is after included minutes and discounts (what is actually billed); minute totals summed from usage items because GitHub retired the legacy Actions summary endpoint (HTTP 410)"
   }
 }
