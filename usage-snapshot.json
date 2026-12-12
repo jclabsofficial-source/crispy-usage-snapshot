@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T08:21:04Z",
+  "generated_at": "2026-12-12T08:22:31Z",
   "ticket": "JAY-1869",
   "posthog": {
     "status": "ok",
@@ -105,7 +105,7 @@
   "modal": {
     "status": "ok",
     "month": "2026-12",
-    "month_to_date_usd": 61.36,
+    "month_to_date_usd": 61.37,
     "cap_usd": 200.0,
     "percent_of_cap": 30.7,
     "daily_cumulative_usd": [
@@ -155,7 +155,7 @@
       },
       {
         "day": "2026-12-12",
-        "cumulative_usd": 61.36
+        "cumulative_usd": 61.37
       }
     ],
     "daily_average_usd": 5.11,
@@ -238,7 +238,7 @@
     "status": "ok",
     "currency": "USD",
     "subtotalRead": 490.36,
-    "subtotalRecordedEstimated": 2194.99,
+    "subtotalRecordedEstimated": 1594.99,
     "excluded_from_subtotals": [],
     "sources": {
       "modal": {
@@ -368,11 +368,11 @@
         "status": "ok",
         "provenance": "estimated",
         "currency": "USD",
-        "total": 1400.0,
-        "startDate": "2026-05-18",
+        "total": 800.0,
+        "startDate": "2026-09-01",
         "monthly_rate": 200.0,
-        "months_charged": 7,
-        "note": "Estimated at $200/mo since May 18, 2026. Billed to Focus Media until the sale closed in September 2026, then to the JAYC card; the early months predate Crispy AI."
+        "months_charged": 4,
+        "note": "Estimated at $200/mo, counted from the Focus Media sale close in September 2026."
       },
       "claude_ultra": {
         "status": "ok",
