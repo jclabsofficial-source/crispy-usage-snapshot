@@ -1,69 +1,55 @@
 {
-  "generated_at": "2026-12-12T01:07:16-10:00",
-  "note": "Stalled list cleared, JAY-1762 is Done; JAY-1181 and JAY-1658 lanes finished, JAY-1681 and JAY-1825 reviews running on MacBook",
+  "generated_at": "2026-12-12T01:22:08-10:00",
+  "note": "JAY-530 lane now running on the mini, JAY-1691 and JAY-1874 lanes finished, JAY-1681 build running on MacBook",
   "lanes": [
     {
+      "ticket": "JAY-530",
+      "title": "Verification skills fix lane",
+      "state": "running",
+      "machine": "Mac mini",
+      "note": "Verification skills fix lane, Sonnet, running"
+    },
+    {
       "ticket": "JAY-1681",
-      "title": "Paired review of PR 1191, tap to focus and expose",
+      "title": "Build, tap to focus and tap to set exposure",
       "state": "running",
       "machine": "MacBook",
-      "note": "Paired review of PR 1191, tap to focus, Neon"
+      "note": "Build for PR 1191, tap to focus, Opus, running"
     },
     {
       "ticket": "JAY-1825",
       "title": "Paired review of PR 1181, export audio silence",
       "state": "running",
       "machine": "MacBook",
-      "note": "Paired review of PR 1181, export audio silence, Neon"
-    },
-    {
-      "ticket": "JAY-530",
-      "title": "Verification skills fix lane",
-      "state": "waiting",
-      "machine": "Mac mini",
-      "note": "Verification skills fix lane, Sonnet, waiting on background verification runs"
+      "note": "Paired review of PR 1181, export audio silence, Neon, running"
     },
     {
       "ticket": "JAY-1655",
       "title": "Status page build, incident page",
       "state": "waiting",
       "machine": "Mac mini",
-      "note": "Status page build, Sonnet, waiting; ticket now In Verification"
-    },
-    {
-      "ticket": "JAY-1691",
-      "title": "Thumbs-down reasons half sheet build",
-      "state": "waiting",
-      "machine": "Mac mini",
-      "note": "Thumbs-down reasons half sheet build, Opus, waiting on CI"
-    },
-    {
-      "ticket": "JAY-1874",
-      "title": "Session replay masking build",
-      "state": "waiting",
-      "machine": "Mac mini",
-      "note": "Session replay masking build, Opus, waiting"
+      "note": "Status page build, Sonnet, waiting on background CI run"
     },
     {
       "ticket": "JAY-1744",
       "title": "Batch editing add to batch reliability build",
       "state": "waiting",
       "machine": "Mac mini",
-      "note": "Batch add reliability build, Opus, waiting"
+      "note": "Batch add reliability build, Opus, waiting on background CI run"
     },
     {
       "ticket": "JAY-1688",
       "title": "Fix uploading deck not rendering at upload start",
       "state": "waiting",
       "machine": "Mac mini",
-      "note": "Fix uploading deck not rendering at upload start, Sonnet, waiting"
+      "note": "Fix uploading deck not rendering, Sonnet, waiting on background CI run"
     },
     {
       "ticket": "JAY-1451",
       "title": "Verification rerun, 429 flakiness under full CI",
       "state": "waiting",
       "machine": "Mac mini",
-      "note": "Verification rerun, 429 flakiness under full CI, Sonnet, waiting on suite runs"
+      "note": "Verification rerun, 429 flakiness under full CI, Sonnet, waiting"
     }
   ],
   "stalled": [],
@@ -83,27 +69,27 @@
       {
         "name": "t3-core-loop",
         "healthy": true,
-        "note": "Last run 01:05 HST, succeeded"
+        "note": "Last run 01:16 HST, succeeded, next run in flight"
       },
       {
         "name": "todo-pull-loop",
         "healthy": true,
-        "note": "Last run 01:07 HST, succeeded"
+        "note": "Last run 01:07 HST, succeeded, next run in flight"
       },
       {
         "name": "decision-inbox-sweep",
         "healthy": true,
-        "note": "Last run 00:54 HST, succeeded, next run in flight"
+        "note": "Last run 01:08 HST, succeeded, next run in flight"
       },
       {
         "name": "factory-closeout-loop",
         "healthy": true,
-        "note": "Last run 00:53 HST, succeeded, next run in flight"
+        "note": "Last run 01:08 HST, succeeded, next run in flight"
       },
       {
         "name": "stall-watchdog",
         "healthy": true,
-        "note": "Last run 01:01 HST, succeeded"
+        "note": "Last run 01:20 HST, succeeded"
       },
       {
         "name": "factory-cross-audit",
