@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T00:44:00-10:00",
-  "note": "JAY-1825 lane completed; JAY-626 and a second JAY-530 lane are running",
+  "generated_at": "2026-12-12T00:43:00-10:00",
+  "note": "JAY-1825 continuation lane is live again, Neon reviews for JAY-1658 and JAY-1655 started, JAY-626 lane finished",
   "lanes": [
     {
       "ticket": "JAY-1181",
@@ -10,90 +10,103 @@
       "note": "Crash scrubber file-name leak fix round"
     },
     {
-      "ticket": "JAY-626",
-      "title": "Proof auto re-capture, PR #1184 converged",
-      "state": "running",
-      "machine": "Mac mini",
-      "note": "Proof auto re-capture, PR #1184 converged"
-    },
-    {
-      "ticket": "JAY-530",
-      "title": "Re-verification of verification skills per app area",
-      "state": "running",
-      "machine": "Mac mini",
-      "note": "Re-verification of verification skills per app area"
-    },
-    {
-      "ticket": "JAY-530",
-      "title": "Fix lane from the failed verification",
+      "ticket": "JAY-1825",
+      "title": "Export silence fix, finishing review fixes and proofs",
       "state": "waiting",
       "machine": "Mac mini",
-      "note": "Fix lane from the failed verification"
+      "note": "Export silence fix, finishing review fixes and proofs"
+    },
+    {
+      "ticket": "JAY-530",
+      "title": "Verification skills fix lane",
+      "state": "waiting",
+      "machine": "Mac mini",
+      "note": "Verification skills fix lane"
+    },
+    {
+      "ticket": "JAY-1874",
+      "title": "Session replay masking build",
+      "state": "waiting",
+      "machine": "Mac mini",
+      "note": "Session replay masking build"
+    },
+    {
+      "ticket": "JAY-1688",
+      "title": "Fix uploading deck not rendering at upload start",
+      "state": "waiting",
+      "machine": "Mac mini",
+      "note": "Fix uploading deck not rendering at upload start"
+    },
+    {
+      "ticket": "JAY-1451",
+      "title": "Verification rerun, 429 flakiness under full CI",
+      "state": "waiting",
+      "machine": "Mac mini",
+      "note": "Verification rerun, 429 flakiness under full CI"
+    },
+    {
+      "ticket": "JAY-1658",
+      "title": "Paired review of PR #1189, camera smoothness",
+      "state": "running",
+      "machine": "MacBook",
+      "note": "Paired review of PR #1189, camera smoothness"
+    },
+    {
+      "ticket": "JAY-1655",
+      "title": "Paired review of website PR #59, status feed",
+      "state": "running",
+      "machine": "MacBook",
+      "note": "Paired review of website PR #59, status feed"
     },
     {
       "ticket": "JAY-1681",
       "title": "Tap to focus and tap to set exposure build",
-      "state": "waiting",
+      "state": "running",
       "machine": "MacBook",
       "note": "Tap to focus and tap to set exposure build"
-    },
-    {
-      "ticket": "JAY-1874",
-      "title": "Session replay masking, PR #1185 CI rerun",
-      "state": "waiting",
-      "machine": "Mac mini",
-      "note": "Session replay masking, PR #1185 CI rerun"
-    },
-    {
-      "ticket": "JAY-1451",
-      "title": "Verification double rerun through the MacBook pool",
-      "state": "waiting",
-      "machine": "Mac mini",
-      "note": "Verification double rerun through the MacBook pool"
-    },
-    {
-      "ticket": "JAY-1688",
-      "title": "Border fill follow-up, CI through the pool",
-      "state": "waiting",
-      "machine": "Mac mini",
-      "note": "Border fill follow-up, CI through the pool"
     }
   ],
   "stalled": [
     {
       "ticket": "JAY-574",
       "title": "PR #1152 in convergence, fix sweep passed",
-      "minutes": 62
+      "minutes": 60,
+      "note": "Lane-less, escalated to the core loop at the 1 hour mark"
     },
     {
       "ticket": "JAY-1691",
       "title": "PR #1135 in convergence, re-review owed",
-      "minutes": 62
+      "minutes": 60,
+      "note": "Lane-less, escalated to the core loop at the 1 hour mark"
     },
     {
       "ticket": "JAY-1744",
       "title": "PR #1137 dirty, rebase and review owed",
-      "minutes": 62
+      "minutes": 60,
+      "note": "Lane-less, escalated to the core loop at the 1 hour mark"
     },
     {
       "ticket": "JAY-1762",
       "title": "Reflex disposition layer, holding unconfirmed",
-      "minutes": 62
+      "minutes": 60,
+      "note": "Lane-less, escalated to the core loop at the 1 hour mark"
     },
     {
       "ticket": "JAY-1869",
       "title": "Lifetime spend live, closing disposition owed",
-      "minutes": 62
+      "minutes": 60,
+      "note": "Lane-less, escalated to the core loop at the 1 hour mark"
     },
     {
       "ticket": "JAY-1894",
       "title": "Evidence complete, closing disposition owed",
-      "minutes": 62
+      "minutes": 60,
+      "note": "Lane-less, escalated to the core loop at the 1 hour mark"
     }
   ],
   "laneless": {
     "count": 6,
-    "minutes": 62
+    "minutes": 60
   },
   "decisions": {
     "owed": 0,
@@ -101,40 +114,53 @@
     "items": []
   },
   "loops": {
-    "healthy": 8,
-    "total": 8,
+    "healthy": 9,
+    "total": 9,
     "items": [
       {
         "name": "t3-core-loop",
-        "healthy": true
-      },
-      {
-        "name": "stall-watchdog",
-        "healthy": true
+        "healthy": true,
+        "note": "Last run 00:36 HST, succeeded"
       },
       {
         "name": "todo-pull-loop",
-        "healthy": true
+        "healthy": true,
+        "note": "Last run 00:37 HST, succeeded"
       },
       {
         "name": "decision-inbox-sweep",
-        "healthy": true
+        "healthy": true,
+        "note": "Last run 00:39 HST, succeeded"
       },
       {
         "name": "factory-closeout-loop",
-        "healthy": true
+        "healthy": true,
+        "note": "Last run 00:37 HST, succeeded"
+      },
+      {
+        "name": "stall-watchdog",
+        "healthy": true,
+        "note": "Last run 00:40 HST, succeeded"
       },
       {
         "name": "factory-cross-audit",
-        "healthy": true
+        "healthy": true,
+        "note": "Last run 00:28 HST, succeeded"
       },
       {
-        "name": "dash-factory-feed",
-        "healthy": true
+        "name": "brain-activity-sync",
+        "healthy": true,
+        "note": "Last run 00:37 HST, succeeded"
       },
       {
         "name": "daily-morning-start",
-        "healthy": true
+        "healthy": true,
+        "note": "Last run Dec 11 07:26 HST, succeeded, next 07:30 HST"
+      },
+      {
+        "name": "dash-factory-feed",
+        "healthy": true,
+        "note": "This run, in progress"
       }
     ]
   }
