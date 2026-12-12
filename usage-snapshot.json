@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T03:22:28Z",
+  "generated_at": "2026-12-12T03:36:46Z",
   "ticket": "JAY-1869",
   "posthog": {
     "status": "ok",
@@ -105,7 +105,7 @@
   "modal": {
     "status": "ok",
     "month": "2026-12",
-    "month_to_date_usd": 59.74,
+    "month_to_date_usd": 59.79,
     "cap_usd": 200.0,
     "percent_of_cap": 29.9,
     "daily_cumulative_usd": [
@@ -155,7 +155,7 @@
       },
       {
         "day": "2026-12-12",
-        "cumulative_usd": 59.74
+        "cumulative_usd": 59.79
       }
     ],
     "daily_average_usd": 4.98,
@@ -179,5 +179,46 @@
     "on_latest_build": 11,
     "on_older_build": 9,
     "build_split_basis": "people active in last 30d, each counted once on their most recent app-reported build (PostHog); ASC has no per-tester build"
+  },
+  "spend_db": {
+    "status": "ok",
+    "accounts_with_a_cut": 7,
+    "new_accounts_7d": 2,
+    "active_accounts_7d": 4,
+    "median_cuts_per_active_account_7d": 11.5,
+    "cuts_all_time": 178,
+    "cuts_7d": 50,
+    "cuts_by_status_7d": {
+      "cancelled": 2,
+      "done": 48
+    },
+    "exported_7d": 18,
+    "cut_attempts_7d": 51,
+    "accounts_note": "accounts = distinct users with at least one cut; total sign-ups are not readable by this login (auth schema not granted)",
+    "cost_per_cut_7d": {
+      "finished_cuts": 48,
+      "median_usd": 0.0077,
+      "p90_usd": 0.0186,
+      "by_provider_median_usd": {
+        "AssemblyAI": 0.0045,
+        "Claude Haiku (picker)": 0.0013,
+        "Gemini Flash (picker)": 0.0011
+      },
+      "by_size_median_usd": {
+        "Large, over 5 min": {
+          "cuts": 1,
+          "median_usd": 0.0878
+        },
+        "Medium, 1 to 5 min": {
+          "cuts": 23,
+          "median_usd": 0.0113
+        },
+        "Small, up to 1 min": {
+          "cuts": 24,
+          "median_usd": 0.0057
+        }
+      },
+      "basis": "cuts.cost_usd for cuts finished (status done) in the last 7 days; provider split = per-cut sum of ledger.spend.charged by provider, median across those cuts; Modal compute has no per-cut key and is not in the provider split"
+    }
   }
 }
