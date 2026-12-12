@@ -1,7 +1,15 @@
 {
-  "generated_at": "2026-12-12T11:22:40-10:00",
-  "note": "Hourly refresh: no lanes running, no stalled tickets, no decisions owed, all 9 loops healthy",
-  "lanes": [],
+  "generated_at": "2026-12-12T11:39:00-10:00",
+  "note": "1 lane running: JAY-1691 rebuild launched on the mini, no stalled tickets, no decisions owed, all 9 loops healthy",
+  "lanes": [
+    {
+      "ticket": "JAY-1691",
+      "title": "Feedback note save and withdraw flow rebuild",
+      "state": "running",
+      "machine": "mini",
+      "note": "Opus 5.5, Ultra, plan PR #1193"
+    }
+  ],
   "stalled": [],
   "laneless": {
     "count": 0,
@@ -19,37 +27,37 @@
       {
         "name": "t3-core-loop",
         "healthy": true,
-        "note": "Last run 11:21 HST, succeeded"
+        "note": "Last completed run 11:30 HST, succeeded, current run in flight"
       },
       {
         "name": "todo-pull-loop",
         "healthy": true,
-        "note": "Last run 11:22 HST, succeeded"
+        "note": "Last run 11:37 HST, succeeded"
       },
       {
         "name": "decision-inbox-sweep",
         "healthy": true,
-        "note": "Last completed run 11:07 HST, succeeded, current run in flight"
+        "note": "Last run 11:37 HST, succeeded"
       },
       {
         "name": "factory-closeout-loop",
         "healthy": true,
-        "note": "Last run 11:22 HST, succeeded"
+        "note": "Last run 11:37 HST, succeeded"
       },
       {
         "name": "stall-watchdog",
         "healthy": true,
-        "note": "Last run 11:19 HST, succeeded"
+        "note": "Last run 11:29 HST, succeeded"
       },
       {
         "name": "factory-cross-audit",
         "healthy": true,
-        "note": "Last run 10:58 HST, succeeded"
+        "note": "Last run 11:28 HST, succeeded"
       },
       {
         "name": "brain-activity-sync",
         "healthy": true,
-        "note": "Last run 10:34 HST, succeeded"
+        "note": "Last completed run 10:34 HST, succeeded, current run in flight"
       },
       {
         "name": "daily-morning-start",
