@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T03:36:46Z",
+  "generated_at": "2026-12-12T04:36:59Z",
   "ticket": "JAY-1869",
   "posthog": {
     "status": "ok",
@@ -64,7 +64,7 @@
       },
       {
         "day": "2026-12-12",
-        "count": 0
+        "count": 1
       }
     ],
     "new_tester_funnel_7d": {
@@ -77,7 +77,7 @@
       {
         "method": "apple",
         "step": "sign_in",
-        "count": 41
+        "count": 42
       },
       {
         "method": "google",
@@ -85,7 +85,7 @@
         "count": 2
       }
     ],
-    "sign_in_failed_7d_total": 43
+    "sign_in_failed_7d_total": 44
   },
   "sentry": {
     "status": "ok",
@@ -105,9 +105,9 @@
   "modal": {
     "status": "ok",
     "month": "2026-12",
-    "month_to_date_usd": 59.79,
+    "month_to_date_usd": 60.04,
     "cap_usd": 200.0,
-    "percent_of_cap": 29.9,
+    "percent_of_cap": 30.0,
     "daily_cumulative_usd": [
       {
         "day": "2026-12-01",
@@ -155,11 +155,11 @@
       },
       {
         "day": "2026-12-12",
-        "cumulative_usd": 59.79
+        "cumulative_usd": 60.04
       }
     ],
-    "daily_average_usd": 4.98,
-    "projected_month_end_usd": 154.38,
+    "daily_average_usd": 5.0,
+    "projected_month_end_usd": 155.0,
     "projection_basis": "daily average over 12 days elapsed x 31 days in month"
   },
   "testflight": {
@@ -171,7 +171,7 @@
       "INVITED": 6,
       "INSTALLED": 4
     },
-    "checked_at": "2026-12-12T03:19:18Z",
+    "checked_at": "2026-12-12T03:39:12Z",
     "latest_build": "19",
     "invited_7d_plus_never_installed": null,
     "invite_age_tracking_since": "2026-12-11",
