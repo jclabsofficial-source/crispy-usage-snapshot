@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T08:37:19-10:00",
-  "note": "Hourly refresh: no lanes running, no stalled tickets, no decisions owed and uncarded, todo-pull-loop still overdue",
+  "generated_at": "2026-12-12T09:22:09-10:00",
+  "note": "todo-pull-loop recovered: last completed run 09:11 HST succeeded and a new run is in flight; all 9 loops healthy, no lanes running, no stalled tickets, no decisions owed",
   "lanes": [],
   "stalled": [],
   "laneless": {
@@ -13,38 +13,38 @@
     "items": []
   },
   "loops": {
-    "healthy": 8,
+    "healthy": 9,
     "total": 9,
     "items": [
       {
         "name": "t3-core-loop",
         "healthy": true,
-        "note": "Last run 08:36 HST, succeeded"
+        "note": "Last run 09:21 HST, succeeded"
       },
       {
         "name": "todo-pull-loop",
-        "healthy": false,
-        "note": "Last completed run 05:22 HST, over twice its 15 min cadence, 05:36 run still running and later runs queued"
+        "healthy": true,
+        "note": "Last completed run 09:11 HST, succeeded, current run in flight"
       },
       {
         "name": "decision-inbox-sweep",
         "healthy": true,
-        "note": "Last completed run 08:22 HST, succeeded, current run in flight"
+        "note": "Last completed run 09:07 HST, succeeded, current run in flight"
       },
       {
         "name": "factory-closeout-loop",
         "healthy": true,
-        "note": "Last run 08:36 HST, succeeded"
+        "note": "Last run 09:21 HST, succeeded"
       },
       {
         "name": "stall-watchdog",
         "healthy": true,
-        "note": "Last run 08:29 HST, succeeded"
+        "note": "Last run 09:19 HST, succeeded"
       },
       {
         "name": "factory-cross-audit",
         "healthy": true,
-        "note": "Last run 08:28 HST, succeeded"
+        "note": "Last run 08:58 HST, succeeded"
       },
       {
         "name": "brain-activity-sync",
