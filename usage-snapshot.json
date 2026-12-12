@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:37:28Z",
+  "generated_at": "2026-12-12T06:52:14Z",
   "ticket": "JAY-1869",
   "posthog": {
     "status": "ok",
@@ -105,7 +105,7 @@
   "modal": {
     "status": "ok",
     "month": "2026-12",
-    "month_to_date_usd": 60.52,
+    "month_to_date_usd": 60.59,
     "cap_usd": 200.0,
     "percent_of_cap": 30.3,
     "daily_cumulative_usd": [
@@ -155,11 +155,11 @@
       },
       {
         "day": "2026-12-12",
-        "cumulative_usd": 60.52
+        "cumulative_usd": 60.59
       }
     ],
-    "daily_average_usd": 5.04,
-    "projected_month_end_usd": 156.24,
+    "daily_average_usd": 5.05,
+    "projected_month_end_usd": 156.55,
     "projection_basis": "daily average over 12 days elapsed x 31 days in month"
   },
   "testflight": {
@@ -171,7 +171,7 @@
       "INVITED": 6,
       "INSTALLED": 4
     },
-    "checked_at": "2026-12-12T05:39:16Z",
+    "checked_at": "2026-12-12T06:39:17Z",
     "latest_build": "19",
     "invited_7d_plus_never_installed": null,
     "invite_age_tracking_since": "2026-12-11",
@@ -220,5 +220,9 @@
       },
       "basis": "cuts.cost_usd for cuts finished (status done) in the last 7 days; provider split = per-cut sum of ledger.spend.charged by provider, median across those cuts; Modal compute has no per-cut key and is not in the provider split"
     }
+  },
+  "github_actions": {
+    "status": "error",
+    "error": "RuntimeError: gh api /users/jclabsofficial-source/settings/billing/usage failed: gh: This API operation needs the \"user\" scope. To request it, run:  gh auth refresh -h github.com -s user"
   }
 }
