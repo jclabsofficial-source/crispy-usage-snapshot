@@ -1,112 +1,61 @@
 {
-  "generated_at": "2026-12-12T00:43:00-10:00",
-  "note": "JAY-1825 continuation lane is live again, Neon reviews for JAY-1658 and JAY-1655 started, JAY-626 lane finished",
+  "generated_at": "2026-12-12T00:53:01-10:00",
+  "note": "Stalled list down from 6 to 1, only JAY-1762 left lane-less; JAY-1825 lane and the MacBook reviews finished, JAY-530 lane running again",
   "lanes": [
     {
       "ticket": "JAY-1181",
       "title": "Crash scrubber file-name leak fix round",
       "state": "running",
       "machine": "Mac mini",
-      "note": "Crash scrubber file-name leak fix round"
-    },
-    {
-      "ticket": "JAY-1825",
-      "title": "Export silence fix, finishing review fixes and proofs",
-      "state": "waiting",
-      "machine": "Mac mini",
-      "note": "Export silence fix, finishing review fixes and proofs"
+      "note": "Crash scrubber file-name leak fix round, Opus"
     },
     {
       "ticket": "JAY-530",
       "title": "Verification skills fix lane",
-      "state": "waiting",
+      "state": "running",
       "machine": "Mac mini",
-      "note": "Verification skills fix lane"
+      "note": "Verification skills fix lane, Sonnet, running again"
     },
     {
       "ticket": "JAY-1874",
       "title": "Session replay masking build",
       "state": "waiting",
       "machine": "Mac mini",
-      "note": "Session replay masking build"
+      "note": "Session replay masking build, waiting on PR 1185 watch"
+    },
+    {
+      "ticket": "JAY-1744",
+      "title": "Batch editing add to batch reliability build",
+      "state": "waiting",
+      "machine": "Mac mini",
+      "note": "Batch add reliability build, waiting on full CI through the remote pool"
     },
     {
       "ticket": "JAY-1688",
       "title": "Fix uploading deck not rendering at upload start",
       "state": "waiting",
       "machine": "Mac mini",
-      "note": "Fix uploading deck not rendering at upload start"
+      "note": "Fix uploading deck not rendering at upload start, waiting on CI proof run"
     },
     {
       "ticket": "JAY-1451",
       "title": "Verification rerun, 429 flakiness under full CI",
       "state": "waiting",
       "machine": "Mac mini",
-      "note": "Verification rerun, 429 flakiness under full CI"
-    },
-    {
-      "ticket": "JAY-1658",
-      "title": "Paired review of PR #1189, camera smoothness",
-      "state": "running",
-      "machine": "MacBook",
-      "note": "Paired review of PR #1189, camera smoothness"
-    },
-    {
-      "ticket": "JAY-1655",
-      "title": "Paired review of website PR #59, status feed",
-      "state": "running",
-      "machine": "MacBook",
-      "note": "Paired review of website PR #59, status feed"
-    },
-    {
-      "ticket": "JAY-1681",
-      "title": "Tap to focus and tap to set exposure build",
-      "state": "running",
-      "machine": "MacBook",
-      "note": "Tap to focus and tap to set exposure build"
+      "note": "Verification rerun, 429 flakiness under full CI, waiting on suite runs"
     }
   ],
   "stalled": [
     {
-      "ticket": "JAY-574",
-      "title": "PR #1152 in convergence, fix sweep passed",
-      "minutes": 60,
-      "note": "Lane-less, escalated to the core loop at the 1 hour mark"
-    },
-    {
-      "ticket": "JAY-1691",
-      "title": "PR #1135 in convergence, re-review owed",
-      "minutes": 60,
-      "note": "Lane-less, escalated to the core loop at the 1 hour mark"
-    },
-    {
-      "ticket": "JAY-1744",
-      "title": "PR #1137 dirty, rebase and review owed",
-      "minutes": 60,
-      "note": "Lane-less, escalated to the core loop at the 1 hour mark"
-    },
-    {
       "ticket": "JAY-1762",
-      "title": "Reflex disposition layer, holding unconfirmed",
-      "minutes": 60,
-      "note": "Lane-less, escalated to the core loop at the 1 hour mark"
-    },
-    {
-      "ticket": "JAY-1869",
-      "title": "Lifetime spend live, closing disposition owed",
-      "minutes": 60,
-      "note": "Lane-less, escalated to the core loop at the 1 hour mark"
-    },
-    {
-      "ticket": "JAY-1894",
-      "title": "Evidence complete, closing disposition owed",
-      "minutes": 60,
-      "note": "Lane-less, escalated to the core loop at the 1 hour mark"
+      "title": "Reflex disposition layer, awaiting disposition, deadline 01:08 HST",
+      "minutes": 70,
+      "note": "Lane-less 70 min since the 23:42 HST first sighting; watchdog sent it to the core loop at 00:38 HST and renewed at 00:48 HST; no lane, closing, or receipt verified yet, disposition due by 01:08 HST"
     }
   ],
   "laneless": {
-    "count": 6,
-    "minutes": 60
+    "count": 1,
+    "minutes": 70
   },
   "decisions": {
     "owed": 0,
@@ -120,7 +69,7 @@
       {
         "name": "t3-core-loop",
         "healthy": true,
-        "note": "Last run 00:36 HST, succeeded"
+        "note": "Last run 00:47 HST, succeeded"
       },
       {
         "name": "todo-pull-loop",
@@ -140,7 +89,7 @@
       {
         "name": "stall-watchdog",
         "healthy": true,
-        "note": "Last run 00:40 HST, succeeded"
+        "note": "Last run 00:50 HST, succeeded"
       },
       {
         "name": "factory-cross-audit",
