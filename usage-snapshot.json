@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T05:37:13Z",
+  "generated_at": "2026-12-12T06:37:28Z",
   "ticket": "JAY-1869",
   "posthog": {
     "status": "ok",
@@ -105,9 +105,9 @@
   "modal": {
     "status": "ok",
     "month": "2026-12",
-    "month_to_date_usd": 60.28,
+    "month_to_date_usd": 60.52,
     "cap_usd": 200.0,
-    "percent_of_cap": 30.1,
+    "percent_of_cap": 30.3,
     "daily_cumulative_usd": [
       {
         "day": "2026-12-01",
@@ -155,11 +155,11 @@
       },
       {
         "day": "2026-12-12",
-        "cumulative_usd": 60.28
+        "cumulative_usd": 60.52
       }
     ],
-    "daily_average_usd": 5.02,
-    "projected_month_end_usd": 155.62,
+    "daily_average_usd": 5.04,
+    "projected_month_end_usd": 156.24,
     "projection_basis": "daily average over 12 days elapsed x 31 days in month"
   },
   "testflight": {
@@ -171,7 +171,7 @@
       "INVITED": 6,
       "INSTALLED": 4
     },
-    "checked_at": "2026-12-12T04:39:14Z",
+    "checked_at": "2026-12-12T05:39:16Z",
     "latest_build": "19",
     "invited_7d_plus_never_installed": null,
     "invite_age_tracking_since": "2026-12-11",
