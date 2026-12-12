@@ -1,8 +1,13 @@
 {
-  "generated_at": "2026-12-12T03:00:10Z",
+  "generated_at": "2026-12-12T03:19:19Z",
   "ticket": "JAY-1869",
   "posthog": {
     "status": "ok",
+    "cuts_finished_7d": 49,
+    "cuts_failed_7d": 2,
+    "cuts_definition": "finished = distinct cut_id with cut_completed; failed = distinct cut_id with cut_failed or cut_request_failed",
+    "active_testers_7d": 19,
+    "sign_in_total_7d": 15,
     "cuts_started_per_day_14d": [
       {
         "day": "2026-11-29",
@@ -65,7 +70,7 @@
       "first_opens": 12,
       "first_opens_definition": "people whose first-ever Application Opened/Installed/onboarding_screen_viewed is in the window",
       "sign_ups": 5,
-      "first_cuts": 3
+      "first_cuts": 4
     },
     "sign_in_failed_7d": [
       {
@@ -99,9 +104,62 @@
   "modal": {
     "status": "ok",
     "month": "2026-12",
-    "month_to_date_usd": 59.56,
+    "month_to_date_usd": 59.72,
     "cap_usd": 200.0,
-    "percent_of_cap": 29.8
+    "percent_of_cap": 29.9,
+    "daily_cumulative_usd": [
+      {
+        "day": "2026-12-01",
+        "cumulative_usd": 1.98
+      },
+      {
+        "day": "2026-12-02",
+        "cumulative_usd": 6.47
+      },
+      {
+        "day": "2026-12-03",
+        "cumulative_usd": 7.97
+      },
+      {
+        "day": "2026-12-04",
+        "cumulative_usd": 14.81
+      },
+      {
+        "day": "2026-12-05",
+        "cumulative_usd": 21.92
+      },
+      {
+        "day": "2026-12-06",
+        "cumulative_usd": 27.69
+      },
+      {
+        "day": "2026-12-07",
+        "cumulative_usd": 33.95
+      },
+      {
+        "day": "2026-12-08",
+        "cumulative_usd": 39.83
+      },
+      {
+        "day": "2026-12-09",
+        "cumulative_usd": 46.65
+      },
+      {
+        "day": "2026-12-10",
+        "cumulative_usd": 53.03
+      },
+      {
+        "day": "2026-12-11",
+        "cumulative_usd": 58.79
+      },
+      {
+        "day": "2026-12-12",
+        "cumulative_usd": 59.72
+      }
+    ],
+    "daily_average_usd": 4.98,
+    "projected_month_end_usd": 154.38,
+    "projection_basis": "daily average over 12 days elapsed x 31 days in month"
   },
   "testflight": {
     "status": "ok",
@@ -112,6 +170,13 @@
       "INVITED": 6,
       "INSTALLED": 4
     },
-    "checked_at": "2026-12-12T02:39:11Z"
+    "checked_at": "2026-12-12T03:19:18Z",
+    "latest_build": "19",
+    "invited_7d_plus_never_installed": null,
+    "invite_age_tracking_since": "2026-12-11",
+    "invite_age_note": "App Store Connect exposes no invite date; counted from first-seen tracking, which reaches 7 days of history on 2026-12-18",
+    "on_latest_build": 11,
+    "on_older_build": 22,
+    "build_split_basis": "people active in last 30d by app-reported build (PostHog); ASC has no per-tester build"
   }
 }
