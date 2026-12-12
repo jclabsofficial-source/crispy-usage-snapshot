@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T02:52:52-10:00",
-  "note": "JAY-530 is now running and the JAY-1691 re-review is running on the MacBook, JAY-1181 still running, no stalled tickets, no decisions owed",
+  "generated_at": "2026-12-12T03:08:02-10:00",
+  "note": "JAY-530 and JAY-1688 lanes finished, JAY-1691 plan critique for PR 1193 now running on the MacBook, stall-watchdog last run failed, no stalled tickets, no decisions owed",
   "lanes": [
     {
       "ticket": "JAY-1181",
@@ -10,32 +10,25 @@
       "note": "Crash scrubber build for PR 1187, Opus, running"
     },
     {
-      "ticket": "JAY-530",
-      "title": "Verification skills fix lane",
-      "state": "running",
-      "machine": "Mac mini",
-      "note": "Verification skills fix lane, Sonnet, running, was waiting last snapshot"
-    },
-    {
       "ticket": "JAY-1691",
-      "title": "Thumbs-down reasons re-review for PR 1135",
+      "title": "Plan critique round 1 for PR 1193, feedback notes plan",
       "state": "running",
       "machine": "MacBook",
-      "note": "Re-review of PR 1135, Astra, running, build finished"
+      "note": "Plan critique of PR 1193, Neon, running"
     },
     {
       "ticket": "JAY-1825",
       "title": "Export audio silence, finish review fixes and open the PR",
       "state": "waiting",
       "machine": "Mac mini",
-      "note": "Continuation for PR 1181, export audio silence, Opus, waiting on CI and sweeps"
+      "note": "Continuation for PR 1181, export audio silence, Opus, waiting"
     },
     {
       "ticket": "JAY-1655",
       "title": "Status page build, incident page",
       "state": "waiting",
       "machine": "Mac mini",
-      "note": "Status page build, Sonnet, waiting on CI"
+      "note": "Status page build, Sonnet, waiting"
     },
     {
       "ticket": "JAY-1744",
@@ -43,13 +36,6 @@
       "state": "waiting",
       "machine": "Mac mini",
       "note": "Batch add reliability build, Opus, waiting"
-    },
-    {
-      "ticket": "JAY-1688",
-      "title": "Fix uploading deck not rendering at upload start",
-      "state": "waiting",
-      "machine": "Mac mini",
-      "note": "Fix uploading deck not rendering, Sonnet, waiting on CI"
     },
     {
       "ticket": "JAY-1451",
@@ -70,13 +56,13 @@
     "items": []
   },
   "loops": {
-    "healthy": 9,
+    "healthy": 8,
     "total": 9,
     "items": [
       {
         "name": "t3-core-loop",
         "healthy": true,
-        "note": "Last run 02:52 HST, succeeded"
+        "note": "Last run 03:03 HST, succeeded"
       },
       {
         "name": "todo-pull-loop",
@@ -86,7 +72,7 @@
       {
         "name": "decision-inbox-sweep",
         "healthy": true,
-        "note": "Last run 02:37 HST, succeeded, run in flight"
+        "note": "Last run 02:52 HST, succeeded"
       },
       {
         "name": "factory-closeout-loop",
@@ -95,13 +81,13 @@
       },
       {
         "name": "stall-watchdog",
-        "healthy": true,
-        "note": "Last run 02:49 HST, succeeded"
+        "healthy": false,
+        "note": "Last run 03:06 HST, failed"
       },
       {
         "name": "factory-cross-audit",
         "healthy": true,
-        "note": "Last run 02:28 HST, succeeded"
+        "note": "Last run 03:00 HST, succeeded"
       },
       {
         "name": "brain-activity-sync",
