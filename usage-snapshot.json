@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T02:52:03Z",
+  "generated_at": "2026-12-12T03:00:10Z",
   "ticket": "JAY-1869",
   "posthog": {
     "status": "ok",
@@ -82,13 +82,24 @@
     "sign_in_failed_7d_total": 43
   },
   "sentry": {
-    "status": "error",
-    "error": "HTTP 401 Unauthorized: Invalid token"
+    "status": "ok",
+    "projects": {
+      "crispy-ai": {
+        "unresolved_issues": 6,
+        "error_events_7d": 48,
+        "fatal_events_7d": 0
+      },
+      "crispy-ai-server": {
+        "unresolved_issues": 4,
+        "error_events_7d": 2,
+        "fatal_events_7d": 0
+      }
+    }
   },
   "modal": {
     "status": "ok",
     "month": "2026-12",
-    "month_to_date_usd": 59.53,
+    "month_to_date_usd": 59.56,
     "cap_usd": 200.0,
     "percent_of_cap": 29.8
   },
