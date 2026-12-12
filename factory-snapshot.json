@@ -1,22 +1,7 @@
 {
-  "generated_at": "2026-12-12T04:37:38-10:00",
-  "note": "JAY-1825 fix lane now waiting on its full battery task, JAY-1451 verification still waiting, no lanes running, no stalled tickets, no decisions owed, all 9 loops healthy",
-  "lanes": [
-    {
-      "ticket": "JAY-1825",
-      "title": "Export audio silence fix, PR #1181 fix round 2",
-      "state": "waiting",
-      "machine": "Mac mini",
-      "note": "Continuation lane, Opus, waiting on a full battery background task"
-    },
-    {
-      "ticket": "JAY-1451",
-      "title": "Verification rerun, 429 flakiness under full CI",
-      "state": "waiting",
-      "machine": "Mac mini",
-      "note": "Verification rerun, 429 flakiness under full CI, Sonnet, waiting on a background suite task"
-    }
-  ],
+  "generated_at": "2026-12-12T05:22:18-10:00",
+  "note": "No lanes running now, JAY-1825 and JAY-1451 lanes completed, no stalled tickets, no decisions owed, all 9 loops healthy",
+  "lanes": [],
   "stalled": [],
   "laneless": {
     "count": 0,
@@ -34,32 +19,32 @@
       {
         "name": "t3-core-loop",
         "healthy": true,
-        "note": "Last run 04:36 HST, succeeded"
+        "note": "Last run 05:22 HST, succeeded"
       },
       {
         "name": "todo-pull-loop",
         "healthy": true,
-        "note": "Last run 04:23 HST, succeeded, next run in flight"
+        "note": "Last run 05:08 HST, succeeded, next run in flight"
       },
       {
         "name": "decision-inbox-sweep",
         "healthy": true,
-        "note": "Last run 04:22 HST, succeeded, next run in flight"
+        "note": "Last run 05:07 HST, succeeded, next run in flight"
       },
       {
         "name": "factory-closeout-loop",
         "healthy": true,
-        "note": "Last run 04:23 HST, succeeded, next run in flight"
+        "note": "Last run 05:07 HST, succeeded, next run in flight"
       },
       {
         "name": "stall-watchdog",
         "healthy": true,
-        "note": "Last run 04:29 HST, succeeded"
+        "note": "Last run 05:20 HST, succeeded"
       },
       {
         "name": "factory-cross-audit",
         "healthy": true,
-        "note": "Last run 04:28 HST, succeeded"
+        "note": "Last run 04:58 HST, succeeded"
       },
       {
         "name": "brain-activity-sync",
