@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T08:10:31Z",
+  "generated_at": "2026-12-12T08:11:12Z",
   "ticket": "JAY-1869",
   "posthog": {
     "status": "ok",
@@ -224,14 +224,230 @@
   "github_actions": {
     "status": "ok",
     "month": "2026-12",
-    "gross_usd": 80.01,
-    "net_usd": 68.01,
-    "total_minutes_used": 13335,
+    "gross_usd": 80.11,
+    "net_usd": 68.11,
+    "total_minutes_used": 13351,
     "paid_minutes_used": null,
     "included_minutes": null,
     "minutes_by_sku": {
-      "Actions Linux": 13335
+      "Actions Linux": 13351
     },
     "basis": "GitHub billing usage API (unified endpoint), current calendar month; gross is pre-discount list value of Actions minutes, net is after included minutes and discounts (what is actually billed); minute totals summed from usage items because GitHub retired the legacy Actions summary endpoint (HTTP 410)"
+  },
+  "lifetime": {
+    "status": "ok",
+    "currency": "USD",
+    "subtotalRead": 490.21,
+    "subtotalRecordedEstimated": 2194.99,
+    "excluded_from_subtotals": [],
+    "sources": {
+      "modal": {
+        "status": "ok",
+        "provenance": "read",
+        "currency": "USD",
+        "total": 137.58,
+        "startDate": "2026-11-04",
+        "monthly": [
+          {
+            "month": "2026-11",
+            "usd": 76.34
+          },
+          {
+            "month": "2026-12",
+            "usd": 61.24
+          }
+        ],
+        "note": "modal billing report, metered usage before plan credits, all environments"
+      },
+      "github_actions": {
+        "status": "ok",
+        "provenance": "read",
+        "currency": "USD",
+        "total": 148.51,
+        "startDate": "2026-07-15",
+        "monthly": [
+          {
+            "month": "2026-07",
+            "usd": 0.0,
+            "gross_usd": 0.14
+          },
+          {
+            "month": "2026-08",
+            "usd": 0.0,
+            "gross_usd": 0.25
+          },
+          {
+            "month": "2026-10",
+            "usd": 13.43,
+            "gross_usd": 25.44
+          },
+          {
+            "month": "2026-11",
+            "usd": 66.97,
+            "gross_usd": 78.97
+          },
+          {
+            "month": "2026-12",
+            "usd": 68.11,
+            "gross_usd": 80.11
+          }
+        ],
+        "note": "GitHub billing usage API, Actions only; usd is net billed, gross_usd is list value before included minutes",
+        "total_gross": 184.91
+      },
+      "ai_providers_ledger": {
+        "status": "ok",
+        "provenance": "read",
+        "currency": "USD",
+        "total": 4.38,
+        "startDate": "2026-11-09",
+        "monthly": [
+          {
+            "month": "2026-11",
+            "usd": 3.1708
+          },
+          {
+            "month": "2026-12",
+            "usd": 1.2092
+          }
+        ],
+        "note": "ledger.spend.charged, every AI-provider row (all cuts, stages and experiment arms); spend before the ledger's first row is not in it"
+      },
+      "vercel": {
+        "status": "ok",
+        "provenance": "read",
+        "currency": "USD",
+        "total": 199.74,
+        "startDate": "2026-03-19",
+        "monthly": [
+          {
+            "month": "2026-03",
+            "usd": 7.74
+          },
+          {
+            "month": "2026-04",
+            "usd": 19.96
+          },
+          {
+            "month": "2026-05",
+            "usd": 20.04
+          },
+          {
+            "month": "2026-06",
+            "usd": 19.96
+          },
+          {
+            "month": "2026-07",
+            "usd": 20.04
+          },
+          {
+            "month": "2026-08",
+            "usd": 20.0
+          },
+          {
+            "month": "2026-09",
+            "usd": 19.96
+          },
+          {
+            "month": "2026-10",
+            "usd": 29.4
+          },
+          {
+            "month": "2026-11",
+            "usd": 33.94
+          },
+          {
+            "month": "2026-12",
+            "usd": 8.7
+          }
+        ],
+        "note": "billed cost, whole Vercel team (includes non-QuickCut projects and months before QuickCut). One-time read 2026-12-12; the hourly job has no Vercel token, so it does not refresh.",
+        "as_of": "2026-12-12"
+      },
+      "codex": {
+        "status": "ok",
+        "provenance": "estimated",
+        "currency": "USD",
+        "total": 1400.0,
+        "startDate": "2026-05-18",
+        "monthly_rate": 200.0,
+        "months_charged": 7,
+        "note": "start inferred: earliest Codex session on this mini reporting plan_type pro (~/.codex); billing start not on record. From the QuickCut repo's first commit (2026-10-25) it would be $400. Brain CORE records two Codex Pro subscriptions; only the one recorded $200 is counted. Total = rate x monthly charges since start."
+      },
+      "claude_ultra": {
+        "status": "ok",
+        "provenance": "recorded",
+        "currency": "USD",
+        "total": 400.0,
+        "startDate": "2026-10-24",
+        "monthly_rate": 200.0,
+        "months_charged": 2,
+        "note": "start from this mini's Claude account record (subscriptionCreatedAt, Max 20x). Any earlier Claude plan is not counted. Total = rate x monthly charges since start."
+      },
+      "claude_max": {
+        "status": "ok",
+        "provenance": "recorded",
+        "currency": "USD",
+        "total": 200.0,
+        "startDate": "2026-11-09",
+        "monthly_rate": 100.0,
+        "months_charged": 2,
+        "note": "start from this mini's second Claude account record (subscriptionCreatedAt, Max 5x). Total = rate x monthly charges since start."
+      },
+      "muse_max": {
+        "status": "ok",
+        "provenance": "estimated",
+        "currency": "USD",
+        "total": 160.0,
+        "startDate": "2026-11-07",
+        "monthly_rate": 80.0,
+        "months_charged": 2,
+        "note": "start inferred: earliest brain record of Jon using Muse (inbox 2026-11-07); purchase date and plan at that date not on record. Total = rate x monthly charges since start."
+      },
+      "neon_google_ai_pro": {
+        "status": "ok",
+        "provenance": "recorded",
+        "currency": "USD",
+        "total": 9.99,
+        "startDate": "2026-12-10",
+        "monthly_rate": 9.99,
+        "months_charged": 1,
+        "note": "bought Dec 10, 2026 (JAY-1869); $9.99 promo, $19.99 from 2027-02-10. Total = rate x monthly charges since start."
+      },
+      "supabase_pro": {
+        "status": "ok",
+        "provenance": "estimated",
+        "currency": "USD",
+        "total": 25.0,
+        "startDate": "2026-11-17",
+        "monthly_rate": 25.0,
+        "months_charged": 1,
+        "note": "no invoice read route; recorded $25 base (cost report 2026-11-17). Start inferred: brain says Free on 2026-11-10, first Pro figure 2026-11-17. Compute add-ons not included. Total = rate x monthly charges since start."
+      },
+      "sentry": {
+        "status": "ok",
+        "provenance": "recorded",
+        "currency": "USD",
+        "total": 0.0,
+        "startDate": "2026-11-08",
+        "note": "Developer plan, $0; start = org created"
+      },
+      "posthog": {
+        "status": "ok",
+        "provenance": "recorded",
+        "currency": "USD",
+        "total": 0.0,
+        "startDate": "2026-11-15",
+        "note": "free plan, $0; start = first event"
+      },
+      "eas": {
+        "status": "not_tracked",
+        "note": "no spend history read from this machine (Expo connector lists builds, not dollars; no EXPO_TOKEN)"
+      },
+      "app_store_connect": {
+        "status": "not_tracked",
+        "note": "no spend read: the key on this mini reads TestFlight, not billing"
+      }
+    }
   }
 }
