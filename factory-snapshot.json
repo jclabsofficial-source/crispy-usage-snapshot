@@ -1,28 +1,88 @@
 {
-  "generated_at": "2026-12-12T12:22:26-10:00",
-  "note": "4 lanes running, up from 1: JAY-1163, JAY-1428 and JAY-1020 builds on the mini plus the JAY-1744 review on the MacBook; JAY-1691 is now waiting, no stalled tickets, no decisions owed, all 9 loops healthy",
+  "generated_at": "2026-12-12T12:37:36-10:00",
+  "note": "3 lanes running, all on the mini: the JAY-1744 MacBook review completed and its build is now running on the mini, JAY-1020 moved to waiting, no stalled tickets, no decisions owed, all 9 loops healthy",
   "lanes": [
-    {"ticket": "JAY-1163", "title": "Keep meaningful silent demo actions, Faith Script 14", "state": "running", "machine": "mini", "note": "Opus 5.5, Ultra, build"},
-    {"ticket": "JAY-1428", "title": "Analytics follow-ups, rethink plan", "state": "running", "machine": "mini", "note": "Opus 5.5, Ultra, build"},
-    {"ticket": "JAY-1020", "title": "App-matched replay on a separate Modal app", "state": "running", "machine": "mini", "note": "Sonnet 5.5, Ultra, build"},
-    {"ticket": "JAY-1744", "title": "Batch editing, review PR #1137 round 1", "state": "running", "machine": "MacBook", "note": "Neon, review"}
+    {
+      "ticket": "JAY-1163",
+      "title": "Keep meaningful silent demo actions, Faith Script 14",
+      "state": "running",
+      "machine": "mini",
+      "note": "Opus 5.5, Ultra, build"
+    },
+    {
+      "ticket": "JAY-1428",
+      "title": "Analytics follow-ups, rethink plan",
+      "state": "running",
+      "machine": "mini",
+      "note": "Opus 5.5, Ultra, build"
+    },
+    {
+      "ticket": "JAY-1744",
+      "title": "Batch add reliability from plan revision 11, PR #1137",
+      "state": "running",
+      "machine": "mini",
+      "note": "Opus 5.5, Max, build"
+    }
   ],
   "stalled": [],
-  "laneless": {"count": 0, "minutes": 0},
-  "decisions": {"owed": 0, "uncarded": 0, "items": []},
+  "laneless": {
+    "count": 0,
+    "minutes": 0
+  },
+  "decisions": {
+    "owed": 0,
+    "uncarded": 0,
+    "items": []
+  },
   "loops": {
     "healthy": 9,
     "total": 9,
     "items": [
-      {"name": "t3-core-loop", "healthy": true, "note": "Last run 12:16 HST succeeded, current run in flight"},
-      {"name": "todo-pull-loop", "healthy": true, "note": "Last run 12:21 HST succeeded"},
-      {"name": "decision-inbox-sweep", "healthy": true, "note": "Last completed run 12:08 HST succeeded, current run in flight"},
-      {"name": "factory-closeout-loop", "healthy": true, "note": "Last completed run 12:08 HST succeeded, current run in flight"},
-      {"name": "stall-watchdog", "healthy": true, "note": "Last run 12:20 HST succeeded"},
-      {"name": "factory-cross-audit", "healthy": true, "note": "Last run 11:58 HST succeeded"},
-      {"name": "brain-activity-sync", "healthy": true, "note": "Last run 11:38 HST succeeded"},
-      {"name": "daily-morning-start", "healthy": true, "note": "Last run today 07:27 HST succeeded"},
-      {"name": "dash-factory-feed", "healthy": true, "note": "This run, in progress"}
+      {
+        "name": "t3-core-loop",
+        "healthy": true,
+        "note": "Last run 12:31 HST succeeded, current run in flight"
+      },
+      {
+        "name": "todo-pull-loop",
+        "healthy": true,
+        "note": "Last completed run 12:21 HST succeeded, current run in flight"
+      },
+      {
+        "name": "decision-inbox-sweep",
+        "healthy": true,
+        "note": "Last completed run 12:23 HST succeeded, current run in flight"
+      },
+      {
+        "name": "factory-closeout-loop",
+        "healthy": true,
+        "note": "Last completed run 12:23 HST succeeded, current run in flight"
+      },
+      {
+        "name": "stall-watchdog",
+        "healthy": true,
+        "note": "Last run 12:30 HST succeeded"
+      },
+      {
+        "name": "factory-cross-audit",
+        "healthy": true,
+        "note": "Last run 12:28 HST succeeded"
+      },
+      {
+        "name": "brain-activity-sync",
+        "healthy": true,
+        "note": "Last run 12:36 HST succeeded"
+      },
+      {
+        "name": "daily-morning-start",
+        "healthy": true,
+        "note": "Last run today 07:27 HST succeeded"
+      },
+      {
+        "name": "dash-factory-feed",
+        "healthy": true,
+        "note": "This run, in progress"
+      }
     ]
   }
 }
