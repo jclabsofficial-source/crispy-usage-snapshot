@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T16:24:47-10:00",
-  "note": "JAY-1946 verification lane is running on the mini, JAY-1428 build lane finished with PR #1199 open, stall watchdog last run failed, no stalled tickets, no decisions owed, 8 of 9 loops healthy",
+  "generated_at": "2026-12-12T16:25:53-10:00",
+  "note": "JAY-1946 verification lane running on the mini, JAY-1428 build lane finished, stall watchdog last run failed, 2 merge decisions carded and awaiting Jon, no stalled tickets, 8 of 9 loops healthy",
   "lanes": [
     {
       "ticket": "JAY-1946",
@@ -44,9 +44,22 @@
     "minutes": 0
   },
   "decisions": {
-    "owed": 0,
+    "owed": 2,
     "uncarded": 0,
-    "items": []
+    "items": [
+      {
+        "ticket": "JAY-1957",
+        "title": "Decision: merge PR #1201 (JAY-1946), add batchContract to the public /health field set",
+        "carded": true,
+        "note": "Carded in Decisions, awaiting Jon"
+      },
+      {
+        "ticket": "JAY-1958",
+        "title": "Decision: merge PR #1195 (JAY-1020), store archived uploads by source ID",
+        "carded": true,
+        "note": "Carded in Decisions, awaiting Jon"
+      }
+    ]
   },
   "loops": {
     "healthy": 8,
