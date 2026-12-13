@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-12T17:13:10-10:00",
-  "note": "Three lanes finished: JAY-1020 and JAY-1163 builds completed and JAY-1946 verification came back PROVEN, two new merge decisions are owed and uncarded (PR #1196 for JAY-1020, PR #1199 for JAY-1428), no stalled tickets, 9 of 9 loops healthy",
+  "generated_at": "2026-12-12T17:27:15-10:00",
+  "note": "All four decision receipts are now carded (JAY-1959, JAY-1960, JAY-1961, JAY-1962), no decisions uncarded, JAY-1691 and JAY-1741 lanes running, JAY-1744 waiting on its CI gate, no stalled tickets, 9 of 9 loops healthy",
   "lanes": [
     {
       "ticket": "JAY-1744",
       "title": "Batch editing add to batch reliability",
-      "state": "running",
+      "state": "waiting",
       "machine": "mini",
-      "note": "Opus 5.5, Ultra, fix running, rebased onto main, CI restarted and backend queue suites rerunning"
+      "note": "Opus 5.5, Ultra, fix waiting on the CI gate rerun on the rebased head"
     },
     {
       "ticket": "JAY-1691",
       "title": "Thumbs down reasons move into a half sheet",
-      "state": "waiting",
+      "state": "running",
       "machine": "mini",
-      "note": "Opus 5.5, Ultra, rebuild waiting on the rerun hosted fast job and local gate, PR #1200 open"
+      "note": "Opus 5.5, Ultra, rebuild running, PR #1200 open, paired review round 1 running on MacBook (Neon)"
     },
     {
       "ticket": "JAY-1741",
       "title": "Follow my voice word by word live graying",
-      "state": "waiting",
+      "state": "running",
       "machine": "mini",
-      "note": "Opus 5.5, Ultra, build waiting on background work, PR #1198 open"
+      "note": "Opus 5.5, Ultra, build running, PR #1198 open"
     }
   ],
   "stalled": [],
@@ -30,22 +30,9 @@
     "minutes": 0
   },
   "decisions": {
-    "owed": 2,
-    "uncarded": 2,
-    "items": [
-      {
-        "ticket": "JAY-1959",
-        "title": "Decision: merge PR #1196 (JAY-1020), app matched replay on a separate Modal app",
-        "carded": false,
-        "note": "Detected at 17:00 HST, no card yet, decision sweep in flight"
-      },
-      {
-        "ticket": "JAY-1960",
-        "title": "Decision: merge PR #1199 (JAY-1428), usage fence core for PostHog, Supabase and Sentry",
-        "carded": false,
-        "note": "Detected at 17:00 HST, no card yet, decision sweep in flight"
-      }
-    ]
+    "owed": 0,
+    "uncarded": 0,
+    "items": []
   },
   "loops": {
     "healthy": 9,
@@ -54,27 +41,27 @@
       {
         "name": "t3-core-loop",
         "healthy": true,
-        "note": "Last run 17:08 HST succeeded, current run in flight"
+        "note": "Last run 17:23 HST succeeded, current run in flight"
       },
       {
         "name": "todo-pull-loop",
         "healthy": true,
-        "note": "Last run 17:09 HST succeeded"
+        "note": "Last run 17:25 HST succeeded"
       },
       {
         "name": "decision-inbox-sweep",
         "healthy": true,
-        "note": "Last run 16:54 HST succeeded, current run in flight"
+        "note": "Last run 17:16 HST succeeded, current run in flight"
       },
       {
         "name": "factory-closeout-loop",
         "healthy": true,
-        "note": "Last run 16:54 HST succeeded, current run in flight"
+        "note": "Last run 17:12 HST succeeded, current run in flight"
       },
       {
         "name": "stall-watchdog",
         "healthy": true,
-        "note": "Last run 17:00 HST succeeded, current run in flight"
+        "note": "Last run 17:23 HST succeeded"
       },
       {
         "name": "factory-cross-audit",
