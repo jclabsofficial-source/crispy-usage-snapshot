@@ -1,34 +1,48 @@
 {
-  "generated_at": "2026-12-12T16:37:54-10:00",
-  "note": "JAY-1946 verification finished and its merge decision closed, JAY-1020 merge decision also closed, JAY-1741 build lane now running, stall watchdog recovered, no decisions owed, no stalled tickets, 9 of 9 loops healthy",
+  "generated_at": "2026-12-12T16:54:46-10:00",
+  "note": "Two more live lanes than last snapshot: JAY-1946 verification recheck and JAY-1691 rebuild are waiting on background work on the mini, no decisions owed, no stalled tickets, 9 of 9 loops healthy",
   "lanes": [
     {
-      "ticket": "JAY-1744",
-      "title": "Batch editing add to batch reliability",
-      "state": "running",
+      "ticket": "JAY-1946",
+      "title": "Restore stagedPartReceipts in gateway health response",
+      "state": "waiting",
       "machine": "mini",
-      "note": "Opus 5.5, Ultra, fix running for batch start order and leave-during-add stale state"
+      "note": "Sonnet 5.5, Ultra, verification waiting on guard tests and candidate health run"
     },
     {
       "ticket": "JAY-1741",
       "title": "Follow my voice word by word live graying",
-      "state": "running",
+      "state": "waiting",
       "machine": "mini",
-      "note": "Opus 5.5, Ultra, build running, PR #1198 open"
+      "note": "Opus 5.5, Ultra, build waiting on evidence runs and full CI, PR #1198 open"
+    },
+    {
+      "ticket": "JAY-1691",
+      "title": "Thumbs down reasons move into a half sheet",
+      "state": "waiting",
+      "machine": "mini",
+      "note": "Opus 5.5, Ultra, rebuild waiting on full CI on merged head, PR #1200 open"
+    },
+    {
+      "ticket": "JAY-1744",
+      "title": "Batch editing add to batch reliability",
+      "state": "waiting",
+      "machine": "mini",
+      "note": "Opus 5.5, Ultra, fix waiting on background work for batch start order and leave-during-add stale state"
     },
     {
       "ticket": "JAY-1020",
       "title": "App matched replay on a separate Modal app",
       "state": "waiting",
       "machine": "mini",
-      "note": "Sonnet 5.5, Ultra, build waiting on backend CI, PRs #1195 and #1196 open"
+      "note": "Sonnet 5.5, Ultra, build waiting on background work, PRs #1195 and #1196 open"
     },
     {
       "ticket": "JAY-1163",
       "title": "Keep meaningful silent demo actions, Faith Script 14",
       "state": "waiting",
       "machine": "mini",
-      "note": "Opus 5.5, Ultra, build waiting on a CI slot"
+      "note": "Opus 5.5, Ultra, build waiting on background work"
     }
   ],
   "stalled": [],
@@ -48,37 +62,37 @@
       {
         "name": "t3-core-loop",
         "healthy": true,
-        "note": "Last run 16:30 HST succeeded, current run in flight"
+        "note": "Last run 16:52 HST succeeded"
       },
       {
         "name": "todo-pull-loop",
         "healthy": true,
-        "note": "Last run 16:37 HST succeeded"
+        "note": "Last run 16:52 HST succeeded"
       },
       {
         "name": "decision-inbox-sweep",
         "healthy": true,
-        "note": "Last run 16:24 HST succeeded, current run in flight"
+        "note": "Last run 16:38 HST succeeded, current run in flight"
       },
       {
         "name": "factory-closeout-loop",
         "healthy": true,
-        "note": "Last run 16:24 HST succeeded, current run in flight"
+        "note": "Last run 16:39 HST succeeded, current run in flight"
       },
       {
         "name": "stall-watchdog",
         "healthy": true,
-        "note": "Last run 16:28 HST succeeded, recovered from the 16:18 HST failure"
+        "note": "Last run 16:50 HST succeeded"
       },
       {
         "name": "factory-cross-audit",
         "healthy": true,
-        "note": "Last run 16:27 HST succeeded"
+        "note": "Last run 16:28 HST succeeded"
       },
       {
         "name": "brain-activity-sync",
         "healthy": true,
-        "note": "Last run 16:34 HST succeeded"
+        "note": "Last run 16:37 HST succeeded"
       },
       {
         "name": "daily-morning-start",
