@@ -1,34 +1,27 @@
 {
-  "generated_at": "2026-12-12T15:08:26-10:00",
-  "note": "JAY-1946 fix lane finished and its merge decision JAY-1955 is owed and uncarded, JAY-1428 review of PR #1199 finished, JAY-1691 rebuild is waiting on CI, JAY-1744 moved to In Verification, no stalled tickets, all 9 loops healthy",
+  "generated_at": "2026-12-12T15:23:01-10:00",
+  "note": "Decisions owed cleared: JAY-1955 is Done and PR #1197 merged, JAY-1691 rebuild finished with PR #1200 open, verification lanes for JAY-1744 and JAY-1946 are running, no stalled tickets, all 9 loops healthy",
   "lanes": [
-    {
-      "ticket": "JAY-1691",
-      "title": "Feedback note save and withdraw flow rebuild",
-      "state": "waiting",
-      "machine": "mini",
-      "note": "Opus 5.5, Ultra, rebuild waiting on CI rerun"
-    },
-    {
-      "ticket": "JAY-1741",
-      "title": "Follow my voice word by word live graying",
-      "state": "waiting",
-      "machine": "mini",
-      "note": "Opus 5.5, Ultra, build waiting on CI tasks, PR #1198 open"
-    },
     {
       "ticket": "JAY-1744",
       "title": "Batch editing add to batch reliability",
-      "state": "waiting",
+      "state": "running",
       "machine": "mini",
-      "note": "Opus 5.5, build waiting on CI tasks, PR #1137 open, ticket now in verification"
+      "note": "Sonnet 5.5, Ultra, verification on merged main"
     },
     {
-      "ticket": "JAY-1163",
-      "title": "Keep meaningful silent demo actions, Faith Script 14",
+      "ticket": "JAY-1946",
+      "title": "Gateway health reports stagedPartReceipts again",
+      "state": "running",
+      "machine": "mini",
+      "note": "Sonnet 5.5, Ultra, verification on merged main"
+    },
+    {
+      "ticket": "JAY-1428",
+      "title": "Analytics follow-ups from PRs #779 to #783",
       "state": "waiting",
       "machine": "mini",
-      "note": "Opus 5.5, Ultra, build waiting on CI tasks"
+      "note": "Opus 5.5, Ultra, build waiting on full CI, PR #1199 open"
     },
     {
       "ticket": "JAY-1020",
@@ -36,6 +29,27 @@
       "state": "waiting",
       "machine": "mini",
       "note": "Sonnet 5.5, Ultra, build waiting on CI tasks, PRs #1195 and #1196 open"
+    },
+    {
+      "ticket": "JAY-1741",
+      "title": "Follow my voice word by word live graying",
+      "state": "waiting",
+      "machine": "mini",
+      "note": "Opus 5.5, Ultra, build waiting on evidence sweep and CI, PR #1198 open"
+    },
+    {
+      "ticket": "JAY-1744",
+      "title": "Batch editing add to batch reliability",
+      "state": "waiting",
+      "machine": "mini",
+      "note": "Opus 5.5, build waiting on CI rerun, PR #1137 open"
+    },
+    {
+      "ticket": "JAY-1163",
+      "title": "Keep meaningful silent demo actions, Faith Script 14",
+      "state": "waiting",
+      "machine": "mini",
+      "note": "Opus 5.5, Ultra, build waiting on CI retry"
     }
   ],
   "stalled": [],
@@ -44,16 +58,9 @@
     "minutes": 0
   },
   "decisions": {
-    "owed": 1,
-    "uncarded": 1,
-    "items": [
-      {
-        "ticket": "JAY-1946",
-        "title": "Decision: merge PR #1197, gateway health reports stagedPartReceipts again",
-        "carded": false,
-        "note": "Receipt JAY-1955 in Detected state since 15:00 HST, not yet carded"
-      }
-    ]
+    "owed": 0,
+    "uncarded": 0,
+    "items": []
   },
   "loops": {
     "healthy": 9,
@@ -62,27 +69,27 @@
       {
         "name": "t3-core-loop",
         "healthy": true,
-        "note": "Last run 15:03 HST succeeded"
+        "note": "Last run 15:22 HST succeeded"
       },
       {
         "name": "todo-pull-loop",
         "healthy": true,
-        "note": "Last run 15:06 HST succeeded"
+        "note": "Last run 15:22 HST succeeded"
       },
       {
         "name": "decision-inbox-sweep",
         "healthy": true,
-        "note": "Last run 14:53 HST succeeded, current run in flight"
+        "note": "Last run 15:09 HST succeeded, current run in flight"
       },
       {
         "name": "factory-closeout-loop",
         "healthy": true,
-        "note": "Last run 15:07 HST succeeded"
+        "note": "Last run 15:07 HST succeeded, current run in flight"
       },
       {
         "name": "stall-watchdog",
         "healthy": true,
-        "note": "Last run 15:00 HST succeeded"
+        "note": "Last run 15:20 HST succeeded"
       },
       {
         "name": "factory-cross-audit",
