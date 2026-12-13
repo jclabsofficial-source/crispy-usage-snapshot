@@ -1,20 +1,48 @@
 {
-  "generated_at": "2026-12-12T14:23:25-10:00",
-  "note": "2 lanes running now on the mini: JAY-1428 and JAY-1741 builds are running again, no stalled tickets, no decisions owed, all 9 loops healthy",
+  "generated_at": "2026-12-12T14:37:18-10:00",
+  "note": "JAY-1428 build finished and opened PR #1199, JAY-1455 verification lane is now running, no stalled tickets, no decisions owed, all 9 loops healthy",
   "lanes": [
     {
-      "ticket": "JAY-1428",
-      "title": "Analytics follow-ups, rethink plan",
+      "ticket": "JAY-1455",
+      "title": "Verify item 3: dollar zero tap answers a stored income skip",
       "state": "running",
       "machine": "mini",
-      "note": "Opus 5.5, Ultra, build"
+      "note": "Sonnet 5.5, Ultra, verification of PR #1194"
     },
     {
       "ticket": "JAY-1741",
-      "title": "Follow my voice word-by-word live graying",
-      "state": "running",
+      "title": "Follow my voice word by word live graying",
+      "state": "waiting",
       "machine": "mini",
-      "note": "Opus 5.5, Ultra, build"
+      "note": "Opus 5.5, Ultra, build waiting on CI tasks, PR #1198 open"
+    },
+    {
+      "ticket": "JAY-1744",
+      "title": "Batch editing add to batch reliability",
+      "state": "waiting",
+      "machine": "mini",
+      "note": "Opus 5.5, build waiting on CI tasks, PR #1137 open"
+    },
+    {
+      "ticket": "JAY-1163",
+      "title": "Keep meaningful silent demo actions, Faith Script 14",
+      "state": "waiting",
+      "machine": "mini",
+      "note": "Opus 5.5, Ultra, build waiting on CI tasks"
+    },
+    {
+      "ticket": "JAY-1020",
+      "title": "App matched replay on a separate Modal app",
+      "state": "waiting",
+      "machine": "mini",
+      "note": "Sonnet 5.5, Ultra, build waiting on CI tasks, PRs #1195 and #1196 open"
+    },
+    {
+      "ticket": "JAY-1691",
+      "title": "Feedback note save and withdraw flow rebuild",
+      "state": "waiting",
+      "machine": "mini",
+      "note": "Opus 5.5, Ultra, rebuild waiting on CI tasks"
     }
   ],
   "stalled": [],
@@ -34,42 +62,42 @@
       {
         "name": "t3-core-loop",
         "healthy": true,
-        "note": "Last run 14:20 HST succeeded"
+        "note": "Last run 14:32 HST succeeded, current run in flight"
       },
       {
         "name": "todo-pull-loop",
         "healthy": true,
-        "note": "Last run 14:21 HST succeeded"
+        "note": "Last run 14:22 HST succeeded, current run in flight"
       },
       {
         "name": "decision-inbox-sweep",
         "healthy": true,
-        "note": "Last completed run 14:06 HST succeeded, current run in flight"
+        "note": "Last run 14:23 HST succeeded, current run in flight"
       },
       {
         "name": "factory-closeout-loop",
         "healthy": true,
-        "note": "Last completed run 14:06 HST succeeded, current run in flight"
+        "note": "Last run 14:22 HST succeeded, current run in flight"
       },
       {
         "name": "stall-watchdog",
         "healthy": true,
-        "note": "Last run 14:18 HST succeeded"
+        "note": "Last run 14:29 HST succeeded"
       },
       {
         "name": "factory-cross-audit",
         "healthy": true,
-        "note": "Last run 13:57 HST succeeded"
+        "note": "Last run 14:29 HST succeeded"
       },
       {
         "name": "brain-activity-sync",
         "healthy": true,
-        "note": "Last run 13:34 HST succeeded"
+        "note": "Last run 14:35 HST succeeded"
       },
       {
         "name": "daily-morning-start",
         "healthy": true,
-        "note": "Last run today 07:25 HST succeeded"
+        "note": "Last run today 07:27 HST succeeded"
       },
       {
         "name": "dash-factory-feed",
