@@ -1,128 +1,115 @@
 {
-  "generated_at": "2026-12-12T20:22:50-10:00",
-  "note": "Lanes changed, 6 lanes now live on the mini (JAY-1455 and JAY-1163 builds, JAY-1020 deploy, JAY-643 rethink plan, JAY-1825 and JAY-1741 verifications), JAY-1744 review finished, decisions owed fell from 5 to 3 with new JAY-1978 receipt, no stalled tickets, 9 of 9 loops healthy",
-  "lanes": [
-    {
-      "ticket": "JAY-1455",
-      "title": "Build JAY-1455 item 2: revert-in-flight duplicate event fix",
-      "state": "running",
-      "machine": "mini",
-      "note": "Sonnet 5.5, Ultra, build running"
-    },
-    {
-      "ticket": "JAY-1163",
-      "title": "Build JAY-1163: keep meaningful silent demo actions (Faith Script 14)",
-      "state": "running",
-      "machine": "mini",
-      "note": "Opus 5.5, Ultra, build running"
-    },
-    {
-      "ticket": "JAY-1020",
-      "title": "Deploy JAY-1020: package-only archive writer deploy, QC_RELEASE held",
-      "state": "running",
-      "machine": "mini",
-      "note": "Sonnet 5.5, Ultra, deploy running"
-    },
-    {
-      "ticket": "JAY-643",
-      "title": "JAY-643 scoped rethink plan: receipt lifecycle and cleanup ownership",
-      "state": "running",
-      "machine": "mini",
-      "note": "Fable, Ultra, rethink plan running"
-    },
-    {
-      "ticket": "JAY-1825",
-      "title": "Verify JAY-1825: export never publishes silence over kept words",
-      "state": "running",
-      "machine": "mini",
-      "note": "Sonnet 5.5, Ultra, verification waiting, PR #1181 merged"
-    },
-    {
-      "ticket": "JAY-1741",
-      "title": "Verify JAY-1741: Follow my voice live graying",
-      "state": "running",
-      "machine": "mini",
-      "note": "Sonnet 5.5, Ultra, verification waiting, PR #1198 merged"
-    }
-  ],
-  "stalled": [],
-  "laneless": {
-    "count": 0,
-    "minutes": 0
+ "generated_at": "2026-12-12T20:37:47-10:00",
+ "note": "Lanes changed: JAY-1163 build and JAY-643 rethink plan finished, JAY-1744 verification started on the mini, 5 lanes live. Decisions owed fell from 3 to 0, all three merge receipts closed. JAY-1163 and JAY-643 are newly lane-less, waiting on core loop disposition. 9 of 9 loops healthy.",
+ "lanes": [
+  {
+   "ticket": "JAY-1455",
+   "title": "Build JAY-1455 item 2: revert-in-flight duplicate event fix",
+   "state": "running",
+   "machine": "mini",
+   "note": "Sonnet 5.5, Ultra, build running"
   },
-  "decisions": {
-    "owed": 3,
-    "uncarded": 3,
-    "items": [
-      {
-        "ticket": "JAY-1978",
-        "title": "Decision: merge PR #1203 (JAY-1744) at head f13d0d4d, batch start order and leave-during-add fix",
-        "carded": false,
-        "note": "New Detected receipt, not yet carded"
-      },
-      {
-        "ticket": "JAY-1968",
-        "title": "Decision: merge PR #1203 (JAY-1744), batch start order and leave-during-add stale state fix",
-        "carded": false,
-        "note": "Detected receipt, not yet carded"
-      },
-      {
-        "ticket": "JAY-1976",
-        "title": "Decision: merge PR #1204 (JAY-1954), raise pr-fast timeout from 20 to 45 minutes",
-        "carded": false,
-        "note": "Detected receipt, not yet carded"
-      }
-    ]
+  {
+   "ticket": "JAY-1744",
+   "title": "Verify JAY-1744: batch start order and leave-during-add, PR 1203 merged",
+   "state": "running",
+   "machine": "mini",
+   "note": "Sonnet 5.5, Ultra, verification running"
   },
-  "loops": {
-    "healthy": 9,
-    "total": 9,
-    "items": [
-      {
-        "name": "t3-core-loop",
-        "healthy": true,
-        "note": "Last run 20:21 HST succeeded"
-      },
-      {
-        "name": "todo-pull-loop",
-        "healthy": true,
-        "note": "Last run 20:22 HST succeeded"
-      },
-      {
-        "name": "decision-inbox-sweep",
-        "healthy": true,
-        "note": "Last run 20:10 HST succeeded, current run in flight"
-      },
-      {
-        "name": "factory-closeout-loop",
-        "healthy": true,
-        "note": "Last run 20:22 HST succeeded"
-      },
-      {
-        "name": "stall-watchdog",
-        "healthy": true,
-        "note": "Last run 20:19 HST succeeded"
-      },
-      {
-        "name": "factory-cross-audit",
-        "healthy": true,
-        "note": "Last run 20:00 HST succeeded"
-      },
-      {
-        "name": "brain-activity-sync",
-        "healthy": true,
-        "note": "Last run 19:36 HST succeeded"
-      },
-      {
-        "name": "daily-morning-start",
-        "healthy": true,
-        "note": "Last run today 07:27 HST succeeded"
-      },
-      {
-        "name": "dash-factory-feed",
-        "healthy": true,
-        "note": "This run, in progress"
-      }
-    ]
+  {
+   "ticket": "JAY-1020",
+   "title": "Deploy JAY-1020: package-only archive writer deploy, QC_RELEASE held",
+   "state": "running",
+   "machine": "mini",
+   "note": "Sonnet 5.5, Ultra, deploy waiting"
+  },
+  {
+   "ticket": "JAY-1741",
+   "title": "Verify JAY-1741: Follow my voice live graying",
+   "state": "running",
+   "machine": "mini",
+   "note": "Sonnet 5.5, Ultra, verification waiting, PR 1198 merged"
+  },
+  {
+   "ticket": "JAY-1825",
+   "title": "Verify JAY-1825: export never publishes silence over kept words",
+   "state": "running",
+   "machine": "mini",
+   "note": "Sonnet 5.5, Ultra, verification waiting, PR 1181 merged"
   }
+ ],
+ "stalled": [
+  {
+   "ticket": "JAY-1163",
+   "title": "Waiting on core loop disposition: build finished, review or fix round not yet launched",
+   "minutes": 5,
+   "note": "Build lane completed at 20:32 HST, no live lane since, under the 1 hour mark"
+  },
+  {
+   "ticket": "JAY-643",
+   "title": "Waiting on core loop disposition: rethink plan and its critique finished, next step not yet launched",
+   "minutes": 8,
+   "note": "Plan lane completed at 20:29 HST and critique at 20:36 HST, no live lane since, under the 1 hour mark"
+  }
+ ],
+ "laneless": {
+  "count": 2,
+  "minutes": 8
+ },
+ "decisions": {
+  "owed": 0,
+  "uncarded": 0,
+  "items": []
+ },
+ "loops": {
+  "healthy": 9,
+  "total": 9,
+  "items": [
+   {
+    "name": "t3-core-loop",
+    "healthy": true,
+    "note": "Last run 20:36 HST succeeded"
+   },
+   {
+    "name": "todo-pull-loop",
+    "healthy": true,
+    "note": "Last run 20:36 HST succeeded"
+   },
+   {
+    "name": "decision-inbox-sweep",
+    "healthy": true,
+    "note": "Last run 20:24 HST succeeded, current run in flight"
+   },
+   {
+    "name": "factory-closeout-loop",
+    "healthy": true,
+    "note": "Last run 20:22 HST succeeded, current run in flight"
+   },
+   {
+    "name": "stall-watchdog",
+    "healthy": true,
+    "note": "Last run 20:29 HST succeeded"
+   },
+   {
+    "name": "factory-cross-audit",
+    "healthy": true,
+    "note": "Last run 20:28 HST succeeded"
+   },
+   {
+    "name": "brain-activity-sync",
+    "healthy": true,
+    "note": "Last run 20:36 HST succeeded"
+   },
+   {
+    "name": "daily-morning-start",
+    "healthy": true,
+    "note": "Last run today 07:27 HST succeeded"
+   },
+   {
+    "name": "dash-factory-feed",
+    "healthy": true,
+    "note": "This run, in progress"
+   }
+  ]
+ }
 }
