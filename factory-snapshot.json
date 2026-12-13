@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T16:25:53-10:00",
+  "generated_at": "2026-12-12T16:26:05-10:00",
   "note": "JAY-1946 verification lane running on the mini, JAY-1428 build lane finished, stall watchdog last run failed, 2 merge decisions carded and awaiting Jon, no stalled tickets, 8 of 9 loops healthy",
   "lanes": [
     {
@@ -49,7 +49,7 @@
     "items": [
       {
         "ticket": "JAY-1957",
-        "title": "Decision: merge PR #1201 (JAY-1946), add batchContract to the public /health field set",
+        "title": "Decision: merge PR #1201 (JAY-1946), add batchContract to the public /health field-set guard",
         "carded": true,
         "note": "Carded in Decisions, awaiting Jon"
       },
