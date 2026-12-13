@@ -1,48 +1,27 @@
 {
-  "generated_at": "2026-12-12T16:54:46-10:00",
-  "note": "Two more live lanes than last snapshot: JAY-1946 verification recheck and JAY-1691 rebuild are waiting on background work on the mini, no decisions owed, no stalled tickets, 9 of 9 loops healthy",
+  "generated_at": "2026-12-12T17:13:10-10:00",
+  "note": "Three lanes finished: JAY-1020 and JAY-1163 builds completed and JAY-1946 verification came back PROVEN, two new merge decisions are owed and uncarded (PR #1196 for JAY-1020, PR #1199 for JAY-1428), no stalled tickets, 9 of 9 loops healthy",
   "lanes": [
     {
-      "ticket": "JAY-1946",
-      "title": "Restore stagedPartReceipts in gateway health response",
-      "state": "waiting",
+      "ticket": "JAY-1744",
+      "title": "Batch editing add to batch reliability",
+      "state": "running",
       "machine": "mini",
-      "note": "Sonnet 5.5, Ultra, verification waiting on guard tests and candidate health run"
-    },
-    {
-      "ticket": "JAY-1741",
-      "title": "Follow my voice word by word live graying",
-      "state": "waiting",
-      "machine": "mini",
-      "note": "Opus 5.5, Ultra, build waiting on evidence runs and full CI, PR #1198 open"
+      "note": "Opus 5.5, Ultra, fix running, rebased onto main, CI restarted and backend queue suites rerunning"
     },
     {
       "ticket": "JAY-1691",
       "title": "Thumbs down reasons move into a half sheet",
       "state": "waiting",
       "machine": "mini",
-      "note": "Opus 5.5, Ultra, rebuild waiting on full CI on merged head, PR #1200 open"
+      "note": "Opus 5.5, Ultra, rebuild waiting on the rerun hosted fast job and local gate, PR #1200 open"
     },
     {
-      "ticket": "JAY-1744",
-      "title": "Batch editing add to batch reliability",
+      "ticket": "JAY-1741",
+      "title": "Follow my voice word by word live graying",
       "state": "waiting",
       "machine": "mini",
-      "note": "Opus 5.5, Ultra, fix waiting on background work for batch start order and leave-during-add stale state"
-    },
-    {
-      "ticket": "JAY-1020",
-      "title": "App matched replay on a separate Modal app",
-      "state": "waiting",
-      "machine": "mini",
-      "note": "Sonnet 5.5, Ultra, build waiting on background work, PRs #1195 and #1196 open"
-    },
-    {
-      "ticket": "JAY-1163",
-      "title": "Keep meaningful silent demo actions, Faith Script 14",
-      "state": "waiting",
-      "machine": "mini",
-      "note": "Opus 5.5, Ultra, build waiting on background work"
+      "note": "Opus 5.5, Ultra, build waiting on background work, PR #1198 open"
     }
   ],
   "stalled": [],
@@ -51,9 +30,22 @@
     "minutes": 0
   },
   "decisions": {
-    "owed": 0,
-    "uncarded": 0,
-    "items": []
+    "owed": 2,
+    "uncarded": 2,
+    "items": [
+      {
+        "ticket": "JAY-1959",
+        "title": "Decision: merge PR #1196 (JAY-1020), app matched replay on a separate Modal app",
+        "carded": false,
+        "note": "Detected at 17:00 HST, no card yet, decision sweep in flight"
+      },
+      {
+        "ticket": "JAY-1960",
+        "title": "Decision: merge PR #1199 (JAY-1428), usage fence core for PostHog, Supabase and Sentry",
+        "carded": false,
+        "note": "Detected at 17:00 HST, no card yet, decision sweep in flight"
+      }
+    ]
   },
   "loops": {
     "healthy": 9,
@@ -62,32 +54,32 @@
       {
         "name": "t3-core-loop",
         "healthy": true,
-        "note": "Last run 16:52 HST succeeded"
+        "note": "Last run 17:08 HST succeeded, current run in flight"
       },
       {
         "name": "todo-pull-loop",
         "healthy": true,
-        "note": "Last run 16:52 HST succeeded"
+        "note": "Last run 17:09 HST succeeded"
       },
       {
         "name": "decision-inbox-sweep",
         "healthy": true,
-        "note": "Last run 16:38 HST succeeded, current run in flight"
+        "note": "Last run 16:54 HST succeeded, current run in flight"
       },
       {
         "name": "factory-closeout-loop",
         "healthy": true,
-        "note": "Last run 16:39 HST succeeded, current run in flight"
+        "note": "Last run 16:54 HST succeeded, current run in flight"
       },
       {
         "name": "stall-watchdog",
         "healthy": true,
-        "note": "Last run 16:50 HST succeeded"
+        "note": "Last run 17:00 HST succeeded, current run in flight"
       },
       {
         "name": "factory-cross-audit",
         "healthy": true,
-        "note": "Last run 16:28 HST succeeded"
+        "note": "Last run 16:58 HST succeeded"
       },
       {
         "name": "brain-activity-sync",
