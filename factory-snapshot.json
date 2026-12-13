@@ -1,14 +1,7 @@
 {
-  "generated_at": "2026-12-12T19:22:21-10:00",
-  "note": "Lane states changed: JAY-1744 fix running again, JAY-1741 build waiting on its evidence task, JAY-1020 deploy running, JAY-1691 waiting on its gate task, no stalled tickets, no decisions owed, 9 of 9 loops healthy",
+  "generated_at": "2026-12-12T19:38:15-10:00",
+  "note": "Decisions owed rose to 2, JAY-1741 build completed and left the lane list, JAY-1744 fix is waiting on its gate tasks, no stalled tickets, 9 of 9 loops healthy",
   "lanes": [
-    {
-      "ticket": "JAY-1744",
-      "title": "Batch editing add to batch reliability fix",
-      "state": "running",
-      "machine": "mini",
-      "note": "Opus 5.5, Ultra, fix running, PR #1203"
-    },
     {
       "ticket": "JAY-1020",
       "title": "Deploy the quickcut-replay app for app-matched replay",
@@ -17,18 +10,18 @@
       "note": "Sonnet 5.5, Ultra, deploy running"
     },
     {
-      "ticket": "JAY-1741",
-      "title": "Follow my voice word-by-word live graying",
+      "ticket": "JAY-1744",
+      "title": "Batch editing add to batch reliability fix",
       "state": "waiting",
       "machine": "mini",
-      "note": "Opus 5.5, Ultra, build waiting on evidence task, PR #1198"
+      "note": "Opus 5.5, Ultra, waiting on gate tasks, PR #1203 fix round"
     },
     {
       "ticket": "JAY-1691",
       "title": "Thumbs down reasons move into a half sheet",
       "state": "waiting",
       "machine": "mini",
-      "note": "Opus 5.5, Ultra, PR #1200 fix round, waiting on its gate task"
+      "note": "Opus 5.5, Ultra, waiting on its gate task, PR #1200 converged"
     }
   ],
   "stalled": [],
@@ -37,9 +30,22 @@
     "minutes": 0
   },
   "decisions": {
-    "owed": 0,
-    "uncarded": 0,
-    "items": []
+    "owed": 2,
+    "uncarded": 2,
+    "items": [
+      {
+        "ticket": "JAY-1969",
+        "title": "Decision: merge PR #1200 (JAY-1691), feedback note save and withdraw outbox",
+        "carded": false,
+        "note": "Created 19:30 HST, not yet carded"
+      },
+      {
+        "ticket": "JAY-1968",
+        "title": "Decision: merge PR #1203 (JAY-1744), batch start order fix",
+        "carded": false,
+        "note": "Carding held by design, fix round supersedes the converged head"
+      }
+    ]
   },
   "loops": {
     "healthy": 9,
@@ -48,42 +54,42 @@
       {
         "name": "t3-core-loop",
         "healthy": true,
-        "note": "Last run 19:21 HST succeeded"
+        "note": "Last run 19:35 HST succeeded"
       },
       {
         "name": "todo-pull-loop",
         "healthy": true,
-        "note": "Last run 19:21 HST succeeded"
+        "note": "Last run 19:36 HST succeeded"
       },
       {
         "name": "decision-inbox-sweep",
         "healthy": true,
-        "note": "Last run 19:07 HST succeeded, current run in flight"
+        "note": "Last run 19:21 HST succeeded, current run in flight"
       },
       {
         "name": "factory-closeout-loop",
         "healthy": true,
-        "note": "Last run 19:07 HST succeeded, current run in flight"
+        "note": "Last run 19:36 HST succeeded"
       },
       {
         "name": "stall-watchdog",
         "healthy": true,
-        "note": "Last run 19:19 HST succeeded"
+        "note": "Last run 19:28 HST succeeded"
       },
       {
         "name": "factory-cross-audit",
         "healthy": true,
-        "note": "Last run 18:59 HST succeeded"
+        "note": "Last run 19:27 HST succeeded"
       },
       {
         "name": "brain-activity-sync",
         "healthy": true,
-        "note": "Last run 18:36 HST succeeded"
+        "note": "Last run 19:34 HST succeeded"
       },
       {
         "name": "daily-morning-start",
         "healthy": true,
-        "note": "Last run today 07:27 HST succeeded"
+        "note": "Last run today 07:30 HST succeeded"
       },
       {
         "name": "dash-factory-feed",
