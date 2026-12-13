@@ -1,34 +1,27 @@
 {
- "generated_at": "2026-12-12T20:37:47-10:00",
- "note": "Lanes changed: JAY-1163 build and JAY-643 rethink plan finished, JAY-1744 verification started on the mini, 5 lanes live. Decisions owed fell from 3 to 0, all three merge receipts closed. JAY-1163 and JAY-643 are newly lane-less, waiting on core loop disposition. 9 of 9 loops healthy.",
+ "generated_at": "2026-12-12T21:07:05-10:00",
+ "note": "Lanes changed: JAY-1744 and JAY-1741 verifications finished, JAY-643 build lane started, 4 lanes live. Stalled cleared: JAY-643 has its build lane and JAY-1163 holds PR 1202 in convergence, so no lane-less Building tickets. Decisions owed stays 0. 9 of 9 loops healthy.",
  "lanes": [
   {
    "ticket": "JAY-1455",
    "title": "Build JAY-1455 item 2: revert-in-flight duplicate event fix",
    "state": "running",
    "machine": "mini",
-   "note": "Sonnet 5.5, Ultra, build running"
+   "note": "Sonnet 5.5, Ultra, build waiting"
   },
   {
-   "ticket": "JAY-1744",
-   "title": "Verify JAY-1744: batch start order and leave-during-add, PR 1203 merged",
+   "ticket": "JAY-643",
+   "title": "Build JAY-643: scoped rethink plan, receipt lifecycle and cleanup ownership",
    "state": "running",
    "machine": "mini",
-   "note": "Sonnet 5.5, Ultra, verification running"
+   "note": "Opus, Ultra, build running, PR 1167"
   },
   {
    "ticket": "JAY-1020",
    "title": "Deploy JAY-1020: package-only archive writer deploy, QC_RELEASE held",
    "state": "running",
    "machine": "mini",
-   "note": "Sonnet 5.5, Ultra, deploy waiting"
-  },
-  {
-   "ticket": "JAY-1741",
-   "title": "Verify JAY-1741: Follow my voice live graying",
-   "state": "running",
-   "machine": "mini",
-   "note": "Sonnet 5.5, Ultra, verification waiting, PR 1198 merged"
+   "note": "Sonnet 5.5, Ultra, deploy running"
   },
   {
    "ticket": "JAY-1825",
@@ -38,23 +31,10 @@
    "note": "Sonnet 5.5, Ultra, verification waiting, PR 1181 merged"
   }
  ],
- "stalled": [
-  {
-   "ticket": "JAY-1163",
-   "title": "Waiting on core loop disposition: build finished, review or fix round not yet launched",
-   "minutes": 5,
-   "note": "Build lane completed at 20:32 HST, no live lane since, under the 1 hour mark"
-  },
-  {
-   "ticket": "JAY-643",
-   "title": "Waiting on core loop disposition: rethink plan and its critique finished, next step not yet launched",
-   "minutes": 8,
-   "note": "Plan lane completed at 20:29 HST and critique at 20:36 HST, no live lane since, under the 1 hour mark"
-  }
- ],
+ "stalled": [],
  "laneless": {
-  "count": 2,
-  "minutes": 8
+  "count": 0,
+  "minutes": 0
  },
  "decisions": {
   "owed": 0,
@@ -68,42 +48,42 @@
    {
     "name": "t3-core-loop",
     "healthy": true,
-    "note": "Last run 20:36 HST succeeded"
+    "note": "Last run 21:00 HST succeeded, current run in flight"
    },
    {
     "name": "todo-pull-loop",
     "healthy": true,
-    "note": "Last run 20:36 HST succeeded"
+    "note": "Last run 20:51 HST succeeded, current run in flight"
    },
    {
     "name": "decision-inbox-sweep",
     "healthy": true,
-    "note": "Last run 20:24 HST succeeded, current run in flight"
+    "note": "Last run 20:54 HST succeeded, current run in flight"
    },
    {
     "name": "factory-closeout-loop",
     "healthy": true,
-    "note": "Last run 20:22 HST succeeded, current run in flight"
+    "note": "Last run 20:51 HST succeeded, current run in flight"
    },
    {
     "name": "stall-watchdog",
     "healthy": true,
-    "note": "Last run 20:29 HST succeeded"
+    "note": "Last run 20:58 HST succeeded"
    },
    {
     "name": "factory-cross-audit",
     "healthy": true,
-    "note": "Last run 20:28 HST succeeded"
+    "note": "Last run 20:57 HST succeeded"
    },
    {
     "name": "brain-activity-sync",
     "healthy": true,
-    "note": "Last run 20:36 HST succeeded"
+    "note": "Last run 20:34 HST succeeded"
    },
    {
     "name": "daily-morning-start",
     "healthy": true,
-    "note": "Last run today 07:27 HST succeeded"
+    "note": "Last run today 07:30 HST succeeded"
    },
    {
     "name": "dash-factory-feed",
