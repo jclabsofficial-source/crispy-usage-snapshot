@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T19:38:15-10:00",
-  "note": "Decisions owed rose to 2, JAY-1741 build completed and left the lane list, JAY-1744 fix is waiting on its gate tasks, no stalled tickets, 9 of 9 loops healthy",
+  "generated_at": "2026-12-12T19:53:30-10:00",
+  "note": "Only JAY-1020 is verified running now, the JAY-1691 and JAY-1744 lanes are no longer running, new uncarded decision JAY-1972 for PR #1198, no stalled tickets, 9 of 9 loops healthy",
   "lanes": [
     {
       "ticket": "JAY-1020",
@@ -8,20 +8,6 @@
       "state": "running",
       "machine": "mini",
       "note": "Sonnet 5.5, Ultra, deploy running"
-    },
-    {
-      "ticket": "JAY-1744",
-      "title": "Batch editing add to batch reliability fix",
-      "state": "waiting",
-      "machine": "mini",
-      "note": "Opus 5.5, Ultra, waiting on gate tasks, PR #1203 fix round"
-    },
-    {
-      "ticket": "JAY-1691",
-      "title": "Thumbs down reasons move into a half sheet",
-      "state": "waiting",
-      "machine": "mini",
-      "note": "Opus 5.5, Ultra, waiting on its gate task, PR #1200 converged"
     }
   ],
   "stalled": [],
@@ -34,16 +20,16 @@
     "uncarded": 2,
     "items": [
       {
-        "ticket": "JAY-1969",
-        "title": "Decision: merge PR #1200 (JAY-1691), feedback note save and withdraw outbox",
+        "ticket": "JAY-1972",
+        "title": "Decision: merge PR #1198 (JAY-1741), Follow my voice live graying",
         "carded": false,
-        "note": "Created 19:30 HST, not yet carded"
+        "note": "New Detected receipt, not yet carded"
       },
       {
         "ticket": "JAY-1968",
-        "title": "Decision: merge PR #1203 (JAY-1744), batch start order fix",
+        "title": "Decision: merge PR #1203 (JAY-1744), batch start order and leave-during-add stale state fix",
         "carded": false,
-        "note": "Carding held by design, fix round supersedes the converged head"
+        "note": "Carding held, fix round superseded the converged head"
       }
     ]
   },
@@ -54,42 +40,42 @@
       {
         "name": "t3-core-loop",
         "healthy": true,
-        "note": "Last run 19:35 HST succeeded"
+        "note": "Last run 19:46 HST succeeded, next run in flight"
       },
       {
         "name": "todo-pull-loop",
         "healthy": true,
-        "note": "Last run 19:36 HST succeeded"
+        "note": "Last run 19:52 HST succeeded"
       },
       {
         "name": "decision-inbox-sweep",
         "healthy": true,
-        "note": "Last run 19:21 HST succeeded, current run in flight"
+        "note": "Last run 19:39 HST succeeded, current run in flight"
       },
       {
         "name": "factory-closeout-loop",
         "healthy": true,
-        "note": "Last run 19:36 HST succeeded"
+        "note": "Last run 19:52 HST succeeded"
       },
       {
         "name": "stall-watchdog",
         "healthy": true,
-        "note": "Last run 19:28 HST succeeded"
+        "note": "Last run 19:50 HST succeeded"
       },
       {
         "name": "factory-cross-audit",
         "healthy": true,
-        "note": "Last run 19:27 HST succeeded"
+        "note": "Last run 19:28 HST succeeded"
       },
       {
         "name": "brain-activity-sync",
         "healthy": true,
-        "note": "Last run 19:34 HST succeeded"
+        "note": "Last run 19:36 HST succeeded"
       },
       {
         "name": "daily-morning-start",
         "healthy": true,
-        "note": "Last run today 07:30 HST succeeded"
+        "note": "Last run today 07:27 HST succeeded"
       },
       {
         "name": "dash-factory-feed",
