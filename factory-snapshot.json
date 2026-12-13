@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-12T17:52:44-10:00",
-  "note": "Lane set changed: JAY-1020 deploy and JAY-1691 rebuild are running, JAY-1428 verification is waiting, JAY-1163 and JAY-1741 moved to waiting on background work, JAY-1744 still waiting on its CI gate, no stalled tickets, no decisions owed, 9 of 9 loops healthy",
+  "generated_at": "2026-12-12T18:07:45-10:00",
+  "note": "Lane set changed: JAY-1744 fix is running again on the PR #1203 CI check, JAY-1163 build finished with PR #1202 in convergence, JAY-1428 verification finished and its ticket is Done, JAY-1691 and JAY-1020 still running, JAY-1741 still waiting, no stalled tickets, no decisions owed, 9 of 9 loops healthy",
   "lanes": [
     {
       "ticket": "JAY-1691",
       "title": "Thumbs down reasons move into a half sheet",
       "state": "running",
       "machine": "mini",
-      "note": "Opus 5.5, Ultra, rebuild running, PR #1200 open"
+      "note": "Opus 5.5, Ultra, rebuild running, PR #1200 fix round in flight"
     },
     {
       "ticket": "JAY-1020",
@@ -17,18 +17,11 @@
       "note": "Sonnet 5.5, Ultra, deploy running for the replay app"
     },
     {
-      "ticket": "JAY-1428",
-      "title": "Usage fence core verification on merged main",
-      "state": "waiting",
+      "ticket": "JAY-1744",
+      "title": "Batch editing add to batch reliability",
+      "state": "running",
       "machine": "mini",
-      "note": "Sonnet 5.5, Ultra, verify waiting on its test task, PR #1199 merged"
-    },
-    {
-      "ticket": "JAY-1163",
-      "title": "Keep meaningful silent demo actions, Faith Script 14",
-      "state": "waiting",
-      "machine": "mini",
-      "note": "Opus 5.5, Ultra, build waiting on background work, PR #1202 open"
+      "note": "Opus 5.5, Ultra, fix running, investigating PR #1203 CI"
     },
     {
       "ticket": "JAY-1741",
@@ -36,13 +29,6 @@
       "state": "waiting",
       "machine": "mini",
       "note": "Opus 5.5, Ultra, build waiting on background work, PR #1198 open"
-    },
-    {
-      "ticket": "JAY-1744",
-      "title": "Batch editing add to batch reliability",
-      "state": "waiting",
-      "machine": "mini",
-      "note": "Opus 5.5, Ultra, fix waiting on the CI gate task retrying for a slot"
     }
   ],
   "stalled": [],
@@ -62,42 +48,42 @@
       {
         "name": "t3-core-loop",
         "healthy": true,
-        "note": "Last run 17:52 HST succeeded"
+        "note": "Last run 18:05 HST succeeded"
       },
       {
         "name": "todo-pull-loop",
         "healthy": true,
-        "note": "Last run 17:52 HST succeeded"
+        "note": "Last run 18:06 HST succeeded"
       },
       {
         "name": "decision-inbox-sweep",
         "healthy": true,
-        "note": "Last run 17:38 HST succeeded, current run in flight"
+        "note": "Last run 17:51 HST succeeded, current run in flight"
       },
       {
         "name": "factory-closeout-loop",
         "healthy": true,
-        "note": "Last run 17:37 HST succeeded, current run in flight"
+        "note": "Last run 17:51 HST succeeded, current run in flight"
       },
       {
         "name": "stall-watchdog",
         "healthy": true,
-        "note": "Last run 17:50 HST succeeded"
+        "note": "Last run 17:58 HST succeeded"
       },
       {
         "name": "factory-cross-audit",
         "healthy": true,
-        "note": "Last run 17:35 HST succeeded"
+        "note": "Last run 17:57 HST succeeded"
       },
       {
         "name": "brain-activity-sync",
         "healthy": true,
-        "note": "Last run 17:38 HST succeeded"
+        "note": "Last run 17:34 HST succeeded"
       },
       {
         "name": "daily-morning-start",
         "healthy": true,
-        "note": "Last run today 07:27 HST succeeded"
+        "note": "Last run today 07:30 HST succeeded"
       },
       {
         "name": "dash-factory-feed",
