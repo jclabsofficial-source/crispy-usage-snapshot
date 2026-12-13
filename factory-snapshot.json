@@ -1,27 +1,13 @@
 {
-  "generated_at": "2026-12-12T14:52:37-10:00",
-  "note": "JAY-1455 verification finished, JAY-1691 rebuild is running again, JAY-1946 fix lane and JAY-1428 review of PR #1199 are new, no stalled tickets, no decisions owed, all 9 loops healthy",
+  "generated_at": "2026-12-12T15:08:26-10:00",
+  "note": "JAY-1946 fix lane finished and its merge decision JAY-1955 is owed and uncarded, JAY-1428 review of PR #1199 finished, JAY-1691 rebuild is waiting on CI, JAY-1744 moved to In Verification, no stalled tickets, all 9 loops healthy",
   "lanes": [
     {
       "ticket": "JAY-1691",
       "title": "Feedback note save and withdraw flow rebuild",
-      "state": "running",
-      "machine": "mini",
-      "note": "Opus 5.5, Ultra, rebuild running"
-    },
-    {
-      "ticket": "JAY-1428",
-      "title": "Analytics follow ups, usage fence core review",
-      "state": "running",
-      "machine": "macbook",
-      "note": "Neon, paired review round 1 of PR #1199"
-    },
-    {
-      "ticket": "JAY-1946",
-      "title": "Restore stagedPartReceipts in gateway health response",
       "state": "waiting",
       "machine": "mini",
-      "note": "Sonnet 5.5, Ultra, fix waiting on PR #1197 watch"
+      "note": "Opus 5.5, Ultra, rebuild waiting on CI rerun"
     },
     {
       "ticket": "JAY-1741",
@@ -35,7 +21,7 @@
       "title": "Batch editing add to batch reliability",
       "state": "waiting",
       "machine": "mini",
-      "note": "Opus 5.5, build waiting on CI tasks, PR #1137 open"
+      "note": "Opus 5.5, build waiting on CI tasks, PR #1137 open, ticket now in verification"
     },
     {
       "ticket": "JAY-1163",
@@ -58,9 +44,16 @@
     "minutes": 0
   },
   "decisions": {
-    "owed": 0,
-    "uncarded": 0,
-    "items": []
+    "owed": 1,
+    "uncarded": 1,
+    "items": [
+      {
+        "ticket": "JAY-1946",
+        "title": "Decision: merge PR #1197, gateway health reports stagedPartReceipts again",
+        "carded": false,
+        "note": "Receipt JAY-1955 in Detected state since 15:00 HST, not yet carded"
+      }
+    ]
   },
   "loops": {
     "healthy": 9,
@@ -69,32 +62,32 @@
       {
         "name": "t3-core-loop",
         "healthy": true,
-        "note": "Last run 14:51 HST succeeded, next 14:55 HST"
+        "note": "Last run 15:03 HST succeeded"
       },
       {
         "name": "todo-pull-loop",
         "healthy": true,
-        "note": "Last run 14:51 HST succeeded"
+        "note": "Last run 15:06 HST succeeded"
       },
       {
         "name": "decision-inbox-sweep",
         "healthy": true,
-        "note": "Last run 14:38 HST succeeded, current run in flight"
+        "note": "Last run 14:53 HST succeeded, current run in flight"
       },
       {
         "name": "factory-closeout-loop",
         "healthy": true,
-        "note": "Last run 14:37 HST succeeded, current run in flight"
+        "note": "Last run 15:07 HST succeeded"
       },
       {
         "name": "stall-watchdog",
         "healthy": true,
-        "note": "Last run 14:49 HST succeeded"
+        "note": "Last run 15:00 HST succeeded"
       },
       {
         "name": "factory-cross-audit",
         "healthy": true,
-        "note": "Last run 14:29 HST succeeded"
+        "note": "Last run 14:58 HST succeeded"
       },
       {
         "name": "brain-activity-sync",
