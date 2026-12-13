@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-12T17:27:15-10:00",
-  "note": "All four decision receipts are now carded (JAY-1959, JAY-1960, JAY-1961, JAY-1962), no decisions uncarded, JAY-1691 and JAY-1741 lanes running, JAY-1744 waiting on its CI gate, no stalled tickets, 9 of 9 loops healthy",
+  "generated_at": "2026-12-12T17:39:00-10:00",
+  "note": "Lane set changed: JAY-1163 build is running (PR #1202), JAY-1691 build finished with PR #1200 in convergence, JAY-1741 still running, JAY-1744 waiting on its CI gate, no stalled tickets, no decisions uncarded, 9 of 9 loops healthy",
   "lanes": [
-    {
-      "ticket": "JAY-1744",
-      "title": "Batch editing add to batch reliability",
-      "state": "waiting",
-      "machine": "mini",
-      "note": "Opus 5.5, Ultra, fix waiting on the CI gate rerun on the rebased head"
-    },
-    {
-      "ticket": "JAY-1691",
-      "title": "Thumbs down reasons move into a half sheet",
-      "state": "running",
-      "machine": "mini",
-      "note": "Opus 5.5, Ultra, rebuild running, PR #1200 open, paired review round 1 running on MacBook (Neon)"
-    },
     {
       "ticket": "JAY-1741",
       "title": "Follow my voice word by word live graying",
       "state": "running",
       "machine": "mini",
       "note": "Opus 5.5, Ultra, build running, PR #1198 open"
+    },
+    {
+      "ticket": "JAY-1163",
+      "title": "Keep meaningful silent demo actions, Faith Script 14",
+      "state": "running",
+      "machine": "mini",
+      "note": "Opus 5.5, Ultra, build running, PR #1202 open"
+    },
+    {
+      "ticket": "JAY-1744",
+      "title": "Batch editing add to batch reliability",
+      "state": "waiting",
+      "machine": "mini",
+      "note": "Opus 5.5, Ultra, fix waiting on the CI gate rerun on the rebased head"
     }
   ],
   "stalled": [],
@@ -41,37 +41,37 @@
       {
         "name": "t3-core-loop",
         "healthy": true,
-        "note": "Last run 17:23 HST succeeded, current run in flight"
+        "note": "Last run 17:28 HST succeeded, current run in flight"
       },
       {
         "name": "todo-pull-loop",
         "healthy": true,
-        "note": "Last run 17:25 HST succeeded"
+        "note": "Last run 17:37 HST succeeded"
       },
       {
         "name": "decision-inbox-sweep",
         "healthy": true,
-        "note": "Last run 17:16 HST succeeded, current run in flight"
+        "note": "Last run 17:26 HST succeeded, current run in flight"
       },
       {
         "name": "factory-closeout-loop",
         "healthy": true,
-        "note": "Last run 17:12 HST succeeded, current run in flight"
+        "note": "Last run 17:37 HST succeeded"
       },
       {
         "name": "stall-watchdog",
         "healthy": true,
-        "note": "Last run 17:23 HST succeeded"
+        "note": "Last run 17:32 HST succeeded"
       },
       {
         "name": "factory-cross-audit",
         "healthy": true,
-        "note": "Last run 16:58 HST succeeded"
+        "note": "Last run 17:35 HST succeeded"
       },
       {
         "name": "brain-activity-sync",
         "healthy": true,
-        "note": "Last run 16:37 HST succeeded"
+        "note": "Last run 17:38 HST succeeded"
       },
       {
         "name": "daily-morning-start",
