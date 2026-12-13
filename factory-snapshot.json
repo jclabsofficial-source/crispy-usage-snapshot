@@ -1,34 +1,27 @@
 {
-  "generated_at": "2026-12-12T15:52:52-10:00",
-  "note": "JAY-1428 build lane is now running on the mini and JAY-1946 lanes finished with PR #1201 open, no stalled tickets, no decisions owed, all 9 loops healthy",
+  "generated_at": "2026-12-12T16:08:59-10:00",
+  "note": "JAY-1691 rebuild and JAY-1744 verification lanes finished, a JAY-1744 fix lane is now running on the mini, JAY-1428 build moved to waiting, no stalled tickets, no decisions owed, all 9 loops healthy",
   "lanes": [
-    {
-      "ticket": "JAY-1428",
-      "title": "Analytics follow-ups from PRs #779 to #783",
-      "state": "running",
-      "machine": "mini",
-      "note": "Opus 5.5, Ultra, build running, PR #1199 open"
-    },
     {
       "ticket": "JAY-1744",
       "title": "Batch editing add to batch reliability",
       "state": "running",
       "machine": "mini",
-      "note": "Sonnet 5.5, Ultra, verification on merged main"
+      "note": "Opus 5.5, Ultra, fix running for batch start order and leave-during-add stale state"
+    },
+    {
+      "ticket": "JAY-1428",
+      "title": "Analytics follow-ups from PRs #779 to #783",
+      "state": "waiting",
+      "machine": "mini",
+      "note": "Opus 5.5, Ultra, build waiting on backend suites, PR #1199 open"
     },
     {
       "ticket": "JAY-1020",
       "title": "App matched replay on a separate Modal app",
       "state": "waiting",
       "machine": "mini",
-      "note": "Sonnet 5.5, Ultra, build waiting, PRs #1195 and #1196 open, review round 1 done"
-    },
-    {
-      "ticket": "JAY-1691",
-      "title": "Thumbs down reasons in a half sheet with durable outbox",
-      "state": "waiting",
-      "machine": "mini",
-      "note": "Opus 5.5, Ultra, rebuild waiting, plan PR #1193, PR #1200 open"
+      "note": "Sonnet 5.5, Ultra, build waiting on CI, PRs #1195 and #1196 open, review round 1 done"
     },
     {
       "ticket": "JAY-1741",
@@ -42,7 +35,7 @@
       "title": "Keep meaningful silent demo actions, Faith Script 14",
       "state": "waiting",
       "machine": "mini",
-      "note": "Opus 5.5, Ultra, build waiting"
+      "note": "Opus 5.5, Ultra, build waiting on a CI slot"
     }
   ],
   "stalled": [],
@@ -62,32 +55,32 @@
       {
         "name": "t3-core-loop",
         "healthy": true,
-        "note": "Last run 15:52 HST succeeded"
+        "note": "Last run 16:05 HST succeeded, current run in flight"
       },
       {
         "name": "todo-pull-loop",
         "healthy": true,
-        "note": "Last run 15:52 HST succeeded"
+        "note": "Last run 15:52 HST succeeded, current run in flight"
       },
       {
         "name": "decision-inbox-sweep",
         "healthy": true,
-        "note": "Last run 15:39 HST succeeded, current run in flight"
+        "note": "Last run 15:53 HST succeeded, current run in flight"
       },
       {
         "name": "factory-closeout-loop",
         "healthy": true,
-        "note": "Last run 15:39 HST succeeded, current run in flight"
+        "note": "Last run 15:53 HST succeeded, current run in flight"
       },
       {
         "name": "stall-watchdog",
         "healthy": true,
-        "note": "Last run 15:49 HST succeeded"
+        "note": "Last run 16:00 HST succeeded"
       },
       {
         "name": "factory-cross-audit",
         "healthy": true,
-        "note": "Last run 15:29 HST succeeded"
+        "note": "Last run 15:58 HST succeeded"
       },
       {
         "name": "brain-activity-sync",
