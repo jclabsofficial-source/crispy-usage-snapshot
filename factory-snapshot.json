@@ -1,1 +1,66 @@
-{"decisions":{"items":[],"owed":0,"uncarded":0},"generated_at":"2026-12-12T13:38:43-10:00","laneless":{"count":0,"minutes":0},"lanes":[{"machine":"mini","note":"Opus 5.5, Ultra, build","state":"running","ticket":"JAY-1741","title":"Follow my voice word-by-word live graying"}],"loops":{"healthy":9,"items":[{"healthy":true,"name":"t3-core-loop","note":"Last run 13:35 HST succeeded"},{"healthy":true,"name":"todo-pull-loop","note":"Last run 13:36 HST succeeded"},{"healthy":true,"name":"decision-inbox-sweep","note":"Last run 13:36 HST succeeded"},{"healthy":true,"name":"factory-closeout-loop","note":"Last run 13:36 HST succeeded"},{"healthy":true,"name":"stall-watchdog","note":"Last run 13:28 HST succeeded"},{"healthy":true,"name":"factory-cross-audit","note":"Last run 13:27 HST succeeded"},{"healthy":true,"name":"brain-activity-sync","note":"Last run 13:34 HST succeeded"},{"healthy":true,"name":"daily-morning-start","note":"Last run today 07:30 HST succeeded"},{"healthy":true,"name":"dash-factory-feed","note":"This run, in progress"}],"total":9},"note":"1 lane running, down from 2: the JAY-1428 analytics build moved to waiting and JAY-1163 is waiting on its background test runs, no stalled tickets, no decisions owed, all 9 loops healthy","stalled":[]}
+{
+  "generated_at": "2026-12-12T14:11:00-10:00",
+  "note": "No lanes running now: the JAY-1741 build moved to waiting on its background CI and evidence runs, no stalled tickets, no decisions owed, all 9 loops healthy",
+  "lanes": [],
+  "stalled": [],
+  "laneless": {
+    "count": 0,
+    "minutes": 0
+  },
+  "decisions": {
+    "owed": 0,
+    "uncarded": 0,
+    "items": []
+  },
+  "loops": {
+    "healthy": 9,
+    "total": 9,
+    "items": [
+      {
+        "name": "t3-core-loop",
+        "healthy": true,
+        "note": "Last run 14:06 HST succeeded"
+      },
+      {
+        "name": "todo-pull-loop",
+        "healthy": true,
+        "note": "Last run 13:51 HST succeeded, next run in flight"
+      },
+      {
+        "name": "decision-inbox-sweep",
+        "healthy": true,
+        "note": "Last run 13:52 HST succeeded, next run in flight"
+      },
+      {
+        "name": "factory-closeout-loop",
+        "healthy": true,
+        "note": "Last run 13:52 HST succeeded, next run in flight"
+      },
+      {
+        "name": "stall-watchdog",
+        "healthy": true,
+        "note": "Last run 14:00 HST succeeded"
+      },
+      {
+        "name": "factory-cross-audit",
+        "healthy": true,
+        "note": "Last run 13:59 HST succeeded"
+      },
+      {
+        "name": "brain-activity-sync",
+        "healthy": true,
+        "note": "Last run 13:36 HST succeeded"
+      },
+      {
+        "name": "daily-morning-start",
+        "healthy": true,
+        "note": "Last run today 07:27 HST succeeded"
+      },
+      {
+        "name": "dash-factory-feed",
+        "healthy": true,
+        "note": "This run, in progress"
+      }
+    ]
+  }
+}
