@@ -1,23 +1,74 @@
 {
-  "generated_at": "2026-12-12T18:22:00-10:00",
-  "note": "Lane set changed: JAY-1020 deploy lane finished, JAY-1744 fix moved from running to waiting on PR #1203 checks, JAY-1691 still running, JAY-1741 still waiting, no stalled tickets, no decisions owed, 9 of 9 loops healthy",
+  "generated_at": "2026-12-12T18:38:02-10:00",
+  "note": "Lane set changed: JAY-1744 fix and JAY-1741 build finished, their PR #1203 and PR #1198 reviews completed, JAY-1691 still running, no stalled tickets, no decisions owed, 9 of 9 loops healthy",
   "lanes": [
-    {"ticket": "JAY-1691", "title": "Thumbs down reasons move into a half sheet", "state": "running", "machine": "mini", "note": "Opus 5.5, Ultra, rebuild running, PR #1200 fix round in flight"},
-    {"ticket": "JAY-1744", "title": "Batch editing add to batch reliability", "state": "waiting", "machine": "mini", "note": "Opus 5.5, Ultra, fix waiting on background work, PR #1203 checks in flight"},
-    {"ticket": "JAY-1741", "title": "Follow my voice word by word live graying", "state": "waiting", "machine": "mini", "note": "Opus 5.5, Ultra, build waiting on background work, PR #1198 open"}
+    {
+      "ticket": "JAY-1691",
+      "title": "Thumbs down reasons move into a half sheet",
+      "state": "running",
+      "machine": "mini",
+      "note": "Opus 5.5, Ultra, rebuild running, PR #1200 fix round in flight"
+    }
   ],
   "stalled": [],
-  "laneless": {"count": 0, "minutes": 0},
-  "decisions": {"owed": 0, "uncarded": 0, "items": []},
-  "loops": {"healthy": 9, "total": 9, "items": [
-    {"name": "t3-core-loop", "healthy": true, "note": "Last run 18:21 HST succeeded"},
-    {"name": "todo-pull-loop", "healthy": true, "note": "Last run 18:06 HST succeeded, current run in flight"},
-    {"name": "decision-inbox-sweep", "healthy": true, "note": "Last run 18:08 HST succeeded, current run in flight"},
-    {"name": "factory-closeout-loop", "healthy": true, "note": "Last run 18:08 HST succeeded, current run in flight"},
-    {"name": "stall-watchdog", "healthy": true, "note": "Last run 18:19 HST succeeded"},
-    {"name": "factory-cross-audit", "healthy": true, "note": "Last run 17:58 HST succeeded"},
-    {"name": "brain-activity-sync", "healthy": true, "note": "Last run 17:38 HST succeeded"},
-    {"name": "daily-morning-start", "healthy": true, "note": "Last run today 07:27 HST succeeded"},
-    {"name": "dash-factory-feed", "healthy": true, "note": "This run, in progress"}
-  ]}
+  "laneless": {
+    "count": 0,
+    "minutes": 0
+  },
+  "decisions": {
+    "owed": 0,
+    "uncarded": 0,
+    "items": []
+  },
+  "loops": {
+    "healthy": 9,
+    "total": 9,
+    "items": [
+      {
+        "name": "t3-core-loop",
+        "healthy": true,
+        "note": "Last run 18:36 HST succeeded"
+      },
+      {
+        "name": "todo-pull-loop",
+        "healthy": true,
+        "note": "Last run 18:37 HST succeeded"
+      },
+      {
+        "name": "decision-inbox-sweep",
+        "healthy": true,
+        "note": "Last run 18:37 HST succeeded"
+      },
+      {
+        "name": "factory-closeout-loop",
+        "healthy": true,
+        "note": "Last run 18:22 HST succeeded"
+      },
+      {
+        "name": "stall-watchdog",
+        "healthy": true,
+        "note": "Last run 18:29 HST succeeded"
+      },
+      {
+        "name": "factory-cross-audit",
+        "healthy": true,
+        "note": "Last run 18:28 HST succeeded"
+      },
+      {
+        "name": "brain-activity-sync",
+        "healthy": true,
+        "note": "Last run 18:36 HST succeeded"
+      },
+      {
+        "name": "daily-morning-start",
+        "healthy": true,
+        "note": "Last run today 07:27 HST succeeded"
+      },
+      {
+        "name": "dash-factory-feed",
+        "healthy": true,
+        "note": "This run, in progress"
+      }
+    ]
+  }
 }
