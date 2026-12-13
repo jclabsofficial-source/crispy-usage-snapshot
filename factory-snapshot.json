@@ -1,13 +1,20 @@
 {
-  "generated_at": "2026-12-12T19:53:30-10:00",
-  "note": "Only JAY-1020 is verified running now, the JAY-1691 and JAY-1744 lanes are no longer running, new uncarded decision JAY-1972 for PR #1198, no stalled tickets, 9 of 9 loops healthy",
+  "generated_at": "2026-12-12T20:08:41-10:00",
+  "note": "Lanes changed, JAY-1020 deploy completed, JAY-1741 verification and JAY-1744 review now running, decisions owed rose from 2 to 5 with new JAY-1974, JAY-1975 and JAY-1976 receipts, no stalled tickets, 9 of 9 loops healthy",
   "lanes": [
     {
-      "ticket": "JAY-1020",
-      "title": "Deploy the quickcut-replay app for app-matched replay",
+      "ticket": "JAY-1741",
+      "title": "Verify JAY-1741, Follow my voice live graying",
       "state": "running",
       "machine": "mini",
-      "note": "Sonnet 5.5, Ultra, deploy running"
+      "note": "Sonnet 5.5, Ultra, verification running, PR #1198 merged"
+    },
+    {
+      "ticket": "JAY-1744",
+      "title": "Paired review PR #1203, JAY-1744 batch start order",
+      "state": "running",
+      "machine": "MacBook",
+      "note": "Neon, MacBook, review round 1 running"
     }
   ],
   "stalled": [],
@@ -16,20 +23,38 @@
     "minutes": 0
   },
   "decisions": {
-    "owed": 2,
-    "uncarded": 2,
+    "owed": 5,
+    "uncarded": 5,
     "items": [
+      {
+        "ticket": "JAY-1976",
+        "title": "Decision: merge PR #1204 (JAY-1954), raise pr-fast timeout from 20 to 45 minutes",
+        "carded": false,
+        "note": "New Detected receipt, not yet carded"
+      },
+      {
+        "ticket": "JAY-1975",
+        "title": "Decision: JAY-1020, rotate the read-only R2 token for the replay archive",
+        "carded": false,
+        "note": "New Detected receipt, not yet carded"
+      },
+      {
+        "ticket": "JAY-1974",
+        "title": "Decision: JAY-1020 archive writer deploy, how to unblock the /health release mismatch",
+        "carded": false,
+        "note": "New Detected receipt, not yet carded"
+      },
       {
         "ticket": "JAY-1972",
         "title": "Decision: merge PR #1198 (JAY-1741), Follow my voice live graying",
         "carded": false,
-        "note": "New Detected receipt, not yet carded"
+        "note": "Detected receipt, not yet carded"
       },
       {
         "ticket": "JAY-1968",
         "title": "Decision: merge PR #1203 (JAY-1744), batch start order and leave-during-add stale state fix",
         "carded": false,
-        "note": "Carding held, fix round superseded the converged head"
+        "note": "Detected receipt, not yet carded"
       }
     ]
   },
@@ -40,32 +65,32 @@
       {
         "name": "t3-core-loop",
         "healthy": true,
-        "note": "Last run 19:46 HST succeeded, next run in flight"
+        "note": "Last run 20:03 HST succeeded, current run in flight"
       },
       {
         "name": "todo-pull-loop",
         "healthy": true,
-        "note": "Last run 19:52 HST succeeded"
+        "note": "Last run 20:07 HST succeeded"
       },
       {
         "name": "decision-inbox-sweep",
         "healthy": true,
-        "note": "Last run 19:39 HST succeeded, current run in flight"
+        "note": "Last run 20:06 HST succeeded, current run in flight"
       },
       {
         "name": "factory-closeout-loop",
         "healthy": true,
-        "note": "Last run 19:52 HST succeeded"
+        "note": "Last run 19:52 HST succeeded, current run in flight"
       },
       {
         "name": "stall-watchdog",
         "healthy": true,
-        "note": "Last run 19:50 HST succeeded"
+        "note": "Last run 19:59 HST succeeded"
       },
       {
         "name": "factory-cross-audit",
         "healthy": true,
-        "note": "Last run 19:28 HST succeeded"
+        "note": "Last run 20:00 HST succeeded"
       },
       {
         "name": "brain-activity-sync",
