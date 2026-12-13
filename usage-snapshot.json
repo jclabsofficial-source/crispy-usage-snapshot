@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-13T01:19:19Z",
+  "generated_at": "2026-12-13T02:19:43Z",
   "ticket": "JAY-1869",
   "posthog": {
     "status": "ok",
     "cuts_finished_7d": 47,
     "cuts_failed_7d": 2,
     "cuts_definition": "finished = distinct cut_id with cut_completed; failed = distinct cut_id with cut_failed or cut_request_failed",
-    "active_testers_7d": 19,
+    "active_testers_7d": 17,
     "sign_in_total_7d": 14,
     "cuts_completed_month_to_date": 79,
     "cuts_started_per_day_14d": [
@@ -68,7 +68,7 @@
       }
     ],
     "new_tester_funnel_7d": {
-      "first_opens": 12,
+      "first_opens": 10,
       "first_opens_definition": "people whose first-ever Application Opened/Installed/onboarding_screen_viewed is in the window",
       "sign_ups": 5,
       "first_cuts": 4
@@ -77,15 +77,10 @@
       {
         "method": "apple",
         "step": "sign_in",
-        "count": 42
-      },
-      {
-        "method": "google",
-        "step": "session_start",
-        "count": 2
+        "count": 39
       }
     ],
-    "sign_in_failed_7d_total": 44
+    "sign_in_failed_7d_total": 39
   },
   "sentry": {
     "status": "ok",
@@ -105,9 +100,9 @@
   "modal": {
     "status": "ok",
     "month": "2026-12",
-    "month_to_date_usd": 65.52,
+    "month_to_date_usd": 65.75,
     "cap_usd": 200.0,
-    "percent_of_cap": 32.8,
+    "percent_of_cap": 32.9,
     "daily_cumulative_usd": [
       {
         "day": "2026-12-01",
@@ -159,11 +154,11 @@
       },
       {
         "day": "2026-12-13",
-        "cumulative_usd": 65.52
+        "cumulative_usd": 65.75
       }
     ],
-    "daily_average_usd": 5.04,
-    "projected_month_end_usd": 156.24,
+    "daily_average_usd": 5.06,
+    "projected_month_end_usd": 156.86,
     "projection_basis": "daily average over 13 days elapsed x 31 days in month"
   },
   "testflight": {
@@ -175,7 +170,7 @@
       "INVITED": 6,
       "INSTALLED": 4
     },
-    "checked_at": "2026-12-13T01:13:21Z",
+    "checked_at": "2026-12-13T02:13:22Z",
     "latest_build": "19",
     "invited_7d_plus_never_installed": null,
     "invite_age_tracking_since": "2026-12-11",
@@ -227,20 +222,20 @@
   "github_actions": {
     "status": "ok",
     "month": "2026-12",
-    "gross_usd": 87.4,
-    "net_usd": 75.4,
-    "total_minutes_used": 14567,
+    "gross_usd": 88.6,
+    "net_usd": 76.6,
+    "total_minutes_used": 14767,
     "paid_minutes_used": null,
     "included_minutes": null,
     "minutes_by_sku": {
-      "Actions Linux": 14567
+      "Actions Linux": 14767
     },
     "basis": "GitHub billing usage API (unified endpoint), current calendar month; gross is pre-discount list value of Actions minutes, net is after included minutes and discounts (what is actually billed); minute totals summed from usage items because GitHub retired the legacy Actions summary endpoint (HTTP 410)"
   },
   "lifetime": {
     "status": "ok",
     "currency": "USD",
-    "subtotalRead": 501.81,
+    "subtotalRead": 503.24,
     "subtotalRecordedEstimated": 1594.99,
     "excluded_from_subtotals": [],
     "sources": {
@@ -248,7 +243,7 @@
         "status": "ok",
         "provenance": "read",
         "currency": "USD",
-        "total": 141.86,
+        "total": 142.09,
         "startDate": "2026-11-04",
         "monthly": [
           {
@@ -257,7 +252,7 @@
           },
           {
             "month": "2026-12",
-            "usd": 65.52
+            "usd": 65.75
           }
         ],
         "note": "modal billing report, metered usage before plan credits, all environments"
@@ -266,7 +261,7 @@
         "status": "ok",
         "provenance": "read",
         "currency": "USD",
-        "total": 155.8,
+        "total": 157.0,
         "startDate": "2026-07-15",
         "monthly": [
           {
@@ -291,12 +286,12 @@
           },
           {
             "month": "2026-12",
-            "usd": 75.4,
-            "gross_usd": 87.4
+            "usd": 76.6,
+            "gross_usd": 88.6
           }
         ],
         "note": "GitHub billing usage API, Actions only; usd is net billed, gross_usd is list value before included minutes",
-        "total_gross": 192.2
+        "total_gross": 193.4
       },
       "ai_providers_ledger": {
         "status": "ok",
