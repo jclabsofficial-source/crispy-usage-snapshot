@@ -1,13 +1,27 @@
 {
-  "generated_at": "2026-12-12T14:37:18-10:00",
-  "note": "JAY-1428 build finished and opened PR #1199, JAY-1455 verification lane is now running, no stalled tickets, no decisions owed, all 9 loops healthy",
+  "generated_at": "2026-12-12T14:52:37-10:00",
+  "note": "JAY-1455 verification finished, JAY-1691 rebuild is running again, JAY-1946 fix lane and JAY-1428 review of PR #1199 are new, no stalled tickets, no decisions owed, all 9 loops healthy",
   "lanes": [
     {
-      "ticket": "JAY-1455",
-      "title": "Verify item 3: dollar zero tap answers a stored income skip",
+      "ticket": "JAY-1691",
+      "title": "Feedback note save and withdraw flow rebuild",
       "state": "running",
       "machine": "mini",
-      "note": "Sonnet 5.5, Ultra, verification of PR #1194"
+      "note": "Opus 5.5, Ultra, rebuild running"
+    },
+    {
+      "ticket": "JAY-1428",
+      "title": "Analytics follow ups, usage fence core review",
+      "state": "running",
+      "machine": "macbook",
+      "note": "Neon, paired review round 1 of PR #1199"
+    },
+    {
+      "ticket": "JAY-1946",
+      "title": "Restore stagedPartReceipts in gateway health response",
+      "state": "waiting",
+      "machine": "mini",
+      "note": "Sonnet 5.5, Ultra, fix waiting on PR #1197 watch"
     },
     {
       "ticket": "JAY-1741",
@@ -36,13 +50,6 @@
       "state": "waiting",
       "machine": "mini",
       "note": "Sonnet 5.5, Ultra, build waiting on CI tasks, PRs #1195 and #1196 open"
-    },
-    {
-      "ticket": "JAY-1691",
-      "title": "Feedback note save and withdraw flow rebuild",
-      "state": "waiting",
-      "machine": "mini",
-      "note": "Opus 5.5, Ultra, rebuild waiting on CI tasks"
     }
   ],
   "stalled": [],
@@ -62,27 +69,27 @@
       {
         "name": "t3-core-loop",
         "healthy": true,
-        "note": "Last run 14:32 HST succeeded, current run in flight"
+        "note": "Last run 14:51 HST succeeded, next 14:55 HST"
       },
       {
         "name": "todo-pull-loop",
         "healthy": true,
-        "note": "Last run 14:22 HST succeeded, current run in flight"
+        "note": "Last run 14:51 HST succeeded"
       },
       {
         "name": "decision-inbox-sweep",
         "healthy": true,
-        "note": "Last run 14:23 HST succeeded, current run in flight"
+        "note": "Last run 14:38 HST succeeded, current run in flight"
       },
       {
         "name": "factory-closeout-loop",
         "healthy": true,
-        "note": "Last run 14:22 HST succeeded, current run in flight"
+        "note": "Last run 14:37 HST succeeded, current run in flight"
       },
       {
         "name": "stall-watchdog",
         "healthy": true,
-        "note": "Last run 14:29 HST succeeded"
+        "note": "Last run 14:49 HST succeeded"
       },
       {
         "name": "factory-cross-audit",
