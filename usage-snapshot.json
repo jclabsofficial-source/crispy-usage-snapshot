@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-15T01:37:50Z",
+  "generated_at": "2026-12-15T02:38:10Z",
   "ticket": "JAY-1869",
   "posthog": {
     "status": "ok",
-    "cuts_finished_7d": 53,
+    "cuts_finished_7d": 57,
     "cuts_failed_7d": 3,
     "cuts_definition": "finished = distinct cut_id with cut_completed; failed = distinct cut_id with cut_failed or cut_request_failed",
     "active_testers_7d": 12,
     "sign_in_total_7d": 12,
-    "cuts_completed_month_to_date": 93,
+    "cuts_completed_month_to_date": 98,
     "cuts_started_per_day_14d": [
       {
         "day": "2026-12-02",
@@ -64,7 +64,7 @@
       },
       {
         "day": "2026-12-15",
-        "count": 2
+        "count": 6
       }
     ],
     "new_tester_funnel_7d": {
@@ -89,9 +89,9 @@
   "modal": {
     "status": "ok",
     "month": "2026-12",
-    "month_to_date_usd": 78.0,
+    "month_to_date_usd": 78.56,
     "cap_usd": 200.0,
-    "percent_of_cap": 39.0,
+    "percent_of_cap": 39.3,
     "daily_cumulative_usd": [
       {
         "day": "2026-12-01",
@@ -151,11 +151,11 @@
       },
       {
         "day": "2026-12-15",
-        "cumulative_usd": 78.0
+        "cumulative_usd": 78.56
       }
     ],
-    "daily_average_usd": 5.2,
-    "projected_month_end_usd": 161.2,
+    "daily_average_usd": 5.24,
+    "projected_month_end_usd": 162.44,
     "projection_basis": "daily average over 15 days elapsed x 31 days in month"
   },
   "testflight": {
@@ -167,7 +167,7 @@
       "INSTALLED": 5,
       "INVITED": 5
     },
-    "checked_at": "2026-12-15T01:14:45Z",
+    "checked_at": "2026-12-15T02:14:47Z",
     "latest_build": "19",
     "invited_7d_plus_never_installed": null,
     "invite_age_tracking_since": "2026-12-11",
@@ -181,22 +181,22 @@
     "accounts_with_a_cut": 9,
     "new_accounts_7d": 4,
     "active_accounts_7d": 6,
-    "median_cuts_per_active_account_7d": 4.5,
-    "cuts_all_time": 202,
-    "cuts_7d": 55,
+    "median_cuts_per_active_account_7d": 6.5,
+    "cuts_all_time": 206,
+    "cuts_7d": 58,
     "cuts_by_status_7d": {
       "cancelled": 1,
-      "done": 54
+      "done": 57
     },
-    "exported_7d": 27,
-    "cut_attempts_7d": 55,
+    "exported_7d": 29,
+    "cut_attempts_7d": 58,
     "accounts_note": "accounts = distinct users with at least one cut; total sign-ups are not readable by this login (auth schema not granted)",
     "cost_per_cut_7d": {
-      "finished_cuts": 54,
-      "median_usd": 0.006,
-      "p90_usd": 0.0111,
+      "finished_cuts": 57,
+      "median_usd": 0.0061,
+      "p90_usd": 0.0108,
       "by_provider_median_usd": {
-        "AssemblyAI": 0.0032,
+        "AssemblyAI": 0.0033,
         "Claude Haiku (picker)": 0.0013,
         "Gemini Flash (picker)": 0.0011
       },
@@ -210,7 +210,7 @@
           "median_usd": 0.0089
         },
         "Small, up to 1 min": {
-          "cuts": 34,
+          "cuts": 37,
           "median_usd": 0.0057
         }
       },
@@ -233,7 +233,7 @@
   "lifetime": {
     "status": "ok",
     "currency": "USD",
-    "subtotalRead": 520.26,
+    "subtotalRead": 520.84,
     "subtotalRecordedEstimated": 1594.99,
     "excluded_from_subtotals": [],
     "sources": {
@@ -241,7 +241,7 @@
         "status": "ok",
         "provenance": "read",
         "currency": "USD",
-        "total": 154.34,
+        "total": 154.9,
         "startDate": "2026-11-04",
         "monthly": [
           {
@@ -250,7 +250,7 @@
           },
           {
             "month": "2026-12",
-            "usd": 78.0
+            "usd": 78.56
           }
         ],
         "note": "modal billing report, metered usage before plan credits, all environments"
@@ -295,7 +295,7 @@
         "status": "ok",
         "provenance": "read",
         "currency": "USD",
-        "total": 4.55,
+        "total": 4.57,
         "startDate": "2026-11-09",
         "monthly": [
           {
@@ -304,7 +304,7 @@
           },
           {
             "month": "2026-12",
-            "usd": 1.3794
+            "usd": 1.4036
           }
         ],
         "note": "ledger.spend.charged, every AI-provider row (all cuts, stages and experiment arms); spend before the ledger's first row is not in it"
