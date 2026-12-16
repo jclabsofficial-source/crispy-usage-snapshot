@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:47:53Z",
+  "generated_at": "2026-12-16T05:48:15Z",
   "ticket": "JAY-1869",
   "posthog": {
     "status": "ok",
@@ -100,9 +100,9 @@
   "modal": {
     "status": "ok",
     "month": "2026-12",
-    "month_to_date_usd": 84.88,
+    "month_to_date_usd": 85.12,
     "cap_usd": 200.0,
-    "percent_of_cap": 42.4,
+    "percent_of_cap": 42.6,
     "daily_cumulative_usd": [
       {
         "day": "2026-12-01",
@@ -166,11 +166,11 @@
       },
       {
         "day": "2026-12-16",
-        "cumulative_usd": 84.88
+        "cumulative_usd": 85.12
       }
     ],
-    "daily_average_usd": 5.3,
-    "projected_month_end_usd": 164.3,
+    "daily_average_usd": 5.32,
+    "projected_month_end_usd": 164.92,
     "projection_basis": "daily average over 16 days elapsed x 31 days in month"
   },
   "testflight": {
@@ -182,7 +182,7 @@
       "INSTALLED": 5,
       "INVITED": 5
     },
-    "checked_at": "2026-12-16T04:15:47Z",
+    "checked_at": "2026-12-16T05:15:49Z",
     "latest_build": "19",
     "invited_7d_plus_never_installed": null,
     "invite_age_tracking_since": "2026-12-11",
@@ -233,18 +233,18 @@
     "month": "2026-12",
     "gross_usd": 93.86,
     "net_usd": 81.86,
-    "total_minutes_used": 15643,
+    "total_minutes_used": 15644,
     "paid_minutes_used": null,
     "included_minutes": null,
     "minutes_by_sku": {
-      "Actions Linux": 15643
+      "Actions Linux": 15644
     },
     "basis": "GitHub billing usage API (unified endpoint), current calendar month; gross is pre-discount list value of Actions minutes, net is after included minutes and discounts (what is actually billed); minute totals summed from usage items because GitHub retired the legacy Actions summary endpoint (HTTP 410)"
   },
   "lifetime": {
     "status": "ok",
     "currency": "USD",
-    "subtotalRead": 527.88,
+    "subtotalRead": 528.12,
     "subtotalRecordedEstimated": 1594.99,
     "excluded_from_subtotals": [],
     "sources": {
@@ -252,7 +252,7 @@
         "status": "ok",
         "provenance": "read",
         "currency": "USD",
-        "total": 161.22,
+        "total": 161.46,
         "startDate": "2026-11-04",
         "monthly": [
           {
@@ -261,7 +261,7 @@
           },
           {
             "month": "2026-12",
-            "usd": 84.88
+            "usd": 85.12
           }
         ],
         "note": "modal billing report, metered usage before plan credits, all environments"
