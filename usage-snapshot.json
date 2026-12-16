@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:48:50Z",
+  "generated_at": "2026-12-16T07:49:12Z",
   "ticket": "JAY-1869",
   "posthog": {
     "status": "ok",
@@ -100,9 +100,9 @@
   "modal": {
     "status": "ok",
     "month": "2026-12",
-    "month_to_date_usd": 85.35,
+    "month_to_date_usd": 85.57,
     "cap_usd": 200.0,
-    "percent_of_cap": 42.7,
+    "percent_of_cap": 42.8,
     "daily_cumulative_usd": [
       {
         "day": "2026-12-01",
@@ -166,11 +166,11 @@
       },
       {
         "day": "2026-12-16",
-        "cumulative_usd": 85.35
+        "cumulative_usd": 85.57
       }
     ],
-    "daily_average_usd": 5.33,
-    "projected_month_end_usd": 165.23,
+    "daily_average_usd": 5.35,
+    "projected_month_end_usd": 165.85,
     "projection_basis": "daily average over 16 days elapsed x 31 days in month"
   },
   "testflight": {
@@ -182,7 +182,7 @@
       "INSTALLED": 5,
       "INVITED": 5
     },
-    "checked_at": "2026-12-16T06:15:51Z",
+    "checked_at": "2026-12-16T07:15:52Z",
     "latest_build": "19",
     "invited_7d_plus_never_installed": null,
     "invite_age_tracking_since": "2026-12-11",
@@ -231,20 +231,20 @@
   "github_actions": {
     "status": "ok",
     "month": "2026-12",
-    "gross_usd": 93.88,
-    "net_usd": 81.88,
-    "total_minutes_used": 15646,
+    "gross_usd": 93.89,
+    "net_usd": 81.89,
+    "total_minutes_used": 15649,
     "paid_minutes_used": null,
     "included_minutes": null,
     "minutes_by_sku": {
-      "Actions Linux": 15646
+      "Actions Linux": 15649
     },
     "basis": "GitHub billing usage API (unified endpoint), current calendar month; gross is pre-discount list value of Actions minutes, net is after included minutes and discounts (what is actually billed); minute totals summed from usage items because GitHub retired the legacy Actions summary endpoint (HTTP 410)"
   },
   "lifetime": {
     "status": "ok",
     "currency": "USD",
-    "subtotalRead": 528.37,
+    "subtotalRead": 528.6,
     "subtotalRecordedEstimated": 1594.99,
     "excluded_from_subtotals": [],
     "sources": {
@@ -252,7 +252,7 @@
         "status": "ok",
         "provenance": "read",
         "currency": "USD",
-        "total": 161.69,
+        "total": 161.91,
         "startDate": "2026-11-04",
         "monthly": [
           {
@@ -261,7 +261,7 @@
           },
           {
             "month": "2026-12",
-            "usd": 85.35
+            "usd": 85.57
           }
         ],
         "note": "modal billing report, metered usage before plan credits, all environments"
@@ -270,7 +270,7 @@
         "status": "ok",
         "provenance": "read",
         "currency": "USD",
-        "total": 162.28,
+        "total": 162.29,
         "startDate": "2026-07-15",
         "monthly": [
           {
@@ -295,12 +295,12 @@
           },
           {
             "month": "2026-12",
-            "usd": 81.88,
-            "gross_usd": 93.88
+            "usd": 81.89,
+            "gross_usd": 93.89
           }
         ],
         "note": "GitHub billing usage API, Actions only; usd is net billed, gross_usd is list value before included minutes",
-        "total_gross": 198.68
+        "total_gross": 198.69
       },
       "ai_providers_ledger": {
         "status": "ok",
