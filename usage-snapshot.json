@@ -1,93 +1,16 @@
 {
-  "generated_at": "2026-12-16T18:53:37Z",
+  "generated_at": "2026-12-16T19:53:55Z",
   "ticket": "JAY-1869",
   "posthog": {
-    "status": "ok",
-    "cuts_finished_7d": 58,
-    "cuts_failed_7d": 3,
-    "cuts_definition": "finished = distinct cut_id with cut_completed; failed = distinct cut_id with cut_failed or cut_request_failed",
-    "active_testers_7d": 11,
-    "sign_in_total_7d": 10,
-    "cuts_completed_month_to_date": 104,
-    "cuts_started_per_day_14d": [
-      {
-        "day": "2026-12-03",
-        "count": 18
-      },
-      {
-        "day": "2026-12-04",
-        "count": 15
-      },
-      {
-        "day": "2026-12-05",
-        "count": 8
-      },
-      {
-        "day": "2026-12-06",
-        "count": 0
-      },
-      {
-        "day": "2026-12-07",
-        "count": 5
-      },
-      {
-        "day": "2026-12-08",
-        "count": 8
-      },
-      {
-        "day": "2026-12-09",
-        "count": 6
-      },
-      {
-        "day": "2026-12-10",
-        "count": 6
-      },
-      {
-        "day": "2026-12-11",
-        "count": 0
-      },
-      {
-        "day": "2026-12-12",
-        "count": 1
-      },
-      {
-        "day": "2026-12-13",
-        "count": 4
-      },
-      {
-        "day": "2026-12-14",
-        "count": 5
-      },
-      {
-        "day": "2026-12-15",
-        "count": 11
-      },
-      {
-        "day": "2026-12-16",
-        "count": 1
-      }
-    ],
-    "new_tester_funnel_7d": {
-      "first_opens": 8,
-      "first_opens_definition": "people whose first-ever Application Opened/Installed/onboarding_screen_viewed is in the window",
-      "sign_ups": 5,
-      "first_cuts": 5
-    },
-    "sign_in_failed_7d": [
-      {
-        "method": "apple",
-        "step": "sign_in",
-        "count": 1
-      }
-    ],
-    "sign_in_failed_7d_total": 1
+    "status": "error",
+    "error": "HTTP 504 Gateway Timeout: Query has hit the max execution time before completing. See our docs for how to improve your query performance. You may need to materialize."
   },
   "sentry": {
     "status": "ok",
     "projects": {
       "crispy-ai": {
         "unresolved_issues": 6,
-        "error_events_7d": 8,
+        "error_events_7d": 9,
         "fatal_events_7d": 0
       },
       "crispy-ai-server": {
@@ -100,9 +23,9 @@
   "modal": {
     "status": "ok",
     "month": "2026-12",
-    "month_to_date_usd": 88.04,
+    "month_to_date_usd": 88.34,
     "cap_usd": 200.0,
-    "percent_of_cap": 44.0,
+    "percent_of_cap": 44.2,
     "daily_cumulative_usd": [
       {
         "day": "2026-12-01",
@@ -166,52 +89,38 @@
       },
       {
         "day": "2026-12-16",
-        "cumulative_usd": 88.04
+        "cumulative_usd": 88.34
       }
     ],
-    "daily_average_usd": 5.5,
-    "projected_month_end_usd": 170.5,
+    "daily_average_usd": 5.52,
+    "projected_month_end_usd": 171.12,
     "projection_basis": "daily average over 16 days elapsed x 31 days in month"
   },
   "testflight": {
-    "status": "ok",
-    "group": "Creators",
-    "invited": 10,
-    "installed": 5,
-    "by_state": {
-      "INSTALLED": 5,
-      "INVITED": 5
-    },
-    "checked_at": "2026-12-16T18:16:19Z",
-    "latest_build": "19",
-    "invited_7d_plus_never_installed": null,
-    "invite_age_tracking_since": "2026-12-11",
-    "invite_age_note": "App Store Connect exposes no invite date; counted from first-seen tracking, which reaches 7 days of history on 2026-12-18",
-    "on_latest_build": 12,
-    "on_older_build": 9,
-    "build_split_basis": "people active in last 30d, each counted once on their most recent app-reported build (PostHog); ASC has no per-tester build"
+    "status": "error",
+    "error": "HTTP 504 Gateway Timeout: Query has hit the max execution time before completing. See our docs for how to improve your query performance. You may need to materialize."
   },
   "spend_db": {
     "status": "ok",
     "accounts_with_a_cut": 9,
     "new_accounts_7d": 4,
     "active_accounts_7d": 6,
-    "median_cuts_per_active_account_7d": 9.5,
-    "cuts_all_time": 212,
-    "cuts_7d": 59,
+    "median_cuts_per_active_account_7d": 10.5,
+    "cuts_all_time": 214,
+    "cuts_7d": 61,
     "cuts_by_status_7d": {
       "cancelled": 1,
-      "done": 58
+      "done": 60
     },
-    "exported_7d": 28,
-    "cut_attempts_7d": 59,
+    "exported_7d": 30,
+    "cut_attempts_7d": 61,
     "accounts_note": "accounts = distinct users with at least one cut; total sign-ups are not readable by this login (auth schema not granted)",
     "cost_per_cut_7d": {
-      "finished_cuts": 58,
-      "median_usd": 0.0061,
-      "p90_usd": 0.0096,
+      "finished_cuts": 60,
+      "median_usd": 0.006,
+      "p90_usd": 0.0095,
       "by_provider_median_usd": {
-        "AssemblyAI": 0.0034,
+        "AssemblyAI": 0.0033,
         "Claude Haiku (picker)": 0.0013,
         "Gemini Flash (picker)": 0.0011
       },
@@ -221,7 +130,7 @@
           "median_usd": 0.0088
         },
         "Small, up to 1 min": {
-          "cuts": 41,
+          "cuts": 43,
           "median_usd": 0.0058
         }
       },
@@ -244,7 +153,7 @@
   "lifetime": {
     "status": "ok",
     "currency": "USD",
-    "subtotalRead": 531.49,
+    "subtotalRead": 531.79,
     "subtotalRecordedEstimated": 1594.99,
     "excluded_from_subtotals": [],
     "sources": {
@@ -252,7 +161,7 @@
         "status": "ok",
         "provenance": "read",
         "currency": "USD",
-        "total": 164.38,
+        "total": 164.68,
         "startDate": "2026-11-04",
         "monthly": [
           {
@@ -261,7 +170,7 @@
           },
           {
             "month": "2026-12",
-            "usd": 88.04
+            "usd": 88.34
           }
         ],
         "note": "modal billing report, metered usage before plan credits, all environments"
@@ -315,7 +224,7 @@
           },
           {
             "month": "2026-12",
-            "usd": 1.4847
+            "usd": 1.4931
           }
         ],
         "note": "ledger.spend.charged, every AI-provider row (all cuts, stages and experiment arms); spend before the ledger's first row is not in it"
