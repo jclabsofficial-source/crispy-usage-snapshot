@@ -1,9 +1,86 @@
 {
-  "generated_at": "2026-12-16T19:53:55Z",
+  "generated_at": "2026-12-16T20:54:42Z",
   "ticket": "JAY-1869",
   "posthog": {
-    "status": "error",
-    "error": "HTTP 504 Gateway Timeout: Query has hit the max execution time before completing. See our docs for how to improve your query performance. You may need to materialize."
+    "status": "ok",
+    "cuts_finished_7d": 60,
+    "cuts_failed_7d": 4,
+    "cuts_definition": "finished = distinct cut_id with cut_completed; failed = distinct cut_id with cut_failed or cut_request_failed",
+    "active_testers_7d": 11,
+    "sign_in_total_7d": 10,
+    "cuts_completed_month_to_date": 106,
+    "cuts_started_per_day_14d": [
+      {
+        "day": "2026-12-03",
+        "count": 18
+      },
+      {
+        "day": "2026-12-04",
+        "count": 15
+      },
+      {
+        "day": "2026-12-05",
+        "count": 8
+      },
+      {
+        "day": "2026-12-06",
+        "count": 0
+      },
+      {
+        "day": "2026-12-07",
+        "count": 5
+      },
+      {
+        "day": "2026-12-08",
+        "count": 8
+      },
+      {
+        "day": "2026-12-09",
+        "count": 6
+      },
+      {
+        "day": "2026-12-10",
+        "count": 6
+      },
+      {
+        "day": "2026-12-11",
+        "count": 0
+      },
+      {
+        "day": "2026-12-12",
+        "count": 1
+      },
+      {
+        "day": "2026-12-13",
+        "count": 4
+      },
+      {
+        "day": "2026-12-14",
+        "count": 5
+      },
+      {
+        "day": "2026-12-15",
+        "count": 11
+      },
+      {
+        "day": "2026-12-16",
+        "count": 5
+      }
+    ],
+    "new_tester_funnel_7d": {
+      "first_opens": 8,
+      "first_opens_definition": "people whose first-ever Application Opened/Installed/onboarding_screen_viewed is in the window",
+      "sign_ups": 5,
+      "first_cuts": 5
+    },
+    "sign_in_failed_7d": [
+      {
+        "method": "apple",
+        "step": "sign_in",
+        "count": 1
+      }
+    ],
+    "sign_in_failed_7d_total": 1
   },
   "sentry": {
     "status": "ok",
@@ -23,9 +100,9 @@
   "modal": {
     "status": "ok",
     "month": "2026-12",
-    "month_to_date_usd": 88.34,
+    "month_to_date_usd": 88.57,
     "cap_usd": 200.0,
-    "percent_of_cap": 44.2,
+    "percent_of_cap": 44.3,
     "daily_cumulative_usd": [
       {
         "day": "2026-12-01",
@@ -89,16 +166,30 @@
       },
       {
         "day": "2026-12-16",
-        "cumulative_usd": 88.34
+        "cumulative_usd": 88.57
       }
     ],
-    "daily_average_usd": 5.52,
-    "projected_month_end_usd": 171.12,
+    "daily_average_usd": 5.54,
+    "projected_month_end_usd": 171.74,
     "projection_basis": "daily average over 16 days elapsed x 31 days in month"
   },
   "testflight": {
-    "status": "error",
-    "error": "HTTP 504 Gateway Timeout: Query has hit the max execution time before completing. See our docs for how to improve your query performance. You may need to materialize."
+    "status": "ok",
+    "group": "Creators",
+    "invited": 10,
+    "installed": 5,
+    "by_state": {
+      "INSTALLED": 5,
+      "INVITED": 5
+    },
+    "checked_at": "2026-12-16T20:16:22Z",
+    "latest_build": "19",
+    "invited_7d_plus_never_installed": null,
+    "invite_age_tracking_since": "2026-12-11",
+    "invite_age_note": "App Store Connect exposes no invite date; counted from first-seen tracking, which reaches 7 days of history on 2026-12-18",
+    "on_latest_build": 12,
+    "on_older_build": 9,
+    "build_split_basis": "people active in last 30d, each counted once on their most recent app-reported build (PostHog); ASC has no per-tester build"
   },
   "spend_db": {
     "status": "ok",
@@ -153,7 +244,7 @@
   "lifetime": {
     "status": "ok",
     "currency": "USD",
-    "subtotalRead": 531.79,
+    "subtotalRead": 532.02,
     "subtotalRecordedEstimated": 1594.99,
     "excluded_from_subtotals": [],
     "sources": {
@@ -161,7 +252,7 @@
         "status": "ok",
         "provenance": "read",
         "currency": "USD",
-        "total": 164.68,
+        "total": 164.91,
         "startDate": "2026-11-04",
         "monthly": [
           {
@@ -170,7 +261,7 @@
           },
           {
             "month": "2026-12",
-            "usd": 88.34
+            "usd": 88.57
           }
         ],
         "note": "modal billing report, metered usage before plan credits, all environments"
