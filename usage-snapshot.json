@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T23:44:51Z",
+  "generated_at": "2026-12-16T00:45:08Z",
   "ticket": "JAY-1869",
   "posthog": {
     "status": "ok",
@@ -10,10 +10,6 @@
     "sign_in_total_7d": 10,
     "cuts_completed_month_to_date": 103,
     "cuts_started_per_day_14d": [
-      {
-        "day": "2026-12-02",
-        "count": 0
-      },
       {
         "day": "2026-12-03",
         "count": 18
@@ -65,6 +61,10 @@
       {
         "day": "2026-12-15",
         "count": 11
+      },
+      {
+        "day": "2026-12-16",
+        "count": 0
       }
     ],
     "new_tester_funnel_7d": {
@@ -83,15 +83,26 @@
     "sign_in_failed_7d_total": 1
   },
   "sentry": {
-    "status": "error",
-    "error": "HTTP 410 Gone"
+    "status": "ok",
+    "projects": {
+      "crispy-ai": {
+        "unresolved_issues": 6,
+        "error_events_7d": 8,
+        "fatal_events_7d": 0
+      },
+      "crispy-ai-server": {
+        "unresolved_issues": 4,
+        "error_events_7d": 0,
+        "fatal_events_7d": 0
+      }
+    }
   },
   "modal": {
     "status": "ok",
     "month": "2026-12",
-    "month_to_date_usd": 83.62,
+    "month_to_date_usd": 83.86,
     "cap_usd": 200.0,
-    "percent_of_cap": 41.8,
+    "percent_of_cap": 41.9,
     "daily_cumulative_usd": [
       {
         "day": "2026-12-01",
@@ -151,12 +162,16 @@
       },
       {
         "day": "2026-12-15",
-        "cumulative_usd": 83.62
+        "cumulative_usd": 83.68
+      },
+      {
+        "day": "2026-12-16",
+        "cumulative_usd": 83.86
       }
     ],
-    "daily_average_usd": 5.57,
-    "projected_month_end_usd": 172.67,
-    "projection_basis": "daily average over 15 days elapsed x 31 days in month"
+    "daily_average_usd": 5.24,
+    "projected_month_end_usd": 162.44,
+    "projection_basis": "daily average over 16 days elapsed x 31 days in month"
   },
   "testflight": {
     "status": "ok",
@@ -167,7 +182,7 @@
       "INSTALLED": 5,
       "INVITED": 5
     },
-    "checked_at": "2026-12-15T23:15:38Z",
+    "checked_at": "2026-12-16T00:15:40Z",
     "latest_build": "19",
     "invited_7d_plus_never_installed": null,
     "invite_age_tracking_since": "2026-12-11",
@@ -233,7 +248,7 @@
   "lifetime": {
     "status": "ok",
     "currency": "USD",
-    "subtotalRead": 526.3,
+    "subtotalRead": 526.54,
     "subtotalRecordedEstimated": 1594.99,
     "excluded_from_subtotals": [],
     "sources": {
@@ -241,7 +256,7 @@
         "status": "ok",
         "provenance": "read",
         "currency": "USD",
-        "total": 159.96,
+        "total": 160.2,
         "startDate": "2026-11-04",
         "monthly": [
           {
@@ -250,7 +265,7 @@
           },
           {
             "month": "2026-12",
-            "usd": 83.62
+            "usd": 83.86
           }
         ],
         "note": "modal billing report, metered usage before plan credits, all environments"
