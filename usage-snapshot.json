@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T06:58:11Z",
+  "generated_at": "2026-12-17T07:58:26Z",
   "ticket": "JAY-1869",
   "posthog": {
     "status": "ok",
     "cuts_finished_7d": 44,
     "cuts_failed_7d": 3,
     "cuts_definition": "finished = distinct cut_id with cut_completed; failed = distinct cut_id with cut_failed or cut_request_failed",
-    "active_testers_7d": 9,
+    "active_testers_7d": 8,
     "sign_in_total_7d": 4,
     "cuts_completed_month_to_date": 107,
     "cuts_started_per_day_14d": [
@@ -68,9 +68,9 @@
       }
     ],
     "new_tester_funnel_7d": {
-      "first_opens": 4,
+      "first_opens": 2,
       "first_opens_definition": "people whose first-ever Application Opened/Installed/onboarding_screen_viewed is in the window",
-      "sign_ups": 2,
+      "sign_ups": 1,
       "first_cuts": 3
     },
     "sign_in_failed_7d": [
@@ -89,9 +89,9 @@
   "modal": {
     "status": "ok",
     "month": "2026-12",
-    "month_to_date_usd": 91.0,
+    "month_to_date_usd": 91.23,
     "cap_usd": 200.0,
-    "percent_of_cap": 45.5,
+    "percent_of_cap": 45.6,
     "daily_cumulative_usd": [
       {
         "day": "2026-12-01",
@@ -159,11 +159,11 @@
       },
       {
         "day": "2026-12-17",
-        "cumulative_usd": 91.0
+        "cumulative_usd": 91.23
       }
     ],
-    "daily_average_usd": 5.35,
-    "projected_month_end_usd": 165.85,
+    "daily_average_usd": 5.37,
+    "projected_month_end_usd": 166.47,
     "projection_basis": "daily average over 17 days elapsed x 31 days in month"
   },
   "testflight": {
@@ -175,7 +175,7 @@
       "INSTALLED": 5,
       "INVITED": 5
     },
-    "checked_at": "2026-12-17T06:16:41Z",
+    "checked_at": "2026-12-17T07:16:43Z",
     "latest_build": "19",
     "invited_7d_plus_never_installed": null,
     "invite_age_tracking_since": "2026-12-11",
@@ -237,7 +237,7 @@
   "lifetime": {
     "status": "ok",
     "currency": "USD",
-    "subtotalRead": 534.58,
+    "subtotalRead": 534.82,
     "subtotalRecordedEstimated": 1619.99,
     "excluded_from_subtotals": [],
     "sources": {
@@ -245,7 +245,7 @@
         "status": "ok",
         "provenance": "read",
         "currency": "USD",
-        "total": 167.34,
+        "total": 167.58,
         "startDate": "2026-11-04",
         "monthly": [
           {
@@ -254,7 +254,7 @@
           },
           {
             "month": "2026-12",
-            "usd": 91.0
+            "usd": 91.24
           }
         ],
         "note": "modal billing report, metered usage before plan credits, all environments"
