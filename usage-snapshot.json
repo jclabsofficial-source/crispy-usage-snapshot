@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T05:06:14Z",
+  "generated_at": "2026-12-18T06:06:32Z",
   "ticket": "JAY-1869",
   "posthog": {
     "status": "ok",
-    "cuts_finished_7d": 43,
+    "cuts_finished_7d": 42,
     "cuts_failed_7d": 5,
     "cuts_definition": "finished = distinct cut_id with cut_completed; failed = distinct cut_id with cut_failed or cut_request_failed",
     "active_testers_7d": 7,
@@ -100,9 +100,9 @@
   "modal": {
     "status": "ok",
     "month": "2026-12",
-    "month_to_date_usd": 96.4,
+    "month_to_date_usd": 96.64,
     "cap_usd": 200.0,
-    "percent_of_cap": 48.2,
+    "percent_of_cap": 48.3,
     "daily_cumulative_usd": [
       {
         "day": "2026-12-01",
@@ -174,11 +174,11 @@
       },
       {
         "day": "2026-12-18",
-        "cumulative_usd": 96.4
+        "cumulative_usd": 96.64
       }
     ],
-    "daily_average_usd": 5.36,
-    "projected_month_end_usd": 166.16,
+    "daily_average_usd": 5.37,
+    "projected_month_end_usd": 166.47,
     "projection_basis": "daily average over 18 days elapsed x 31 days in month"
   },
   "testflight": {
@@ -190,11 +190,10 @@
       "INSTALLED": 5,
       "INVITED": 5
     },
-    "checked_at": "2026-12-18T04:17:30Z",
+    "checked_at": "2026-12-18T05:17:32Z",
     "latest_build": "19",
-    "invited_7d_plus_never_installed": null,
+    "invited_7d_plus_never_installed": 5,
     "invite_age_tracking_since": "2026-12-11",
-    "invite_age_note": "App Store Connect exposes no invite date; counted from first-seen tracking, which reaches 7 days of history on 2026-12-18",
     "on_latest_build": 12,
     "on_older_build": 8,
     "build_split_basis": "people active in last 30d, each counted once on their most recent app-reported build (PostHog); ASC has no per-tester build"
@@ -206,17 +205,17 @@
     "active_accounts_7d": 5,
     "median_cuts_per_active_account_7d": 9,
     "cuts_all_time": 219,
-    "cuts_7d": 44,
+    "cuts_7d": 43,
     "cuts_by_status_7d": {
       "cancelled": 1,
-      "done": 43
+      "done": 42
     },
-    "exported_7d": 28,
-    "cut_attempts_7d": 44,
+    "exported_7d": 27,
+    "cut_attempts_7d": 43,
     "accounts_note": "accounts = distinct users with at least one cut; total sign-ups are not readable by this login (auth schema not granted)",
     "cost_per_cut_7d": {
-      "finished_cuts": 43,
-      "median_usd": 0.0061,
+      "finished_cuts": 42,
+      "median_usd": 0.0062,
       "p90_usd": 0.0093,
       "by_provider_median_usd": {
         "AssemblyAI": 0.0035,
@@ -229,8 +228,8 @@
           "median_usd": 0.0089
         },
         "Small, up to 1 min": {
-          "cuts": 33,
-          "median_usd": 0.0057
+          "cuts": 32,
+          "median_usd": 0.0058
         }
       },
       "basis": "cuts.cost_usd for cuts finished (status done) in the last 7 days; provider split = per-cut sum of ledger.spend.charged by provider, median across those cuts; Modal compute has no per-cut key and is not in the provider split"
@@ -252,7 +251,7 @@
   "lifetime": {
     "status": "ok",
     "currency": "USD",
-    "subtotalRead": 540.46,
+    "subtotalRead": 540.7,
     "subtotalRecordedEstimated": 1619.99,
     "excluded_from_subtotals": [],
     "sources": {
@@ -260,7 +259,7 @@
         "status": "ok",
         "provenance": "read",
         "currency": "USD",
-        "total": 172.74,
+        "total": 172.98,
         "startDate": "2026-11-04",
         "monthly": [
           {
@@ -269,7 +268,7 @@
           },
           {
             "month": "2026-12",
-            "usd": 96.4
+            "usd": 96.64
           }
         ],
         "note": "modal billing report, metered usage before plan credits, all environments"
