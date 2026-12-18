@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T00:04:38Z",
+  "generated_at": "2026-12-18T01:04:57Z",
   "ticket": "JAY-1869",
   "posthog": {
     "status": "ok",
@@ -100,9 +100,9 @@
   "modal": {
     "status": "ok",
     "month": "2026-12",
-    "month_to_date_usd": 95.24,
+    "month_to_date_usd": 95.47,
     "cap_usd": 200.0,
-    "percent_of_cap": 47.6,
+    "percent_of_cap": 47.7,
     "daily_cumulative_usd": [
       {
         "day": "2026-12-01",
@@ -174,11 +174,11 @@
       },
       {
         "day": "2026-12-18",
-        "cumulative_usd": 95.24
+        "cumulative_usd": 95.47
       }
     ],
-    "daily_average_usd": 5.29,
-    "projected_month_end_usd": 163.99,
+    "daily_average_usd": 5.3,
+    "projected_month_end_usd": 164.3,
     "projection_basis": "daily average over 18 days elapsed x 31 days in month"
   },
   "testflight": {
@@ -190,7 +190,7 @@
       "INSTALLED": 5,
       "INVITED": 5
     },
-    "checked_at": "2026-12-17T23:17:21Z",
+    "checked_at": "2026-12-18T00:17:22Z",
     "latest_build": "19",
     "invited_7d_plus_never_installed": null,
     "invite_age_tracking_since": "2026-12-11",
@@ -211,7 +211,7 @@
       "cancelled": 1,
       "done": 43
     },
-    "exported_7d": 27,
+    "exported_7d": 28,
     "cut_attempts_7d": 44,
     "accounts_note": "accounts = distinct users with at least one cut; total sign-ups are not readable by this login (auth schema not granted)",
     "cost_per_cut_7d": {
@@ -252,7 +252,7 @@
   "lifetime": {
     "status": "ok",
     "currency": "USD",
-    "subtotalRead": 539.29,
+    "subtotalRead": 539.53,
     "subtotalRecordedEstimated": 1619.99,
     "excluded_from_subtotals": [],
     "sources": {
@@ -260,7 +260,7 @@
         "status": "ok",
         "provenance": "read",
         "currency": "USD",
-        "total": 171.58,
+        "total": 171.82,
         "startDate": "2026-11-04",
         "monthly": [
           {
@@ -269,7 +269,7 @@
           },
           {
             "month": "2026-12",
-            "usd": 95.24
+            "usd": 95.48
           }
         ],
         "note": "modal billing report, metered usage before plan credits, all environments"
