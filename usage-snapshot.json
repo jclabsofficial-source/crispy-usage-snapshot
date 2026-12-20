@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T18:25:25Z",
+  "generated_at": "2026-12-20T19:25:42Z",
   "ticket": "JAY-1869",
   "posthog": {
     "status": "ok",
@@ -68,9 +68,9 @@
       }
     ],
     "new_tester_funnel_7d": {
-      "first_opens": 2,
+      "first_opens": 1,
       "first_opens_definition": "people whose first-ever Application Opened/Installed/onboarding_screen_viewed is in the window",
-      "sign_ups": 1,
+      "sign_ups": 0,
       "first_cuts": 1
     },
     "sign_in_failed_7d": [],
@@ -83,9 +83,9 @@
   "modal": {
     "status": "ok",
     "month": "2026-12",
-    "month_to_date_usd": 111.19,
+    "month_to_date_usd": 111.42,
     "cap_usd": 200.0,
-    "percent_of_cap": 55.6,
+    "percent_of_cap": 55.7,
     "daily_cumulative_usd": [
       {
         "day": "2026-12-01",
@@ -165,11 +165,11 @@
       },
       {
         "day": "2026-12-20",
-        "cumulative_usd": 111.19
+        "cumulative_usd": 111.42
       }
     ],
-    "daily_average_usd": 5.56,
-    "projected_month_end_usd": 172.36,
+    "daily_average_usd": 5.57,
+    "projected_month_end_usd": 172.67,
     "projection_basis": "daily average over 20 days elapsed x 31 days in month"
   },
   "testflight": {
@@ -181,7 +181,7 @@
       "INSTALLED": 5,
       "INVITED": 5
     },
-    "checked_at": "2026-12-20T18:19:23Z",
+    "checked_at": "2026-12-20T19:19:25Z",
     "latest_build": "19",
     "invited_7d_plus_never_installed": 5,
     "invite_age_tracking_since": "2026-12-11",
@@ -242,7 +242,7 @@
   "lifetime": {
     "status": "ok",
     "currency": "USD",
-    "subtotalRead": 556.4,
+    "subtotalRead": 556.63,
     "subtotalRecordedEstimated": 1619.99,
     "excluded_from_subtotals": [],
     "sources": {
@@ -250,7 +250,7 @@
         "status": "ok",
         "provenance": "read",
         "currency": "USD",
-        "total": 187.53,
+        "total": 187.76,
         "startDate": "2026-11-04",
         "monthly": [
           {
@@ -259,7 +259,7 @@
           },
           {
             "month": "2026-12",
-            "usd": 111.19
+            "usd": 111.42
           }
         ],
         "note": "modal billing report, metered usage before plan credits, all environments"
