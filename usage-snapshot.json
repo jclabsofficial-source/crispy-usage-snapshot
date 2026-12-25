@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T23:54:51Z",
+  "generated_at": "2026-12-25T00:55:06Z",
   "ticket": "JAY-1869",
   "posthog": {
     "status": "ok",
@@ -10,10 +10,6 @@
     "sign_in_total_7d": 7,
     "cuts_completed_month_to_date": 167,
     "cuts_started_per_day_14d": [
-      {
-        "day": "2026-12-11",
-        "count": 0
-      },
       {
         "day": "2026-12-12",
         "count": 1
@@ -65,6 +61,10 @@
       {
         "day": "2026-12-24",
         "count": 13
+      },
+      {
+        "day": "2026-12-25",
+        "count": 0
       }
     ],
     "new_tester_funnel_7d": {
@@ -83,9 +83,9 @@
   "modal": {
     "status": "ok",
     "month": "2026-12",
-    "month_to_date_usd": 136.83,
+    "month_to_date_usd": 137.06,
     "cap_usd": 200.0,
-    "percent_of_cap": 68.4,
+    "percent_of_cap": 68.5,
     "daily_cumulative_usd": [
       {
         "day": "2026-12-01",
@@ -181,12 +181,16 @@
       },
       {
         "day": "2026-12-24",
-        "cumulative_usd": 136.83
+        "cumulative_usd": 136.85
+      },
+      {
+        "day": "2026-12-25",
+        "cumulative_usd": 137.06
       }
     ],
-    "daily_average_usd": 5.7,
-    "projected_month_end_usd": 176.7,
-    "projection_basis": "daily average over 24 days elapsed x 31 days in month"
+    "daily_average_usd": 5.48,
+    "projected_month_end_usd": 169.88,
+    "projection_basis": "daily average over 25 days elapsed x 31 days in month"
   },
   "testflight": {
     "status": "ok",
@@ -197,7 +201,7 @@
       "INSTALLED": 5,
       "INVITED": 5
     },
-    "checked_at": "2026-12-24T23:23:16Z",
+    "checked_at": "2026-12-25T00:23:18Z",
     "latest_build": "20",
     "invited_7d_plus_never_installed": 5,
     "invite_age_tracking_since": "2026-12-11",
@@ -218,7 +222,7 @@
       "cancelled": 1,
       "done": 56
     },
-    "exported_7d": 36,
+    "exported_7d": 34,
     "cut_attempts_7d": 58,
     "accounts_note": "accounts = distinct users with at least one cut; total sign-ups are not readable by this login (auth schema not granted)",
     "cost_per_cut_7d": {
@@ -250,20 +254,20 @@
   "github_actions": {
     "status": "ok",
     "month": "2026-12",
-    "gross_usd": 117.64,
-    "net_usd": 105.64,
-    "total_minutes_used": 19607,
+    "gross_usd": 120.81,
+    "net_usd": 108.81,
+    "total_minutes_used": 20135,
     "paid_minutes_used": null,
     "included_minutes": null,
     "minutes_by_sku": {
-      "Actions Linux": 19607
+      "Actions Linux": 20135
     },
     "basis": "GitHub billing usage API (unified endpoint), current calendar month; gross is pre-discount list value of Actions minutes, net is after included minutes and discounts (what is actually billed); minute totals summed from usage items because GitHub retired the legacy Actions summary endpoint (HTTP 410)"
   },
   "lifetime": {
     "status": "ok",
     "currency": "USD",
-    "subtotalRead": 604.15,
+    "subtotalRead": 607.56,
     "subtotalRecordedEstimated": 1819.99,
     "excluded_from_subtotals": [],
     "sources": {
@@ -271,7 +275,7 @@
         "status": "ok",
         "provenance": "read",
         "currency": "USD",
-        "total": 213.17,
+        "total": 213.41,
         "startDate": "2026-11-04",
         "monthly": [
           {
@@ -280,7 +284,7 @@
           },
           {
             "month": "2026-12",
-            "usd": 136.83
+            "usd": 137.07
           }
         ],
         "note": "modal billing report, metered usage before plan credits, all environments"
@@ -289,7 +293,7 @@
         "status": "ok",
         "provenance": "read",
         "currency": "USD",
-        "total": 186.04,
+        "total": 189.21,
         "startDate": "2026-07-15",
         "monthly": [
           {
@@ -314,12 +318,12 @@
           },
           {
             "month": "2026-12",
-            "usd": 105.64,
-            "gross_usd": 117.64
+            "usd": 108.81,
+            "gross_usd": 120.81
           }
         ],
         "note": "GitHub billing usage API, Actions only; usd is net billed, gross_usd is list value before included minutes",
-        "total_gross": 222.44
+        "total_gross": 225.61
       },
       "ai_providers_ledger": {
         "status": "ok",
