@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T22:07:54Z",
+  "generated_at": "2026-12-26T23:08:10Z",
   "ticket": "JAY-1869",
   "posthog": {
     "status": "ok",
-    "cuts_finished_7d": 75,
+    "cuts_finished_7d": 71,
     "cuts_failed_7d": 12,
     "cuts_definition": "finished = distinct cut_id with cut_completed; failed = distinct cut_id with cut_failed or cut_request_failed",
     "active_testers_7d": 8,
@@ -99,9 +99,9 @@
   "modal": {
     "status": "ok",
     "month": "2026-12",
-    "month_to_date_usd": 148.69,
+    "month_to_date_usd": 148.93,
     "cap_usd": 200.0,
-    "percent_of_cap": 74.3,
+    "percent_of_cap": 74.5,
     "daily_cumulative_usd": [
       {
         "day": "2026-12-01",
@@ -205,11 +205,11 @@
       },
       {
         "day": "2026-12-26",
-        "cumulative_usd": 148.69
+        "cumulative_usd": 148.93
       }
     ],
-    "daily_average_usd": 5.72,
-    "projected_month_end_usd": 177.32,
+    "daily_average_usd": 5.73,
+    "projected_month_end_usd": 177.63,
     "projection_basis": "daily average over 26 days elapsed x 31 days in month"
   },
   "testflight": {
@@ -221,7 +221,7 @@
       "INSTALLED": 6,
       "INVITED": 6
     },
-    "checked_at": "2026-12-26T21:24:37Z",
+    "checked_at": "2026-12-26T22:24:39Z",
     "latest_build": "20",
     "invited_7d_plus_never_installed": 5,
     "invite_age_tracking_since": "2026-12-11",
@@ -234,25 +234,25 @@
     "accounts_with_a_cut": 10,
     "new_accounts_7d": 1,
     "active_accounts_7d": 5,
-    "median_cuts_per_active_account_7d": 12,
+    "median_cuts_per_active_account_7d": 8,
     "cuts_all_time": 304,
-    "cuts_7d": 77,
+    "cuts_7d": 73,
     "cuts_by_status_7d": {
       "failed": 1,
       "cancelled": 1,
-      "done": 75
+      "done": 71
     },
-    "exported_7d": 43,
-    "cut_attempts_7d": 77,
+    "exported_7d": 42,
+    "cut_attempts_7d": 73,
     "accounts_note": "accounts = distinct users with at least one cut; total sign-ups are not readable by this login (auth schema not granted)",
     "cost_per_cut_7d": {
-      "finished_cuts": 75,
+      "finished_cuts": 71,
       "median_usd": 0.0055,
       "p90_usd": 0.0102,
       "by_provider_median_usd": {
         "AssemblyAI": 0.0029,
-        "Claude Haiku (picker)": 0.0013,
-        "Gemini Flash (picker)": 0.0011
+        "Claude Haiku (picker)": 0.0012,
+        "Gemini Flash (picker)": 0.001
       },
       "by_size_median_usd": {
         "Large, over 5 min": {
@@ -260,11 +260,11 @@
           "median_usd": 0.0871
         },
         "Medium, 1 to 5 min": {
-          "cuts": 15,
+          "cuts": 12,
           "median_usd": 0.0102
         },
         "Small, up to 1 min": {
-          "cuts": 59,
+          "cuts": 58,
           "median_usd": 0.0053
         }
       },
@@ -287,7 +287,7 @@
   "lifetime": {
     "status": "ok",
     "currency": "USD",
-    "subtotalRead": 630.71,
+    "subtotalRead": 630.95,
     "subtotalRecordedEstimated": 1819.99,
     "excluded_from_subtotals": [],
     "sources": {
@@ -295,7 +295,7 @@
         "status": "ok",
         "provenance": "read",
         "currency": "USD",
-        "total": 225.03,
+        "total": 225.27,
         "startDate": "2026-11-04",
         "monthly": [
           {
@@ -304,7 +304,7 @@
           },
           {
             "month": "2026-12",
-            "usd": 148.69
+            "usd": 148.93
           }
         ],
         "note": "modal billing report, metered usage before plan credits, all environments"
