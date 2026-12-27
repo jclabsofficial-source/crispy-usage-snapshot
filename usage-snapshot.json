@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-27T19:14:15Z",
+  "generated_at": "2026-12-27T20:14:57Z",
   "ticket": "JAY-1869",
   "posthog": {
     "status": "ok",
-    "cuts_finished_7d": 68,
+    "cuts_finished_7d": 69,
     "cuts_failed_7d": 12,
     "cuts_definition": "finished = distinct cut_id with cut_completed; failed = distinct cut_id with cut_failed or cut_request_failed",
     "active_testers_7d": 8,
     "sign_in_total_7d": 15,
-    "cuts_completed_month_to_date": 194,
+    "cuts_completed_month_to_date": 195,
     "cuts_started_per_day_14d": [
       {
         "day": "2026-12-14",
@@ -64,7 +64,7 @@
       },
       {
         "day": "2026-12-27",
-        "count": 0
+        "count": 1
       }
     ],
     "new_tester_funnel_7d": {
@@ -99,9 +99,9 @@
   "modal": {
     "status": "ok",
     "month": "2026-12",
-    "month_to_date_usd": 153.56,
+    "month_to_date_usd": 153.89,
     "cap_usd": 200.0,
-    "percent_of_cap": 76.8,
+    "percent_of_cap": 76.9,
     "daily_cumulative_usd": [
       {
         "day": "2026-12-01",
@@ -209,11 +209,11 @@
       },
       {
         "day": "2026-12-27",
-        "cumulative_usd": 153.56
+        "cumulative_usd": 153.89
       }
     ],
-    "daily_average_usd": 5.69,
-    "projected_month_end_usd": 176.39,
+    "daily_average_usd": 5.7,
+    "projected_month_end_usd": 176.7,
     "projection_basis": "daily average over 27 days elapsed x 31 days in month"
   },
   "testflight": {
@@ -225,12 +225,12 @@
       "INSTALLED": 6,
       "INVITED": 6
     },
-    "checked_at": "2026-12-27T18:25:14Z",
+    "checked_at": "2026-12-27T19:25:16Z",
     "latest_build": "20",
     "invited_7d_plus_never_installed": 5,
     "invite_age_tracking_since": "2026-12-11",
-    "on_latest_build": 4,
-    "on_older_build": 18,
+    "on_latest_build": 5,
+    "on_older_build": 17,
     "build_split_basis": "people active in last 30d, each counted once on their most recent app-reported build (PostHog); ASC has no per-tester build"
   },
   "spend_db": {
@@ -238,21 +238,21 @@
     "accounts_with_a_cut": 10,
     "new_accounts_7d": 1,
     "active_accounts_7d": 5,
-    "median_cuts_per_active_account_7d": 6,
-    "cuts_all_time": 304,
-    "cuts_7d": 70,
+    "median_cuts_per_active_account_7d": 7,
+    "cuts_all_time": 305,
+    "cuts_7d": 71,
     "cuts_by_status_7d": {
       "failed": 1,
       "cancelled": 1,
-      "done": 68
+      "done": 69
     },
-    "exported_7d": 37,
-    "cut_attempts_7d": 70,
+    "exported_7d": 38,
+    "cut_attempts_7d": 71,
     "accounts_note": "accounts = distinct users with at least one cut; total sign-ups are not readable by this login (auth schema not granted)",
     "cost_per_cut_7d": {
-      "finished_cuts": 68,
+      "finished_cuts": 69,
       "median_usd": 0.0055,
-      "p90_usd": 0.0102,
+      "p90_usd": 0.0105,
       "by_provider_median_usd": {
         "AssemblyAI": 0.0029,
         "Claude Haiku (picker)": 0.0012,
@@ -264,8 +264,8 @@
           "median_usd": 0.0871
         },
         "Medium, 1 to 5 min": {
-          "cuts": 11,
-          "median_usd": 0.0103
+          "cuts": 12,
+          "median_usd": 0.0108
         },
         "Small, up to 1 min": {
           "cuts": 56,
@@ -291,7 +291,7 @@
   "lifetime": {
     "status": "ok",
     "currency": "USD",
-    "subtotalRead": 637.43,
+    "subtotalRead": 637.77,
     "subtotalRecordedEstimated": 1819.99,
     "excluded_from_subtotals": [],
     "sources": {
@@ -299,7 +299,7 @@
         "status": "ok",
         "provenance": "read",
         "currency": "USD",
-        "total": 229.9,
+        "total": 230.23,
         "startDate": "2026-11-04",
         "monthly": [
           {
@@ -308,7 +308,7 @@
           },
           {
             "month": "2026-12",
-            "usd": 153.56
+            "usd": 153.89
           }
         ],
         "note": "modal billing report, metered usage before plan credits, all environments"
@@ -353,7 +353,7 @@
         "status": "ok",
         "provenance": "read",
         "currency": "USD",
-        "total": 5.36,
+        "total": 5.37,
         "startDate": "2026-11-09",
         "monthly": [
           {
@@ -362,7 +362,7 @@
           },
           {
             "month": "2026-12",
-            "usd": 2.1877
+            "usd": 2.2011
           }
         ],
         "note": "ledger.spend.charged, every AI-provider row (all cuts, stages and experiment arms); spend before the ledger's first row is not in it"
