@@ -1,19 +1,15 @@
 {
-  "generated_at": "2026-12-26T23:08:10Z",
+  "generated_at": "2026-12-27T00:08:30Z",
   "ticket": "JAY-1869",
   "posthog": {
     "status": "ok",
-    "cuts_finished_7d": 71,
+    "cuts_finished_7d": 69,
     "cuts_failed_7d": 12,
     "cuts_definition": "finished = distinct cut_id with cut_completed; failed = distinct cut_id with cut_failed or cut_request_failed",
     "active_testers_7d": 8,
     "sign_in_total_7d": 15,
     "cuts_completed_month_to_date": 194,
     "cuts_started_per_day_14d": [
-      {
-        "day": "2026-12-13",
-        "count": 4
-      },
       {
         "day": "2026-12-14",
         "count": 5
@@ -65,6 +61,10 @@
       {
         "day": "2026-12-26",
         "count": 14
+      },
+      {
+        "day": "2026-12-27",
+        "count": 0
       }
     ],
     "new_tester_funnel_7d": {
@@ -99,9 +99,9 @@
   "modal": {
     "status": "ok",
     "month": "2026-12",
-    "month_to_date_usd": 148.93,
+    "month_to_date_usd": 149.16,
     "cap_usd": 200.0,
-    "percent_of_cap": 74.5,
+    "percent_of_cap": 74.6,
     "daily_cumulative_usd": [
       {
         "day": "2026-12-01",
@@ -205,12 +205,16 @@
       },
       {
         "day": "2026-12-26",
-        "cumulative_usd": 148.93
+        "cumulative_usd": 149.13
+      },
+      {
+        "day": "2026-12-27",
+        "cumulative_usd": 149.16
       }
     ],
-    "daily_average_usd": 5.73,
-    "projected_month_end_usd": 177.63,
-    "projection_basis": "daily average over 26 days elapsed x 31 days in month"
+    "daily_average_usd": 5.52,
+    "projected_month_end_usd": 171.12,
+    "projection_basis": "daily average over 27 days elapsed x 31 days in month"
   },
   "testflight": {
     "status": "ok",
@@ -221,7 +225,7 @@
       "INSTALLED": 6,
       "INVITED": 6
     },
-    "checked_at": "2026-12-26T22:24:39Z",
+    "checked_at": "2026-12-26T23:24:41Z",
     "latest_build": "20",
     "invited_7d_plus_never_installed": 5,
     "invite_age_tracking_since": "2026-12-11",
@@ -234,19 +238,19 @@
     "accounts_with_a_cut": 10,
     "new_accounts_7d": 1,
     "active_accounts_7d": 5,
-    "median_cuts_per_active_account_7d": 8,
+    "median_cuts_per_active_account_7d": 6,
     "cuts_all_time": 304,
-    "cuts_7d": 73,
+    "cuts_7d": 71,
     "cuts_by_status_7d": {
       "failed": 1,
       "cancelled": 1,
-      "done": 71
+      "done": 69
     },
-    "exported_7d": 42,
-    "cut_attempts_7d": 73,
+    "exported_7d": 38,
+    "cut_attempts_7d": 71,
     "accounts_note": "accounts = distinct users with at least one cut; total sign-ups are not readable by this login (auth schema not granted)",
     "cost_per_cut_7d": {
-      "finished_cuts": 71,
+      "finished_cuts": 69,
       "median_usd": 0.0055,
       "p90_usd": 0.0102,
       "by_provider_median_usd": {
@@ -260,12 +264,12 @@
           "median_usd": 0.0871
         },
         "Medium, 1 to 5 min": {
-          "cuts": 12,
-          "median_usd": 0.0102
+          "cuts": 11,
+          "median_usd": 0.0103
         },
         "Small, up to 1 min": {
-          "cuts": 58,
-          "median_usd": 0.0053
+          "cuts": 57,
+          "median_usd": 0.0052
         }
       },
       "basis": "cuts.cost_usd for cuts finished (status done) in the last 7 days; provider split = per-cut sum of ledger.spend.charged by provider, median across those cuts; Modal compute has no per-cut key and is not in the provider split"
@@ -287,7 +291,7 @@
   "lifetime": {
     "status": "ok",
     "currency": "USD",
-    "subtotalRead": 630.95,
+    "subtotalRead": 631.18,
     "subtotalRecordedEstimated": 1819.99,
     "excluded_from_subtotals": [],
     "sources": {
@@ -295,7 +299,7 @@
         "status": "ok",
         "provenance": "read",
         "currency": "USD",
-        "total": 225.27,
+        "total": 225.5,
         "startDate": "2026-11-04",
         "monthly": [
           {
@@ -304,7 +308,7 @@
           },
           {
             "month": "2026-12",
-            "usd": 148.93
+            "usd": 149.16
           }
         ],
         "note": "modal billing report, metered usage before plan credits, all environments"
