@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T23:23:31Z",
+  "generated_at": "2026-12-29T00:23:47Z",
   "ticket": "JAY-1869",
   "posthog": {
     "status": "ok",
@@ -10,10 +10,6 @@
     "sign_in_total_7d": 14,
     "cuts_completed_month_to_date": 195,
     "cuts_started_per_day_14d": [
-      {
-        "day": "2026-12-15",
-        "count": 11
-      },
       {
         "day": "2026-12-16",
         "count": 5
@@ -65,6 +61,10 @@
       {
         "day": "2026-12-28",
         "count": 0
+      },
+      {
+        "day": "2026-12-29",
+        "count": 0
       }
     ],
     "new_tester_funnel_7d": {
@@ -99,9 +99,9 @@
   "modal": {
     "status": "ok",
     "month": "2026-12",
-    "month_to_date_usd": 159.98,
+    "month_to_date_usd": 160.21,
     "cap_usd": 200.0,
-    "percent_of_cap": 80.0,
+    "percent_of_cap": 80.1,
     "daily_cumulative_usd": [
       {
         "day": "2026-12-01",
@@ -213,12 +213,16 @@
       },
       {
         "day": "2026-12-28",
-        "cumulative_usd": 159.98
+        "cumulative_usd": 160.12
+      },
+      {
+        "day": "2026-12-29",
+        "cumulative_usd": 160.21
       }
     ],
-    "daily_average_usd": 5.71,
-    "projected_month_end_usd": 177.01,
-    "projection_basis": "daily average over 28 days elapsed x 31 days in month"
+    "daily_average_usd": 5.52,
+    "projected_month_end_usd": 171.12,
+    "projection_basis": "daily average over 29 days elapsed x 31 days in month"
   },
   "testflight": {
     "status": "ok",
@@ -229,7 +233,7 @@
       "INSTALLED": 6,
       "INVITED": 6
     },
-    "checked_at": "2026-12-28T22:26:24Z",
+    "checked_at": "2026-12-28T23:26:26Z",
     "latest_build": "20",
     "invited_7d_plus_never_installed": 5,
     "invite_age_tracking_since": "2026-12-11",
@@ -295,7 +299,7 @@
   "lifetime": {
     "status": "ok",
     "currency": "USD",
-    "subtotalRead": 644.16,
+    "subtotalRead": 644.39,
     "subtotalRecordedEstimated": 1819.99,
     "excluded_from_subtotals": [],
     "sources": {
@@ -303,7 +307,7 @@
         "status": "ok",
         "provenance": "read",
         "currency": "USD",
-        "total": 236.32,
+        "total": 236.55,
         "startDate": "2026-11-04",
         "monthly": [
           {
@@ -312,7 +316,7 @@
           },
           {
             "month": "2026-12",
-            "usd": 159.98
+            "usd": 160.21
           }
         ],
         "note": "modal billing report, metered usage before plan credits, all environments"
