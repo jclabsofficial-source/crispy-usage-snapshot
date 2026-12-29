@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:27:22Z",
+  "generated_at": "2026-12-29T13:27:39Z",
   "ticket": "JAY-1869",
   "posthog": {
     "status": "ok",
@@ -99,9 +99,9 @@
   "modal": {
     "status": "ok",
     "month": "2026-12",
-    "month_to_date_usd": 163.09,
+    "month_to_date_usd": 163.32,
     "cap_usd": 200.0,
-    "percent_of_cap": 81.5,
+    "percent_of_cap": 81.7,
     "daily_cumulative_usd": [
       {
         "day": "2026-12-01",
@@ -217,11 +217,11 @@
       },
       {
         "day": "2026-12-29",
-        "cumulative_usd": 163.09
+        "cumulative_usd": 163.32
       }
     ],
-    "daily_average_usd": 5.62,
-    "projected_month_end_usd": 174.22,
+    "daily_average_usd": 5.63,
+    "projected_month_end_usd": 174.53,
     "projection_basis": "daily average over 29 days elapsed x 31 days in month"
   },
   "testflight": {
@@ -233,7 +233,7 @@
       "INSTALLED": 6,
       "INVITED": 6
     },
-    "checked_at": "2026-12-29T12:26:57Z",
+    "checked_at": "2026-12-29T13:27:00Z",
     "latest_build": "20",
     "invited_7d_plus_never_installed": 5,
     "invite_age_tracking_since": "2026-12-11",
@@ -299,7 +299,7 @@
   "lifetime": {
     "status": "ok",
     "currency": "USD",
-    "subtotalRead": 647.28,
+    "subtotalRead": 647.51,
     "subtotalRecordedEstimated": 1819.99,
     "excluded_from_subtotals": [],
     "sources": {
@@ -307,7 +307,7 @@
         "status": "ok",
         "provenance": "read",
         "currency": "USD",
-        "total": 239.43,
+        "total": 239.66,
         "startDate": "2026-11-04",
         "monthly": [
           {
@@ -316,7 +316,7 @@
           },
           {
             "month": "2026-12",
-            "usd": 163.09
+            "usd": 163.32
           }
         ],
         "note": "modal billing report, metered usage before plan credits, all environments"
