@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T10:05:59Z",
+  "generated_at": "2026-12-30T11:06:16Z",
   "ticket": "JAY-1869",
   "posthog": {
     "status": "ok",
     "cuts_finished_7d": 58,
     "cuts_failed_7d": 5,
     "cuts_definition": "finished = distinct cut_id with cut_completed; failed = distinct cut_id with cut_failed or cut_request_failed",
-    "active_testers_7d": 8,
+    "active_testers_7d": 9,
     "sign_in_total_7d": 14,
     "cuts_completed_month_to_date": 199,
     "cuts_started_per_day_14d": [
@@ -99,9 +99,9 @@
   "modal": {
     "status": "ok",
     "month": "2026-12",
-    "month_to_date_usd": 168.16,
+    "month_to_date_usd": 168.36,
     "cap_usd": 200.0,
-    "percent_of_cap": 84.1,
+    "percent_of_cap": 84.2,
     "daily_cumulative_usd": [
       {
         "day": "2026-12-01",
@@ -221,7 +221,7 @@
       },
       {
         "day": "2026-12-30",
-        "cumulative_usd": 168.16
+        "cumulative_usd": 168.36
       }
     ],
     "daily_average_usd": 5.61,
@@ -237,12 +237,12 @@
       "INSTALLED": 6,
       "INVITED": 6
     },
-    "checked_at": "2026-12-30T10:03:24Z",
+    "checked_at": "2026-12-30T11:03:30Z",
     "latest_build": "20",
     "invited_7d_plus_never_installed": 5,
     "invite_age_tracking_since": "2026-12-11",
-    "on_latest_build": 5,
-    "on_older_build": 16,
+    "on_latest_build": 6,
+    "on_older_build": 15,
     "build_split_basis": "people active in last 30d, each counted once on their most recent app-reported build (PostHog); ASC has no per-tester build"
   },
   "spend_db": {
@@ -298,7 +298,7 @@
   "lifetime": {
     "status": "ok",
     "currency": "USD",
-    "subtotalRead": 656.37,
+    "subtotalRead": 656.57,
     "subtotalRecordedEstimated": 1819.99,
     "excluded_from_subtotals": [],
     "sources": {
@@ -306,7 +306,7 @@
         "status": "ok",
         "provenance": "read",
         "currency": "USD",
-        "total": 244.5,
+        "total": 244.7,
         "startDate": "2026-11-04",
         "monthly": [
           {
@@ -315,7 +315,7 @@
           },
           {
             "month": "2026-12",
-            "usd": 168.16
+            "usd": 168.36
           }
         ],
         "note": "modal billing report, metered usage before plan credits, all environments"
