@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:40:35Z",
+  "generated_at": "2027-01-01T00:40:52Z",
   "ticket": "JAY-1869",
   "posthog": {
     "status": "ok",
@@ -8,12 +8,8 @@
     "cuts_definition": "finished = distinct cut_id with cut_completed; failed = distinct cut_id with cut_failed or cut_request_failed",
     "active_testers_7d": 9,
     "sign_in_total_7d": 9,
-    "cuts_completed_month_to_date": 202,
+    "cuts_completed_month_to_date": 0,
     "cuts_started_per_day_14d": [
-      {
-        "day": "2026-12-18",
-        "count": 16
-      },
       {
         "day": "2026-12-19",
         "count": 8
@@ -65,6 +61,10 @@
       {
         "day": "2026-12-31",
         "count": 3
+      },
+      {
+        "day": "2027-01-01",
+        "count": 0
       }
     ],
     "new_tester_funnel_7d": {
@@ -97,7 +97,7 @@
     "projects": {
       "crispy-ai": {
         "unresolved_issues": 6,
-        "error_events_7d": 88,
+        "error_events_7d": 6,
         "fatal_events_7d": 0
       },
       "crispy-ai-server": {
@@ -109,139 +109,19 @@
   },
   "modal": {
     "status": "ok",
-    "month": "2026-12",
-    "month_to_date_usd": 176.65,
+    "month": "2027-01",
+    "month_to_date_usd": 0.16,
     "cap_usd": 200.0,
-    "percent_of_cap": 88.3,
+    "percent_of_cap": 0.1,
     "daily_cumulative_usd": [
       {
-        "day": "2026-12-01",
-        "cumulative_usd": 1.98
-      },
-      {
-        "day": "2026-12-02",
-        "cumulative_usd": 6.47
-      },
-      {
-        "day": "2026-12-03",
-        "cumulative_usd": 7.97
-      },
-      {
-        "day": "2026-12-04",
-        "cumulative_usd": 14.81
-      },
-      {
-        "day": "2026-12-05",
-        "cumulative_usd": 21.92
-      },
-      {
-        "day": "2026-12-06",
-        "cumulative_usd": 27.69
-      },
-      {
-        "day": "2026-12-07",
-        "cumulative_usd": 33.95
-      },
-      {
-        "day": "2026-12-08",
-        "cumulative_usd": 39.83
-      },
-      {
-        "day": "2026-12-09",
-        "cumulative_usd": 46.65
-      },
-      {
-        "day": "2026-12-10",
-        "cumulative_usd": 53.03
-      },
-      {
-        "day": "2026-12-11",
-        "cumulative_usd": 58.79
-      },
-      {
-        "day": "2026-12-12",
-        "cumulative_usd": 65.21
-      },
-      {
-        "day": "2026-12-13",
-        "cumulative_usd": 70.89
-      },
-      {
-        "day": "2026-12-14",
-        "cumulative_usd": 77.57
-      },
-      {
-        "day": "2026-12-15",
-        "cumulative_usd": 83.68
-      },
-      {
-        "day": "2026-12-16",
-        "cumulative_usd": 89.27
-      },
-      {
-        "day": "2026-12-17",
-        "cumulative_usd": 95.22
-      },
-      {
-        "day": "2026-12-18",
-        "cumulative_usd": 101.19
-      },
-      {
-        "day": "2026-12-19",
-        "cumulative_usd": 106.93
-      },
-      {
-        "day": "2026-12-20",
-        "cumulative_usd": 112.86
-      },
-      {
-        "day": "2026-12-21",
-        "cumulative_usd": 118.49
-      },
-      {
-        "day": "2026-12-22",
-        "cumulative_usd": 124.17
-      },
-      {
-        "day": "2026-12-23",
-        "cumulative_usd": 129.86
-      },
-      {
-        "day": "2026-12-24",
-        "cumulative_usd": 136.85
-      },
-      {
-        "day": "2026-12-25",
-        "cumulative_usd": 142.71
-      },
-      {
-        "day": "2026-12-26",
-        "cumulative_usd": 149.13
-      },
-      {
-        "day": "2026-12-27",
-        "cumulative_usd": 154.76
-      },
-      {
-        "day": "2026-12-28",
-        "cumulative_usd": 160.12
-      },
-      {
-        "day": "2026-12-29",
-        "cumulative_usd": 165.66
-      },
-      {
-        "day": "2026-12-30",
-        "cumulative_usd": 171.27
-      },
-      {
-        "day": "2026-12-31",
-        "cumulative_usd": 176.65
+        "day": "2027-01-01",
+        "cumulative_usd": 0.16
       }
     ],
-    "daily_average_usd": 5.7,
-    "projected_month_end_usd": 176.7,
-    "projection_basis": "daily average over 31 days elapsed x 31 days in month"
+    "daily_average_usd": 0.16,
+    "projected_month_end_usd": 4.96,
+    "projection_basis": "daily average over 1 days elapsed x 31 days in month"
   },
   "testflight": {
     "status": "ok",
@@ -252,7 +132,7 @@
       "INSTALLED": 6,
       "INVITED": 6
     },
-    "checked_at": "2026-12-31T23:05:48Z",
+    "checked_at": "2027-01-01T00:05:50Z",
     "latest_build": "20",
     "invited_7d_plus_never_installed": 6,
     "invite_age_tracking_since": "2026-12-11",
@@ -298,29 +178,29 @@
   },
   "github_actions": {
     "status": "ok",
-    "month": "2026-12",
-    "gross_usd": 142.43,
-    "net_usd": 130.43,
-    "total_minutes_used": 23738,
+    "month": "2027-01",
+    "gross_usd": 0.03,
+    "net_usd": 0.0,
+    "total_minutes_used": 5,
     "paid_minutes_used": null,
     "included_minutes": null,
     "minutes_by_sku": {
-      "Actions Linux": 23738
+      "Actions Linux": 5
     },
     "basis": "GitHub billing usage API (unified endpoint), current calendar month; gross is pre-discount list value of Actions minutes, net is after included minutes and discounts (what is actually billed); minute totals summed from usage items because GitHub retired the legacy Actions summary endpoint (HTTP 410)"
   },
   "lifetime": {
     "status": "ok",
     "currency": "USD",
-    "subtotalRead": 668.97,
-    "subtotalRecordedEstimated": 1819.99,
+    "subtotalRead": 669.21,
+    "subtotalRecordedEstimated": 2019.99,
     "excluded_from_subtotals": [],
     "sources": {
       "modal": {
         "status": "ok",
         "provenance": "read",
         "currency": "USD",
-        "total": 252.99,
+        "total": 253.23,
         "startDate": "2026-11-04",
         "monthly": [
           {
@@ -329,7 +209,11 @@
           },
           {
             "month": "2026-12",
-            "usd": 176.65
+            "usd": 176.73
+          },
+          {
+            "month": "2027-01",
+            "usd": 0.16
           }
         ],
         "note": "modal billing report, metered usage before plan credits, all environments"
@@ -365,10 +249,15 @@
             "month": "2026-12",
             "usd": 130.43,
             "gross_usd": 142.43
+          },
+          {
+            "month": "2027-01",
+            "usd": 0.0,
+            "gross_usd": 0.03
           }
         ],
         "note": "GitHub billing usage API, Actions only; usd is net billed, gross_usd is list value before included minutes",
-        "total_gross": 247.23
+        "total_gross": 247.26
       },
       "ai_providers_ledger": {
         "status": "ok",
@@ -443,10 +332,10 @@
         "status": "ok",
         "provenance": "estimated",
         "currency": "USD",
-        "total": 800.0,
+        "total": 1000.0,
         "startDate": "2026-09-01",
         "monthly_rate": 200.0,
-        "months_charged": 4,
+        "months_charged": 5,
         "note": "Estimated at $200/mo, counted from the Focus Media sale close in September 2026."
       },
       "claude_ultra": {
