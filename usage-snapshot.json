@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T00:40:52Z",
+  "generated_at": "2027-01-01T01:41:11Z",
   "ticket": "JAY-1869",
   "posthog": {
     "status": "ok",
-    "cuts_finished_7d": 35,
+    "cuts_finished_7d": 34,
     "cuts_failed_7d": 1,
     "cuts_definition": "finished = distinct cut_id with cut_completed; failed = distinct cut_id with cut_failed or cut_request_failed",
     "active_testers_7d": 9,
@@ -110,17 +110,17 @@
   "modal": {
     "status": "ok",
     "month": "2027-01",
-    "month_to_date_usd": 0.16,
+    "month_to_date_usd": 0.39,
     "cap_usd": 200.0,
-    "percent_of_cap": 0.1,
+    "percent_of_cap": 0.2,
     "daily_cumulative_usd": [
       {
         "day": "2027-01-01",
-        "cumulative_usd": 0.16
+        "cumulative_usd": 0.39
       }
     ],
-    "daily_average_usd": 0.16,
-    "projected_month_end_usd": 4.96,
+    "daily_average_usd": 0.39,
+    "projected_month_end_usd": 12.09,
     "projection_basis": "daily average over 1 days elapsed x 31 days in month"
   },
   "testflight": {
@@ -132,7 +132,7 @@
       "INSTALLED": 6,
       "INVITED": 6
     },
-    "checked_at": "2027-01-01T00:05:50Z",
+    "checked_at": "2027-01-01T01:05:54Z",
     "latest_build": "20",
     "invited_7d_plus_never_installed": 6,
     "invite_age_tracking_since": "2026-12-11",
@@ -147,20 +147,20 @@
     "active_accounts_7d": 4,
     "median_cuts_per_active_account_7d": 6,
     "cuts_all_time": 312,
-    "cuts_7d": 35,
+    "cuts_7d": 34,
     "cuts_by_status_7d": {
-      "done": 35
+      "done": 34
     },
     "exported_7d": 18,
-    "cut_attempts_7d": 35,
+    "cut_attempts_7d": 34,
     "accounts_note": "accounts = distinct users with at least one cut; total sign-ups are not readable by this login (auth schema not granted)",
     "cost_per_cut_7d": {
-      "finished_cuts": 35,
+      "finished_cuts": 34,
       "median_usd": 0.0055,
-      "p90_usd": 0.0094,
+      "p90_usd": 0.0095,
       "by_provider_median_usd": {
         "AssemblyAI": 0.0029,
-        "Claude Haiku (picker)": 0.0012,
+        "Claude Haiku (picker)": 0.0013,
         "Gemini Flash (picker)": 0.001
       },
       "by_size_median_usd": {
@@ -169,7 +169,7 @@
           "median_usd": 0.01
         },
         "Small, up to 1 min": {
-          "cuts": 29,
+          "cuts": 28,
           "median_usd": 0.005
         }
       },
@@ -179,20 +179,20 @@
   "github_actions": {
     "status": "ok",
     "month": "2027-01",
-    "gross_usd": 0.03,
+    "gross_usd": 0.1,
     "net_usd": 0.0,
-    "total_minutes_used": 5,
+    "total_minutes_used": 17,
     "paid_minutes_used": null,
     "included_minutes": null,
     "minutes_by_sku": {
-      "Actions Linux": 5
+      "Actions Linux": 17
     },
     "basis": "GitHub billing usage API (unified endpoint), current calendar month; gross is pre-discount list value of Actions minutes, net is after included minutes and discounts (what is actually billed); minute totals summed from usage items because GitHub retired the legacy Actions summary endpoint (HTTP 410)"
   },
   "lifetime": {
     "status": "ok",
     "currency": "USD",
-    "subtotalRead": 669.21,
+    "subtotalRead": 669.44,
     "subtotalRecordedEstimated": 2019.99,
     "excluded_from_subtotals": [],
     "sources": {
@@ -200,7 +200,7 @@
         "status": "ok",
         "provenance": "read",
         "currency": "USD",
-        "total": 253.23,
+        "total": 253.46,
         "startDate": "2026-11-04",
         "monthly": [
           {
@@ -213,7 +213,7 @@
           },
           {
             "month": "2027-01",
-            "usd": 0.16
+            "usd": 0.39
           }
         ],
         "note": "modal billing report, metered usage before plan credits, all environments"
@@ -253,11 +253,11 @@
           {
             "month": "2027-01",
             "usd": 0.0,
-            "gross_usd": 0.03
+            "gross_usd": 0.1
           }
         ],
         "note": "GitHub billing usage API, Actions only; usd is net billed, gross_usd is list value before included minutes",
-        "total_gross": 247.26
+        "total_gross": 247.33
       },
       "ai_providers_ledger": {
         "status": "ok",
