@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:45:14Z",
+  "generated_at": "2027-01-01T15:45:59Z",
   "ticket": "JAY-1869",
   "posthog": {
     "status": "ok",
@@ -110,17 +110,17 @@
   "modal": {
     "status": "ok",
     "month": "2027-01",
-    "month_to_date_usd": 3.4,
+    "month_to_date_usd": 3.6,
     "cap_usd": 200.0,
-    "percent_of_cap": 1.7,
+    "percent_of_cap": 1.8,
     "daily_cumulative_usd": [
       {
         "day": "2027-01-01",
-        "cumulative_usd": 3.4
+        "cumulative_usd": 3.6
       }
     ],
-    "daily_average_usd": 3.4,
-    "projected_month_end_usd": 105.4,
+    "daily_average_usd": 3.6,
+    "projected_month_end_usd": 111.6,
     "projection_basis": "daily average over 1 days elapsed x 31 days in month"
   },
   "testflight": {
@@ -132,7 +132,7 @@
       "INSTALLED": 6,
       "INVITED": 6
     },
-    "checked_at": "2027-01-01T14:06:27Z",
+    "checked_at": "2027-01-01T15:06:29Z",
     "latest_build": "20",
     "invited_7d_plus_never_installed": 6,
     "invite_age_tracking_since": "2026-12-11",
@@ -192,7 +192,7 @@
   "lifetime": {
     "status": "ok",
     "currency": "USD",
-    "subtotalRead": 672.45,
+    "subtotalRead": 672.65,
     "subtotalRecordedEstimated": 2019.99,
     "excluded_from_subtotals": [],
     "sources": {
@@ -200,7 +200,7 @@
         "status": "ok",
         "provenance": "read",
         "currency": "USD",
-        "total": 256.47,
+        "total": 256.67,
         "startDate": "2026-11-04",
         "monthly": [
           {
@@ -213,7 +213,7 @@
           },
           {
             "month": "2027-01",
-            "usd": 3.4
+            "usd": 3.6
           }
         ],
         "note": "modal billing report, metered usage before plan credits, all environments"
@@ -253,11 +253,11 @@
           {
             "month": "2027-01",
             "usd": 0.0,
-            "gross_usd": 0.15
+            "gross_usd": 0.25
           }
         ],
         "note": "GitHub billing usage API, Actions only; usd is net billed, gross_usd is list value before included minutes",
-        "total_gross": 247.38
+        "total_gross": 247.48
       },
       "ai_providers_ledger": {
         "status": "ok",
